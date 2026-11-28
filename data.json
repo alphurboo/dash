@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-11-28 07:15:27",
+  "updated_at": "2026-11-28 16:15:22",
   "gas": {
     "current_label": "11月28日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "11月29日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "147.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "世界盃男籃資格賽 美國作客88比92不敵巴西",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOa25iTGpRR2tjdEhreHU0Wk5mWC02c3NoNXo1c09rUnp3RkY2U1l3TF9IcGppUUdzaTgtNHhvQXdjdGdoNXAwZHRrR0ZBZlhhcFBHQi1Oell4VTh3dWdvOTNZWGpoTFcwUkZiZ08tbUg1UV9zUmM5VERiaUFhMUNscUY0aFhFc05FVnV0Qjg4RmVBS1lRLThoM25yS1ZMWFJIcG9VMm9naHVnM1FrQUxodjM4VG9LSlFiOW1sdjRRVGs5eXNRcmVfNmZVOHVqTmdtQWhaZElTRFhCem5oVWNiV3g5bEFzNjZ3Z1ducDlINGwwdWxfMml0SDl5LTdGQnNUNG9xOXFHcEVzUXdLTTBLbWczZ2E1c3pEMlQ1dHM5R1pISm85T1Vsa1BRVVBLdEdETFZHeGhhNWszMTBfUzZFZjVNdzBsRTNJdFE?oc=5"
-    },
-    {
-      "title": "拜登回憶錄《向我承諾，美國》首周僅賣2.1萬本 反應冷清",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xdDNQb2xVX09qUTAxY3QzcnZ1dmhiNkxLU29pMk5EOExZZ2IwdzFyRzdoaXlWM1N0LW1rMzNvNnRKN21ncVdXa3VVTjBVVHREUlVoVXVDRzVCMnZJaVRFQ2hMTXdUckE?oc=5"
-    },
-    {
-      "title": "全球最大“人造太陽”建造又有新進展",
+      "title": "微博國際文化交流之夜香江首秀收官：潮來潮往，雙向奔赴",
       "source": "紫荊雜誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUpOdnVqd3ZaQ29RRmdtdzFDMTBFOE9OeFozMkIwVWxEdDZCdElqSHRnV0JnN25fWXNmMjlSbjFfb0hTbVk0RjlYT2RqRVJzRHo5akFPb3VDNFN0bGRxeDBya0VCZ2ZVMG91VkJBdnFGWmV0T3FoZ1lvaVVpTFFIRnNqdGlkRFZLczBEUlhUaFM?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV18wTzhSRXdPcFZaMEptSnlQOV9QSnA5Nm1tRWVtMllxRF9CZWJhQ1ZIekotXzg5d2Q2UjRLRzhWcDVSejl0NU42SmhLYTRTczRjSWw2NlB4SFNEOWdtd1lSRUJCYUFnOFRxSnRhZFd0bFhmUnJGSUJaODVTbzBQNVRuTTJDVzFVbFlpLWY1YkQ?oc=5"
     },
     {
-      "title": "賦能全球汽車貿易：SAHIYOO如何借助光子易簡化跨境支付",
-      "source": "BusinessFocus",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNTlp1aGtURGp4NU5wV0lERVhWNUF5TjZ5ek9OMy0wQmVpMXpVTXN1ZkhCeGk0NHQxa0QxR1JrU3FCS1h5NUtZVjJNaXFaczM2MUxFQ2lscFMzY2FrX1BCMFh4U21YUWtNdWNEMVEtRjUtbVlGUXdEODA4V2RYTGlRU1FPTHNucjQtMVpTYWxlZDVTb2tJX2t0b3NNZENBMWFIVEhyMFRTSjIya1Z4dGlHNzlYbnlCQnFFamU5elFiOUxmYXVLS3ZLcWpXUVI1V293NklOSjh1OUJPUzN4ZW1WRUhBSEUwNEptR1FENDE4cEZ5YjMtMWVEVVloaUNNM1RtLVQyMFRQTGdHME9XLVQ5TGVyeXVoMElPODhRc3pHRFNPNlBFS1FZcDFBMHAyT1VJaFl2OXlHUm1rYkd5NV9pNnNhcmtoRGx5ejhTZTYyNnVDVG0tX1oyeA?oc=5"
+      "title": "法國聲援荷蘭！反對美國強化管制對中出口陣營再添一員| 全球財經| 全球",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVVDFnXzhKaDBOQW9vZWVvbDF3UmxsVHJJVmoxNUFERXFaMGRTODNpTHpRMGkzbnNxc3Z3U2hOdEdNT1gtLXNCdnRQZ0paUWli?oc=5"
     },
     {
-      "title": "聚勢臨工 共鑄百年 | 臨工集團品牌全球發布會隆重舉行",
-      "source": "BusinessFocus",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPamQwMldtUkJQLUVBS1h0NWpoNENVV0NfZ01HTmZzaGN5amVGdDFxejFqNTl5T19tVFhMeXN6QU9jaDl0cW9HQmFzaTJBdXFTWGZWMERBQXNsRGR1LUxNSlZhaThKV0JTUTcyU2tMNXcyaE1HcjNVdXJVajhkVzdrckVRM1F6RkNnemljd0hmdlJkcW0zSVJBSUQ5dnlleUs4ZFo0QzRRT3BPaWtIa2lfR0h4enM2YzdITUZHWlgwUnNUQzlJY25QbVlNaUNCSjNsUkxqc2pjYzdNRzdiZUpNemtBOURkeTZ5YkVEVm9SYTJ5dWd4emlWZ3FmQXU4NVNBMndGdVFOTmxFcjFPcF9YdUtXQ2ZnY3UwUTFGZ3JhZ0hwMmJWbnFhRDJKSTUtd0hwQ0lJaUFYWW5ZS3F0a0RZNmpLamktLU9HZkIxeUFwWHhsT2N2bmFpRF9zNEJiTUtMdEZYZ0thM2oyamM?oc=5"
-    },
-    {
-      "title": "日本八大車商10月全球產量同比減少5%",
-      "source": "共同網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iVnoyVlU1WUszUzltSkh1b0hlalRXbDBkbE9iV21ndlBrQ2NIWElqWUR6Y3hsWHFrLUVtMi1hMFhRUnhyaGtZRXUxU1pHcXM0ZjBSempuVGY?oc=5"
-    },
-    {
-      "title": "歐盟議會要求釋放澳門民主派人士，中國表示強烈反對",
+      "title": "德國財團向中國發起原材料爭奪戰",
       "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONng3ODI0aWZIeWM4eWc5b1pMQWNEd3d0VS1mRDRRc3kyVnYxUU14QlF2OV95dEYtSjJ3cmZEdDc2MVNnMnNVbEExbElWaW51cEc0Zkw3eFlaZVBSSEhqcWJkN2ZWbk9UTThBZTVUdHVoZmx1Y2ZNdEtCelBTekgtSS1ycnQ1WFhtLUNlZ1htMTNINlU0Tl9saE9uMmJ3VmZyYkdRSkhaQzdaMzFPOW9ETnM2LTZoZHNNUDRPZTBaVnVDUXZBNkI2dE1abXNuYzlfVllrd1prcUFmYzFQRkdrMGtGbDZ4ZjJhLUZLeFpMNXBfVzlqZWwtUHVKYU15OFI1emNOeTVwN29fVVN4eXJoUTNqMk9vdmtqbHFkSWlqbEgzLVg5dGgwdmhCUFhFaXVqWHJTSjhhWkE4ZGNNM1lOQlRaQUwzQ0dtX0hpcWtsUURwWnFRUkNUOVFYa21heHU4bUdXc2xYMFNYT3NPdE8xam14WUp1ZzM0RW5oOWwtbw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZVlCRkF1MzJHcUhNWTFRTzBVbnZ1VVFOcnRzODB0Z2hZZ3lvd2NqVlE3WDBYYnhna2t6YVZjVjhHTWtzUUltVDk2VDRoWGtLSWEzSFNnNF9NSWRoSXQ3bmZFM0FoeW9hT0VrUEdmX2Q5cG80a0FzUzZia3gzTzJnMVhGRFRJbkNabFJQa243TFVFcHVhWFVoRWFUY3BRV3E2WDRBdXRJQk5FWWFUc3l1cHZwZnNVVE1zUWx1b2NXMG1vTEFZbmttNWVJTmQyRUZDSEZQZlQ0UXBxVXhtWGE1NFg0djQya1NKLS0xd0JHSmlPd3hJTkJlcjJQQ2dhOVVubThXVW5LSXdneTZwanF3eURiNA?oc=5"
+    },
+    {
+      "title": "輝達禁售晶片傳現上海 黃仁勳將受美國會質詢",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOUnUwcWJ0YVdvZHdGYUVFMnBaQ0laVUhhTkNnN3dobGZqNGNSUThvT1Znd1hiYW1VdkVVMF9SZmd4R0UyV2ZCMWNyejRvQmdial9Za2FuRGFUckVQcEVJbXpEajRKQy1fZVlyelNnWGZUdW1ycEZDc0ZVWVBkb09QbUlGSjFyb2dXNkpMS2hWMUJDc1laYjEtTzlzZWYwWkRwNFJwUEk1VE1veUEtQUlJczloOXRCOFpVYXRTeXlMVGw1SkRGTk1kWUFadDdteWVzcEZwc2pxLXlsWmdvaWRERmFmNXg3VGVITnVoUGFwT0tNS2tLU0hmbXVzclB2S2RLcHJobGlNUTZxYWZCMXdQLVJ5aWxZeTZTeHN1dl9OV0ZmZVVjWks0RmxVNk5KMnd5Wl92NlVTd25EQlNHUHEzSThWZ0tqd1FtVjJXbWI5QQ?oc=5"
+    },
+    {
+      "title": "亞丁灣貨船疑遭騎劫後獲釋",
+      "source": "metrohk.com.hk",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ0RQN1V0UU1iWDY0QzNkTTV3dEZFUWJmMXpaQmxndlpqckFVOGw4Y3k0SGRVX0x5TG0xak9YbmNhWHJrN0s2RlI2U28wTDVwQ2tqTGdKbm5vbnpya3pyTW5mcTdrWm1MUnlTLThjN25nOEhqRzNPaDlUT2IzV1FhUU04M2JiTFBrZWxqdGVldXNfSW1PQ0NOdlk1Z2F0R2xGdElEbHFKd2lGNjJtNUdnT3JrVkptM21wVkZaOG4zdnM5NVRxSklwaWtnWl9MRmRfSzhzZDV6cUozQUlkaTM1XzZsR2k0d0ZwZV9JWWxn?oc=5"
+    },
+    {
+      "title": "俄羅斯強化遠程高精度武器及加建核潛艇 被指應對俄烏戰事及日本軍事動向",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPanBCSFItdmtLcGhydDRpamplTGRCX19TTFl6S2RYXy01dGZLVWdVVWtVVmgtTjJRWXZuM2ExdDVxNVBwX0VYTF91NndZWVZKTzRKYUpqU09UTmhnMWlSRFJSMEpCVHZQN2ZCOV9JbEpzcVlBSm1rUzE4dFFVblJrOVN1YXBMY0NlazRLMXlheUduV09ueExoazNTOGl6ZXlsS0RRdF92NG9LSVk0SHJnb2lxN3FpdmJnZ2RlcUI2V2FWZ3VvUkZCX2pUWWZESTR4aU1mMzBnUmZVellUNk1HNlpUR3FaVV8wdGZ1Q2lfNFRHV18wdmpLeG9XcmVMMmNRTG9UdDZZZjFjU0E1bXpTNzYyZldUT1BueEs4SDBoTHZ3ZVhuQVU2MUU5TDQwdlI4S2tSM0RENEVkaEtDUGcxSXozMnhwbDZyZG5GUlYxYWd2Sy15UldlLWVJZjFFc3U2V19fSFVIdmZLNHd5V1lxOWlGYUZVOGlXM0MyS0dEMmtTMFhrbmlwLUEyb3BSb3NZaVQ2S0hOV3VYcmdBUmJtY281V2FGT1lLck5QRnRySlFQc3MxVGhyRnRqVUZVc3hpV3lUM3hFRlZxa1pOTElMRlF0bw?oc=5"
+    },
+    {
+      "title": "菲律賓警告國民提防假俄羅斯求職騙局",
+      "source": "metrohk.com.hk",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQeUlZSngwcHhqNXE1YmJQMzNwWjdySVlxcWhwNlczSWtCRnV6bHkwVXJHOTgwTG1yOXZHUzhHajVHRXVUeE13alk5M3F5TzllWnF0Q3ZlY2VrUllFYXVhTjB2dmFBTV91ekdXUVd6WkJDaThIbFh2bm9QWTQ4VWZ6MXRZeHJFeWpoVzVDYTk2dklQajZNVngxRm9GYzMxa0dYMFVKVHlKZWZNUUdOT3l2S0h4NW12dEJWNXQ3azZQVDAxV2hScjFuRUFNR3ljenQyWG9WZ0N4cVBISmF3MnpQNFFEWmhPRnhvbDBYTEtuMmY2SHVJNmJfQ3lCeXl3bmhvdkxWX3M5Q1daYW9pRG5kQ0dINTc1cEFDWWpxUUgzOTk3YWszekpVaEp3?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股異動｜皇家加勒比郵輪漲7.5% 第四季度EPS及2025年盈利指引超預期",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZTZrWnFIaF81VjdNbXpBZ2U4OGp0b2tRSVRjYXo2M0V0YXNIaE9XSGVZWTZtS0lzOF9YU3k2Qnh4b3NCeHJxTXppTWczanZ6eGQ5aVhLZWdROFVVd2VKakxfYWx0S3ktT3RVZWt0T3JXNFdQY2pxdW1oUjBiWENTWHY4clF1Tlo2VEdBMUsyTG0?oc=5"
+      "title": "美股半日市三大指數做好 納指升2%最佳 - 20261129 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQaFRfckhJU0dtYTJWVW9iT01LRHlYNE94UW13WThwUnhWVUVRWmhsVWkxeFZuMzlIc3YwTE5kdGliNnBoNlVDOXJXc1hMVGxJbktTSGxESnJMUTNWZ3FpZWg2UVZDQUxFdGYzY3FZSXRRcnhxT0wxbms2SkFaNVMwVUZDZ1lsY0VHS0Nla0dESklMWUxBcE9RQnhvV2I0OTZvYVJTT0pHUUl1dlVycEJQX3NXekZ1NGxrVnNQeVE2UFdYWnVTTFNsanI5TVVBMElxM1hwY3NQbkhHaXpGVi05QVVQRWZPd18wY2FfYnhzTmhoRzMzYm0tUFVIMmdrVVptcUc2Nnhfclp5TWlRT0Nydl9FVWNUSVI2Njk0dFRfcmJ4cjl1SGY2T0lFRkRqaFdwNjZ2TWo1REhGTk5qSW1aVDFfVkZrdjZjcW8yemE1X1hXUGc?oc=5"
     },
     {
-      "title": "標普降法國評級展望至負面 三大機構齊示警赤字逼GDP 5.5%",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPOHp1Sm13SlpCUWNiZjdzcUlKdkliejlzTFpBamdBd1pTbExyLVhkOUFiUThHM1VWMFdFQ3J2NFprTHdBcmdNYmlLZHJvd0doUE5nWXdrc1IxbFNVVnJKdEczX0tqanlJX09KcHdGRTdhUUVGR1ZaOHdCSXY4cG5lS005NTNyZUUzNFF1SWx2MFNIa2xDT0toSy1Nd0tDMXVlZ1JuV0dRelRESGVQN3ptQTYzSVc3bEk3SFkyM2dmTDZtLXoyMUo0d2JYUDZwbW5QSDVZWlNLcmNsYnhMem5NZDlJS1FUT28wT21EZW4zT3lCNEs1cHdkVG1PaEE1ZG93aC1KdEo4SHhpS1NLTjFad1hVWUFxRjhxbURRanYyS0ZydDdwN25McWVPWXlyYzZIV1NVWUIxcUhTWUszV2U1SXpKQmZkWGk2dXFxNF84T2xMNldGNGhIUl9SQk5oaXVJcHRoSWMtUDlJcGQxWGhQWEZpWXZRVDJMSHFmc0FFT1k4ejd1T09Ocg?oc=5"
+      "title": "上週美股拋售潮在歷史上排名幾何？哪些因素曾引發更大規模的跌勢？ 作者 Investing.com - Investing.com 香港",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YZVQ1N1lZWTRhdERmcmdSV0xnc0lHeXBYNmtTS2xRMWhsd0FZa1ZLNUZjNHNVWXQ3VHZLcEQwQy1SMTZkNjE4b1FnV1hOVnJISkswenVKX255bmhhR0p0eGRsSndYT0RFT0xDNFJWVmY?oc=5"
     },
     {
-      "title": "龔成：美股初階者可投資的工具...",
-      "source": "on.cc東網",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0JKYVF3QkdtWEhrZTUyOW1wVFRsMVR1djR5eEJyYUN3QnJteU1sX2NPRm1FUlgwaTk1S2FMNWhmQWhNcjRRNFpoN3FqS3p0QVQ4NFBwUnA4NkFtOE1TMEN3eldfVGlUb1VrWWdXN19uZFdMZjRhdXZGWGQ1bU4xeFNIRUZ5X1FyMmtERFZTUQ?oc=5"
+      "title": "1分鐘看世界／南非標普調高信評至BB+ 距離投資等級只差一級 | 國際焦點 | 國際",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzN4d2NfMEx2N3I3YmhfUXc3ZWRNUEFzN21ZekJkYmdLaTlPR0pSX01idG5iZmtEM1BlNjdxS2FsdmNLRFdOclZnLVBkMXM2ZTFTaEtBaTAtcWdkNUFJRDVtTWtCcUliMVVsRnJ0b1NCRmRVTC0zTGVaelFhUEZIVQ?oc=5"
     },
     {
-      "title": "美國國債下跌 股市上漲削弱避險需求",
-      "source": "風火輪傳媒有限公司",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hZFZka3NVdTNXMG9EUDBLNDZsY2pCNWxzV2xFWHFxeHFTTmx3TnRzeEdOZ2tfU0drYlVqbDJQdk9tbkpPMW5HWmdmaHNaMzFwVy1sVUVhVld1dGxNbFhGZ3ZMeUtuak1DLW1kMkp0VjVmQXF5?oc=5"
+      "title": "外資加碼投入加拿大能源與礦業 國人連續四季減持美債",
+      "source": "singtao.ca",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTNVb1VnQ1Rvem5IZ09peHdRcExKOGhheWFDdzVEb3dSc185NEhrUzNMMEl0WWRrQ3dQZS1hT1JxRTBCbWlVamFvdHZDaWtqTDdrU3U0bGlUb2Z5dUE4X3NFeDBwd0FmRGlIZFZBR04xNURiRTlBT1Y1MEoxVUVySFBBQmJnUDN1UU82Rm5MNEdmd9IBkgFBVV95cUxNYTNVb1VnQ1Rvem5IZ09peHdRcExKOGhheWFDdzVEb3dSc185NEhrUzNMMEl0WWRrQ3dQZS1hT1JxRTBCbWlVamFvdHZDaWtqTDdrU3U0bGlUb2Z5dUE4X3NFeDBwd0FmRGlIZFZBR04xNURiRTlBT1Y1MEoxVUVySFBBQmJnUDN1UU82Rm5MNEdmdw?oc=5"
     },
     {
-      "title": "美股「黑色星期五」半日市 科技股回暖 納指升逾2% (15:28) - 20261128 - 即時財經新聞",
-      "source": "明報財經網",
-      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNbEZnVmNkMFluaUczRU1RXzFFMzhrMUk1ZGlHdVB1RHRHN1h5Y0gwT09lLTRzQmV3Q3RvekFOa0ZhaWZKS3U4TGYwbExZSm1KS3NHUkNUaTJSWXNlN3h4NGVYUF9FQzhsUHljbE5CeW1FUHdwZ2Z1bUoxUFJxV2pRd3BVR2dfeEZVdnd6cDJ6T0RIMV9xa2pjY09RY1ZNT1pOSDVONVhxZjd6SmcxaUlyWk5wS2NDdFgwcFVzVDdJeXhBM2dtaW0xVUxFUnladzZaYzlyRll6MFg1UksybXFWNjA5Y1hmX1RsS2xGd0xhWGZGa09ud0JDVUdZTzQ2bDlhdnJQVmtBQVJEcF9PT285dERPSkRNYVdUc012ZFJiMFpQSE4wZUl6aW1ySm9iNGlYazlRd21IN1lXVXBNNmp3dnRxb2Nqa0VDWW11ajlEUXAyTDVBU2dhNDVJLXd1ZmdSTWNqWFJmWmZvV3AtWV9mSlhn?oc=5"
+      "title": "科技股回檔浮現罕見買點，Jefferies 點名 Snowflake、AppLovin 等五檔",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6RTE2TGQ3ZnRaNktwQVVXYUhUb2FUdHAwTFZ3cVZJbVM0Z0RORnBSeWdOcFlqVVN0WUNFNjlBUHlYNkU4RUN6cEY2NzNNLWlGOGoyem80dUdTYXZMVzFLN1RPbU5VRDgwcUNYTEEyNTNvWFNhSWJzVlBB?oc=5"
     },
     {
-      "title": "【債務危機】標普將法國主權信貸評級展望降至「負面」 今、明兩年財赤料較預期更大",
-      "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxNT2V3VUJHc09jYVY4Q0pZamFkWnIwQ2dXV2RBNTd1TFh2d21jM0V3Z1lhVTBqMjRjTlUzcFF3bGFmbGZLTm01SThmMTh6M2dCUVp2d21OQ2hyX2RQbzNkcXZhM185a29LeXk0emg5RW9GTUVzTFh2ZFU0UXdCT0dyal9sTXZhdjFPQ0hxUFpuTXNlcV9wUzNQaFpQZEp6b3ViSzhCWFNQMzVhT1FNNFl2OUJ4WGg3aEhiX0RaU0xlRDJkRFdocEpneDdGX2c4bWw0dGt6Z0VTc2pnTFk0Wm45NUFNSEE1OHRKaHVuV2RIYkp4blFqSXdaVnB5NnFHclBIV3psVDJ6b2xGM1JJTVRHd3Noa2VMcXB0VXNQSDkxYkxIbkJtcTc1S1gtbnp4S3gyLTMxWTNIX1NTNDlnNjl6S3laQkhkMWFUbmlpUl94a0toVEQyblBPSzdKcmdWa2pWTkJwSVZQd2xUTTJ4V3pCM0lHUUEzcE9jM3RYcHJobjNxZ1hlOV9Iekk0RnJJTHZWdjdUMTJaUzhWT0lIY3Z1Y1hBSUp5amxoODgwZDVCSExWYURJcWNRMW0xbVJCcXFCWmxZM0lYX2toU3RkaUdUVVBLdkZ0UE9KMEpGX1NvVVhSdGtCSWlsM0tuZUU0MnZ3dXI3VDJlX0E3X255MkpkSTloU3hfYmxoQVJMYlNkTUw4TmkybnVmcW16d3BuSHYwVmsxcg?oc=5"
+      "title": "討論牆 | 美股黑五半日市強勢反彈 科技股領軍納指終場收漲2.3%",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pV0JyWU11N05TX3dHQ0tBNWhmYVVGd21mcUM4LVRnNVBwTHFvNzVDc2xlMHVxVFA4Y3VabWpWOEhwd0w2X28ybFpHOWVVYTNvOFNGTVN2YXhhZkt1djBqSERLNi0?oc=5"
     }
   ],
   "events": {
