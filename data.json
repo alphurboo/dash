@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-11-29 07:15:27",
+  "updated_at": "2026-11-29 16:15:24",
   "gas": {
     "current_label": "11月29日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "11月30日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "147.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "美國爆近2年最大銀行倒閉案！涉及59億美元資產 第一公民銀行接手22家分行",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNRFRxRTZUSC02ek4xQmh2bEtVZy04ZkNQeU0tZk1CdGx4X1ZtZmpRQWdUVXN1T0t1dmQ4YUk5eVRyemFRQWRCNkRYTnBTWGtDQ0E3WGg5ajI0Wm9WOEdTVTJ5cUJ5WkRQSmJMUXpiYWRWT3U1M2tId3BKckJEZms4TW0zaVFTYUViS0JiUmJ5UkJSWHEwbG15QnRlTkpvLVdqSk5CSm1MYnBQWkdUTTRKcGlHaUdHZ3VlcnJmLW1YcjZyLU5TZE5PanRDM2p6U2Z4U0JnVlB3NHpXMHdwNVVnUlFsMDU4N2hzUjdUZTREMDBaZTVDVXRRbC1RRGZhT1ZPX241NUVrd0hydWF6OER2dzlkZDdWeXprYkNZQ3lkMFFlN2FNZWRvTi0wd0ZlVVNicWRtZVkzZ19rcExHczlRQnc2MlNwNVB6UW91dTVVMjl3Z1RfeG1wUXFfMmpYRm1OaFlMcHNuUV94Tjdpa3N0NVhNVnkxX0FhY2dFdnRhamVFUUFqcDlXR0lOVVBXYURzSjduX005WWZnRnRUWFZRaGtOTkRtN0VPVDQzUmgycmlNVWlrZDhQY3N1LWItbnFXd2c?oc=5"
+      "title": "中東局勢丨SpaceX否認伊朗曾用星鏈襲美軍",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaXdNM0tNdjdVaFI3NG44ZHJ4T2VsUEdBdlQ3bGw4TGFubUxDNThlT0lWb0tTUmRYNGNZTTN6RGI3SGpGaGtVeGpYdEUySFlSdHUwZHV5aVhvT0hLcTdFNGdJQ3JnWTA5a1JpSlM2c2ZhcTMyNE91ZnlyVjBnRFIxUUV6TWFUS3JWN0VuVXNDQVN2eF93dWJhWVdQY3lRbHpSNDd6NXBuWXZZTFFkQkNjRzZfTm9XLS1sb0hfa1dJWEM4YzVheW9oTWIzSlVzb3FEOTluQXkzd1dqcG5LbzlHUnhNbVM5S3MtOERIOTZ2YTQzQXE2ak9iWHIzeHdIWDY1R21NRi1HRHNlOFd2NTFtMFZoY05JTXBDM3RyWjBYdjMwZUVFV1dJ?oc=5"
     },
     {
-      "title": "美國2年多來最大宗銀行倒閉案 聯合富達銀行遭接管",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXZW96U2gxaU5SRWl1SzRfdUlLNnVndWo0MzBHSkZsVk42Vkl6TTVPOTRzZUJkM1J6NGF4dTNmbEhMaGRKRFNFQXhYRXhtQVpvU0M1dFBqUEFqUdIBX0FVX3lxTE5JZTc0U3RkQmttaHF6am5hNEd3c3l6UkZQMTdHbE5FWEdLY2x0SjRYdFg4bGd3Y01QMklydXJvbWx1aWZXSEhkZFhWU2VwWEx3SG9oRG1fSkNkSnk4RFZJ?oc=5"
-    },
-    {
-      "title": "國際刑警大會｜明起一連四日在港舉行 料160成員國過千代表出席",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNVnM3amo3aHA1cUN1RHN6NXJ5djYxNWVwak5MZmJRcmhGOEJXUXFKenhQYVI2c18zaGM1R3FZNlNwdklRN3ZoZVcySk9vclF0VlRQZGdHUGcyT3RXaU4xZkU5bkdjZjVyN0pMT3hJOGoybGRYcU9fYVJuZ0ZVMDFhbF8xOHpLMWttb0lRT21rZTVTQmstSmpoWVc0ZHpnel91TUJlaTlQd2JuZG1wc25HaU9OYnFSX3V6VDVCSFRiSE95UW01R2FkNXhPQlk3dXp2RmhZLXgwcXZaNDhJUFF2bzFTNDFBYjRWdzdWeTlWUFZLcVRLUlBpcGpnTnNpX3V2a05VRXpkMXBTM1NqdHpfWkxHTFBrekt6Qk5zdkUweW9aaUp0ZWllOE9wbjdIVWJBS2FmZ2xJclduZldFckNpNjlvOV9UM0toY3o0blRmOXQtcHZqOWx5M0VVelh2ZHlNMnc?oc=5"
-    },
-    {
-      "title": "美國曼哈頓海灘對開海域5級地震 餘震逾10次 (09:08) - 20261129 - 國際",
+      "title": "國際刑警會 美俄伊參與否惹關注 今揭幕 出席名單始確認 - 20261130 - 港聞",
       "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOSFY0VlVtNG9HRW1mQ2MtbU1oX2VGb2NaM3h0QTQ5ZTMzbXdZNVBRYWZwZEM4WHJhaV9kNE0tbThlXzZQbzNCbHRRMk1Zc0NoU2FDSElVLW1UaEU0OTZ3ZE03MVJZc0RVUWItNkgwQ0hiX3Z0dUo2SEQ4S0dxdzFabERyLVVpTVVfNnU0X2tjWlhWYkFfNTV0M3NySHlTalE0VHItOFk1N05DSmV5bERWSHdjUlNNRXdwMmNheHJHMzNVYXpOZ2RlUnpEdkllNGloMEZmSG1yMGwzRF9QZHBoZG5QMUJfeVFiSlI1MEpOU1ZHMnh3TmY3T3ducFQ4bWJoMV9JUmV2cnpvbmxCbkkyTnotZGx5VGNybEpodjAwXzI0bzg1akdTQ3lraXo1aXNUT19sNnh2cG9nRktSSG5hcnFIdFAwNUluSVRLdHFmZzVJSkpUSVBpY2x1VU96OUpvNU9DSXY5UDVVUVM2?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNUnJzTzMzZjBWS1NTcDdaM3hFUTlaUFQ1cXA5THZiaGtYclBscGV1MTZGOW9hY0U3dnJfSExTUF9kZkllbWVib00zS3NjYXhEQ2xwWUFMNnBrTklURW9IVzBBV2tENUszd2ZrMjBVZjFTTWh3RURtU1lQLUNSQmdZdmMwaUF2RTVCcEdxQkpqU3BxaVl4dWFEWlB1MnB4X2hrMnpLdzlldVNMSXU0aWpaNkdTZWNJOE5TZnI2Q3lkbS14NXd5ckpfUE5CX1BnMWpjaFg4U1ptcnBDTkRfMU9wQ2w3Ykg4UG55T2ticFVKZXVlTXltNThOaUFCelhuRG05OTZhSnRwalR3cVhWWDdPTUZ5UXpCbVFhdHRjS01zZjhNOE5KTmlsVVowYWRXZDNURGhaVWFoWGRLSmtjX0NRZkIyeEpaQmJ6QTh0cnhNQk9VU21raEk0ZHhfQllOSDZQZThFSmxJLUZYX2xSWU03eXBwU1hZVjhKYko4TlpXWlJKV0xrbUpYeld6SFlTczJ0Z2ttSUdNLU5ldFROY1BhVDQtaHZWc19WTXAyR1ZMbWRPM28?oc=5"
     },
     {
-      "title": "美國黑色星期五網購年增11% 實體店來客數減2.2% AI工具成新增長引擎",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQUWxVUmNWaURMcWVPTnZwc2RsTXFRMmh5QnJ2UmZtc1ZHbVdpelR6SjBFX3FJNm1qdlJYZ0dVeFhsQ2hyLTZlb0lWeklrOUFHQTBWUTE1TE5CYURqVHQ4bGdYdTcwZjIwSU9fdjJvYzFTYWI1MXRQbDFBbHA5b3RTUHBSVnlwa25kbXROZ29EdGRRakxpclZHTWdUU3oxRGpEOWF3UndibnNTVkM0b1BCY1YwREVXQlVwdko0cEJOTmZhbFcyWkkzcURpSDdub0NjYU5zNGJfN2lPc3NRejZTdGM5MVZuT0N1LVZzSkoyVjlLVUk4c0Y1d0JLbzVMV3pZWHpBMlJYVVh3MzhkbllSbm5qODlMWmRBX0dPci1WUnlaQzhvaEdpck96bXVySnJDNllwUTBYYTI4MDd6cXpTVngyaEZjNmhCczVzaUlNSjBXTmJrRnpLSENtY2NZeFRXRVExTmd0ci1RaFVSNWNWWmoydjZWRXZ0NXlSSnV4dDdKeHNZZGRGYWZxT05yZzkzSEhiRWtxZHFQSFRLcV9DZHJR?oc=5"
+      "title": "哈塞特：若證實中國取得美國先進芯片 特朗普政府將收緊出口管制",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOc2pZYzNqU3FyY0JFU3FlakdTdzUySEZNVU5mQ205R1pFQUo5OUdqV0hnN0VHVk9YQVFXUl9ZbVk1Q0RSZm1YNllYU3l1SVg2aFFtMWlsXzNDYUgwVlRxNGVqZ2M4NjRqb1hNUng1OGpQanNoOTVocjQtX3cwdDJCci1Fa0VCdGp1aTNGV01iWHI1MXdmckdDdk9HVi1MZ2REOTFteHZTaEZEQ01yYVJteVlDcXdianUtb0dFX0NOQmg2Z2RzUDBQa2FtTXNqUk5qYWo5dlZzeE95VkNNWVY3MUNNMGJIcFhEOGRLZXRJbkRVd3lFR3d5VHQ4cEg4WXBBcGdTQkk5cEZldERtTDhZdEx4YUlmZEpNSGgxZjFJUXcxbGFjQTZZN3QxVGU2cFdIZXIyM3B5bTdYOFdmeUJkaWhBbVVETml6SHByUDlNaDJoY2V1ZXFBNTlqcG5QdTcweS1MZ1BHQnFuNVl3TTRHUXZCelo3MzR5Vk1xTkFiTnZ2M0RBcWh5b3RGRlMtUFlfaW5tdUlHT3hOYlpWOHptbDkxWXg0anVWUnREUTRzcFdCZw?oc=5"
     },
     {
-      "title": "國際刑警大會｜明起會展舉行 周一鳴到場視察安排",
+      "title": "阿爾巴尼亞再有民眾上街要求總理下台 期間爆發警民衝突",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNzBTTV9zNy1PUXREWVFEYjN0V2RSdm9Lb1Vaczk3Uno3dGVlZTN1RDZKNHJVSFM2WUNaQXd2QjJNWlVMZ3QtZXFFd0JoNm5NaTRoZHdrQ1hoVmtJSklyekR2U01nN09Na2p6eDMxV0JyT0JSUDJHZlFTYlVBZHpodU5vTmFGTDVIcEFPcjhLMU1IM3FzalZ0c2duWHFGV3J1MV9fckxoVnloZi1XcGpUb2FqUUJMR0pvWnZpeURuT2lLWEdNbGJJT1lYdmlXcHlDZTZDcFBfZlRSeHJQOGZQS2x0eG1YWndSd0VBRUxOWlZTUjJxOVJEOHFxRUh1TmluNV80ZEVUUmxhNmJwUk5RYUZfc25ZQ1cyWXg2WE1iNkhJeTZTT2s0M2ZBYllZY3plYUkzRVRveDRmMC03a3h0clhHOA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOdXZmUkFlX3p1dUphS2gxY2U0NlBET1A1bThJYnlHc1BOSml0Ym1YRGxTRlNTdUxncHYxeTU5WjRzQXFGdHg0NGxqc0tCS2Jlc2NDOFhOSl95QktXRHdkcDAwaTBFa0JRbUI3ejNXUUE3TWxFNGRid3ZCN20tY1JNMmhWdlZqaGdPVUVsYVI2U2hObE4wX1g3M0FyUXlwVmp0cmNIMUg0N0lhaTZyZzBMOUV5bG9nZW9jSFdMcjV1RU9EcG5DbW5lcGs3QS1GaGxCcW1xS2M0ZjRZRHg3a3pzdW93R0xDLUFFenV4WFI3eURMa1JFNnpQMUlFX3RtVzlhd0E0ZVdjUmhnWF9aaWJoOXVCV0paNDgzUlFwRGEwTkZNZHh3RmxmQkVkRWlvVHhWSFpXN0Q0aUFfLUEyTFY5Y3lMc2MwZHg5WUp5cm1ROVZKa20wQzc1RjhqYzU5SkFibnFLUURtU3BfMmIwaTF5MjdVcw?oc=5"
     },
     {
-      "title": "國際刑警大會明日在港舉行 約160成員國警務領導人與會 聚焦打擊跨國罪案",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPY0N0eHM0TGIwMjdfeDY5aWx0SDBzbUVWdjNBaXRrYzQta3ZUek5WWExyYU1DUkpqWjZUbnZXNGVrSTRfS0pOS3JOM1l1MXZtMWk4aFdIOVZMd1RTblVKSEstODZnYldiTS1jVDhwdmx0N0VjUkNWYTk4UzdGcmRRU01JeEhGNTloa1VRQ0RhTDNwSU1YTDFGTUVxVF9uWElaX2lKTURmeHU4OXdIT2E4VEQ2SkgtUU1FT2pEZDg4S19jOGt5Q3RXazREYUo4amhKTEZpdlBWLThuSm9xSjJQdEpIT0JJQ3d5bjlpdTJEWDREU1loT29KTldVclJDOHB5LURnZTFoUVk1M0xfOU9tZW0tandKbXUxRXp4Y0JjakExMUlTanlfUVB0aEU1eVRQOEZsbjBycHBEeEhqUVJXaFFJVFFWWmZVN2J0TTc2bDdYR2lnY2FFbm5Ucll3d2ZPRDEyTmlOQ2V3dE5MOXFoTkhlQVJCYVlsQ2tSanFpel9qejhOQlhkb0Q0UnZKT1ZpRFVtY1psUEFRaU5tNURtbTdlWHZ0b05EUjR3MG9rSUJzdDN1dnlnN2YwUlhfRS1Bb0FiYUozZjVPVDB4bG1QeA?oc=5"
+      "title": "路博邁：全球AI資本開支未見頂",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUm1GZTdrS0dEbGhVelRZajBXWnE3VkxLZ1puaWFaQ3VYZXRRM1lFZTVWbk5UaF9ka25pMFhYQ21pekRqcDFVVE5hMFhnMERtbnBNcU5OMUo1OTFZajNodWFQaHR5V0NJNXR1Y2pMcDN1WVFUUFVsdEI0aVlIX3BJTXRpYl9UWThWb1loQzJMN3RpYTZsdnlHcHpCLS14dmRKLWZkSmxwd01lME85Qzl4WTRvSWthcTNCaHcxYnBidExReEJLa1dWbGhRcmF4MUFuczdnYXFOOERnTm9MajdoRnZUN0FrekZRS0hOcnJreHJ4QTZaREFrbE5SYm9YRmV2M1VYbE1n?oc=5"
+    },
+    {
+      "title": "幣安轉型全球金融平台 明起提供逾千港股ETF交易 - 20261130 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOM0F1VGNaTkJhb0ZrY19hQU5ZM25UUE9YdE04d2xMSjZ4TFpmQnZnMmZKRV8yb2t5bXlpRmRHV3Y5dEVCQ0ZzOUk1YnRzM3B5U29PNFRwQXpqOTRILUlWcW5NQzl3VHJOYWxYRG9LNV9XZTdsWFJILUV5VGQ1dEZzVmlfeEx4NzZfSV8tc0lEQ0tIdWRhSTNoZTJfdHpKVkJlV1ZZOGNabnZxa2xEaUgyRHJCV28zYklQRVhZU05tN2FKR3ViMmpEc1V1WmExc1FlYnU4RjM4TjNtd2c2YkZnY1pseDl3QzF2eEM2OTdpYkd6YWsxc0hkLWg0ejlEcWpseDloay1DTVJFM1BoN09Wc3JhRmM1N0Z3WGlqQmFSb2EyMWp3c3g0MWN4bkpxMjlCak9kY3FyZGMxbDlRZWU4VXlVclM2d2NBWlRFRlZQTzdIdk81Wko3YkpUaU9iQzlrTm9LNGdDNFVzTnpGMjhGZllVX19XaENBVGtVMzdyRUVJNURL?oc=5"
+    },
+    {
+      "title": "國際資金注重防險 乏對沖工具成軟肋",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMXpDeFYtVzk4SHA1Zk1LYkNTUlRRcFUxVWM1cTdqRXlPM3JBRUJ4YnNjSGcxUTVPb1FONjFpTExxUE1sV1o2ZXFyNG1qVmRVTGVyOXhVb1FKbDlRS2dOZ2d1dnB0QmFJWU1Lcnh3OFBYajFIMTc5X1dnd0dSdkFQRjZSMGhzb211ZzEtLW9nR3NCQ3dKRjFsTW9pampRRHcwSnhEMzUwZlY4emp2TS1zdXRnTWl4VnB5TU1za29BckFWZ29hR1ZuQ25IQUlFMVhzSHJORUMyc2EwU0FQbHh6bEUzY3BkemwyRlV0ekZaYWNpc0h6aFh0a3JFVEhodmQxVVFpZEs3d21nQmpDTHFKbDgzNVZkdHhTTGVUSE1TdkNXWWRJU2F0Sjh3?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股交易時間大幅延長！那斯達克、紐交所12/6起開放23小時交易",
-      "source": "自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SN1gzVVJBaXdSME5qamstdndxWVgzTnVXUmhLdmdXc0NQOTNHNDMyNjRoX09DSl9mUmtkSkNNdmNwNmVoWnQ2dXpkTmtYaDJta1kwLVFMdFFyZTE1cGhv0gFkQVVfeXFMUHc5Y3J3bF9QVlkwU0tsUTZ3RDcyT0o0aEZrWmZoVlJSeFhld2daN1V2OUZfN2FkTnpBM0lRVEtMZHpJY3dTQ1dGMjdzS3BDanp4Z0NKSVZaR3hRb3NLX0VNNmNnVA?oc=5"
+      "title": "官方決心托市 科技股全面反攻",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcEhhWnVKNlpyS0ViZnRKODMwcXRfUTVpNWpSNFNOenhGOWFQSGdhV0pIX3laUWFRRHFFaGo5bHRlaU94Y0JDazRfcTRMY0g1SFJtR3ZEd19kSGZWLTk5T2l1RHZocVZrNFJWby1QSEZ6Q0ttaWctd1Zya1RWcjRXbG83UzFBNFR2YlJOY3hhWC1QNWV6VmwxN1d2X2FjajNURmRFTFVrbUVvTk9pNzZHT0xIZ01ZRzJhU1pPQU5CUDZzY2cwb1YtYkszd3pOcldIWmh2a2RtSXAxdGhmUkRZWE5CSmlQVE5iQVNra2hZSllocHpxV3YyeDdpajJTNExDNG1uVDJoNA?oc=5"
     },
     {
-      "title": "MSCI剔除Strategy将于11月30日美股收盘时生效",
+      "title": "明日起MSCI正式將Strategy和Metaplanet剔除出指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnRKUHFCQzQ5dzVjNzJHMXc5YnQxcC1xMGhjNjBQQ3paWDI2UTduVDdKQ0NPSnA1bEF0aHRSc3UzQ2dBczBVclV6c25yS0kweDhLQjlBV1FNMzVDbXNOdU5tX2RKZ0VtLWxoc2JOM2Nod1VkQmRKNFdsYktkcFN3bW1PZ0h3T24yclE?oc=5"
+    },
+    {
+      "title": "全球市場觀測站／科技股邁向重新定價| 基金 | 股市",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RSl9LQk1hSXVUMGh4amVTcHctUFNpMHk4dHRJLWswVElFSndrT0QwSW96QVlPZ0ljVExYUWJmX3hsYVZjWDl4TUYzUjd4S090UUE?oc=5"
+    },
+    {
+      "title": "【美股一周前瞻】緊盯黃仁勳國會聽證會及英偉達GTC大會 11月非農數據及失業率周五揭盅",
+      "source": "香港經濟日報HKET",
+      "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOeVZwcm56amhVb192SmxVU1FSX0hGUThfS2piNGVla1dZR2tmVnVER1gtSUxQQzZCdFVsZ0w0UHY3ZFZpTElFRFNzbVppdE5hVDl4c3NqNzlVRHVXV3ZfMldJZ1haaVdjd0o2dGlNSXE2bS1FM19vVXhmRkVNN2todHRWYTVhdTA0MmFnYUNwQVhhY0E0cnRhd25QMDlMQlowOEVjZ2V0RUotcEI1b1N3dGNEZjdXR2JsSl9lbVpzcU96Y0E4aWdqTWtHNURXQnQzN3JCMEY5NFJXVnc2N3h4d0lpZ1FVNTJQRG1GcDF4OVpLSG5FalgwY3NXQmpMN185UlZrNVVhVzA4WjFDS2gtbEZ3aF9yd0M2UUx6SHRPOEdoWllTV01KZUJ2ZmV4dENOR2ZBUldVVDlkcHhWdFRIWlNDb014YWIzc0w5TWRzR0cwZ0ozZzc2Zk9LZUVtV3Rpc1JJa1FTYnUxY3VUNXVERmlDWW94bE0zME9QTjJiQ2VQbzFTOFZIX1MxT3BrNzlBeFJqc3gtRVFtTmd0eHBNb2ZtMzJfNHdaa3hNQzBqYk0zVk5wakFIRDhVQ2JSa3FtRGU1bGl5YkFQOTNxYm1vdUJSd0QxOWJwSFJqakVINzc4ei1pYnVSSFFDUWRWZUIzT1dVMWVVMVVKM3V4enU0b1JvV3FiTS1nbzRvX0NWSEp2YTY3OGhCMGFYNzlTNFU?oc=5"
+    },
+    {
+      "title": "CoreWeave和Nebius面臨被剔除納斯達克100指數風險",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3YWxLQzZtQTg4NjdmMW5BQ291Qmw3dERUSy16d2s1T2l3SFVOUEctcGhFdThzREtxUnBQTmMwMHRFLUFaWW5weURZZDQycTF3NXlrRVpIYU9JZVVnUlhPX2lhQVl3Zw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54c1dHSTBLalRqVkFFbW9rWVVCSTZiTHpFWGRuNlBGTEJ0MkNJbk1CWVBVX0s3NlJNM3RzU0xUcVZJTFdqdnYyeGJrdUEtWjZIOHNSXzlCS3pHdGNBcjdIQUNEWjlrdDlScFE?oc=5"
     },
     {
-      "title": "政治與財政預算動盪 標普下調法國主權信貸評級展望至負面",
-      "source": "on.cc東網",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZl8zUzlRekZhSG41UDZaaXpVWE9SVDVYeS1qLWtiTVpfWHF6ZFo1ZnhsNExocXpvWGZ0S3F5djhsekVQVHFrUmN2RVlRRjR5bUgwaWg4aUNnUW15cjNtNTVZR3czUi1IdjhkUDdEV3k4OFVnQ0syWEQxMEt6d0pFeG80b0NCOEtEb1ROeWRlMA?oc=5"
-    },
-    {
-      "title": "股票投資｜2026年第4季大市分析：美債高息、AI風險與配置策略",
-      "source": "香港財經時報HKBT",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOQ0taQnR1anliMmxadFo5VS1ILUp5cTJXMzI0YlJDWEtGTnRuR3pXUGJWNmZyZ2pRMWM2NTdvREZRZ21abnphdm1JTXF2eDd6dEtyVTl5RjdEc01Bb0U3VVl2ZlpVRGNUOUsxcXZlU1hFMHBrdHV0WmRscDRvM1RlMUxPOWhSZGZiWE1yT1VOMUVsbmw1cDBJV3RwWHBNZ0pVcEpxM1E4X29EcmhvMG4yRlcwQzIzQktDd0JIQ0VZbDFpYm5Dek44b1U0WFlzSHc2TzNGY3lZNFNXTGhwRUtncmZEMlFZVEVzdzdLOGtFUnZPdTl3VVZxWmpfWXJ2Q2tETzduekpxVjFyOXVKVU5WWV9JLW9USTlWcjN2SUJ1SnhmcFRENFhMcWNJUE5EV2c5aERxc1h2Njc?oc=5"
-    },
-    {
-      "title": "美股本週看就業數據、聯準會升息態度黃仁勳將赴國會作證| 國際焦點",
-      "source": "太報 TaiSounds",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGdDM4eG9WM3JXN3dmWFE1N0x3RFlGQlpMR0p2bWlZRkxkY0txXzNObG91Si1SVGxRNml1NE5xQloydkZwSFdyeDN3R18zeVlqcHo1VHp5UFI4aUZm?oc=5"
-    },
-    {
-      "title": "美股新股解讀|外延併購與內生增長“雙管齊下”，策劃物流（SPGH.US）能否走出“小車隊”困局？ 作者智通財經 - Investing.com 香港",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRcURVQl9TT3VxVFoxSVNTMGVfU25OVEo5M0RNTk5MWlVUTzZiRlJWS1Zzd3Q1MDNMSklWbko5NllXcHNQY2k3eThTWmFFbjVUSG02S3JJYklpdGtkZ2JVRjNlSm4wVEplZWd1NUx0dW4?oc=5"
+      "title": "美股震撼教育 理財大師：有件事絕對不該做",
+      "source": "世界新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SSDhkZGh1eV9JQk5CdzJpV2JrWXJYS3g2U2VLNVNPTFZZM1RUeFNyNFNzdk1jYWUtbDlydXkwTHRlQ1d5VU1ZQVJzaGVxSnEwV2kzeEw0ZkpaUl85YUxlQ19R0gFnQVVfeXFMUGhCTnBwUjY2LXpGWExScWtGU18zbEY2OTFEZFhRR2lRWnZ0VjR4OGVQMG9FTkdGRi1pLXNpOUdrQ3IwUVJxeHQyaFh2UVNLYl96emVnRUJFdkw4N3B3Q3ZkLUd4S3hEaw?oc=5"
     }
   ],
   "events": {
