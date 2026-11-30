@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-30 07:15:22",
+  "updated_at": "2026-11-30 16:15:23",
   "gas": {
     "current_label": "11月30日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "12月1日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "147.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "全球通緝｜國際刑警組織全體大會在港舉行「紅色通緝令」幣少榜上有名最轟動潛逃20年藍田3P「迷魂黨」",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxNVkd3UFlpSkZyOGJMaXloWUdzVjZERHdfR0Zkb2YzeFRieEYwcFZwczB3clRmbVNpS19qOEd6MExZTjVVRDlySGdHMzNGTGVORmpmS2dfRDRWXzdqRTlYMWthRU9jN1hIcjhhUmstVHJUWGVwYUVTX2dCb3dOcmc0Z21kandUdlRvWGU0cS1PZEVSTDJJLWNDVlVtMFQySjFXQVNwMjNGRk8yS0k4clhiWDNqWTAxcURDS1U1SnU3VHhsUlVPaTRFT3o5VXE4T1BuLUV2eVZQM28yYlNYOEdyM2pPRUhYdC1HWDZhZGp3QmcxaE5ZeHhEYVdiQUVGMy1iY19TcmhKTEZBakhkcWc2WFZtRHo3NzFnTWNSUGRGNHI2ajVJdkxaTWVOVFo3N25OdjJPVFFLTV84d0hKcUdQSzZRR3RrNE9xZ2wybm51cXU2TXYtNmFrVm02NkhqUGhxaG1kOWNOWkxwTHRQRl96OHU3MGlKNnoxYTJDX0d2c0pSeGhOcXRGMEpWYzFPVUdwTGxXZGhibThqUXBIWlRDUDNMeFM3cUZ5TDcwbGl5UTlwR3NNdWlSaWRkbVd1b0ItN0lFM2pRWWZSOXgzb3RvbTRuRm5oMmhPWEgtOHdPemNnSFdVLVZQaUpNa2xRRkhrc1AzZjV4MkZyNTFYM0VsXzN3TVhtY1VsN3g3Q0VWcklGS1FwN2t2ZjV5X25QV2xjVnN2Qw?oc=5"
+      "title": "國際刑警會開幕 美俄烏以伊出席 主席：地緣政治縱分歧 須合作應對安全議題 - 20261201 - 港聞",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxQd3dFMlJXYnNCdERxcXk2SlVqNUZhTHJzSkwzbE92eGhEOGZENDFsOHlXdHVmS0xtZ2plMXNvc3pjbUgzMFZjbFJJdlQ3c2dVSWdXWThQbEVCY0FpbWxKS2ZoNEZxc2tTOTMxbXhwa2wzVzNOaWlOM2JtQ213ZWNOS290VUVidVNOUnpTRzhYSXdGZlI2bi02Z3BFVXhwM3c1SEV6aWxuOUEtYkRldUZ6OU80dTZCWEtFWUFuQ1huQUVjb2UzbnJQYk0xVklpY0hlZDBkNzhQdXZrM3R6d3I3OGpJR0czNGN0NEZSWXRqeWF6dndvVUJGc1lGWHNuZjU2VFVDRFBjbmI1SHdoOEtUaUN5RVE4bFNaMHNrSHVuSWtWeVB0a2RUMWFjMEIzQm9qcGxtTF9uZ05vWXJPZGhiWTVzRy05Yjk2Z1JHb1JxX1lNcGVlaWVDRENzX0ZSWjUtbHdKRnBmQk9melllQm1rSE42QkF1U1pHdl82eVFXVHlNRkpkYVhJT2xYZmpyc3RCeUM1RnAzWkRzUVczUFpKNzlOWWhTUVA3MzE5U3g3VDk4Nm5KSm8yVU02emlBWDZBS3BQdmhRNzFfVUZNVHRWUDRFMVFwbWR0aVJudUUyc1ZHWmUwWmRiLVlmRVJFOHVLSVJaWlNZc0Y5a3dablhMRTBWaW83ZDFPS3lXWkpGZzgxS3JJ?oc=5"
     },
     {
       "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
@@ -20,61 +20,61 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jTU5yOEZSOF9HZ0tma3ZlSk5LMkRFamh4dWR4TEczdUYtUTB3cGRzaHprWk9od3FvR1NHcDgtUWlyVWllSXhzX2RqN3Jrbm1UdXN6WDNZVEdhLXNxMGRnZHN6WkpCSTjSAWxBVV95cUxPa1BwMGtBSFFuaG12MzQxaFNDTzF0X2JuNzh6Q2U0Z3ZJVHB4SENFNWRQUHlhakJoLUZpME03dTZGLUVnUkROLVJNRjJVRTJvNktEWERzeHhIWWtrV3lrNmNqcTBzQWdpaGJ0X3c?oc=5"
     },
     {
-      "title": "美國就駐日美軍經費分攤問題施壓，日本政府陷入兩難",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tbDJ1OWdNR3VYeVRWbU80NnhmbG02YjRaeHJrM3N1MVhDMV9BMzhjUHJHcWVjeXRqNGl3NjZtMFdIdzZkNzBYWGhtc0E0VTUtNHFfYXBoOFZ5Y2dIOFBuLXVzbzdrTV9IUjZ5ZkFpQQ?oc=5"
+      "title": "意德領袖同憂俄烏戰事擴大",
+      "source": "metrohk.com.hk",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdXlRTTQzN3c1cGIwX05ucGVsWWI1NmxIaGxiUVlQOTQ0V0lhWFpvY2xZZGhPdG5WUjR6cC1SNXlSaXRhd3JxZEozRkFnU1BsWGxRcExISEN6bG9jSWVSYkJOWVFTWjhqeEhidS1felUyUzVHVXNLNllsM0JZRE90UWpucXJNNVQ2anJ6TUpkYnk1X0lNTGVlMmJiN21CamVzb0sycHB0bnRXNWpGOVJBRjdReWZLRFVvQVFmWjNyTEk0eG55a2xvUU9DNGNzcllDQzliLWw4R1pMYWZWdlBBUzdjeTBwRFRtalc5NWtn?oc=5"
     },
     {
-      "title": "美國股票繼續上漲",
+      "title": "美股走勢丨科技股造好 道指升逾百點",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNX2ZsTWowMmFqeFZJbEM4YUVVRFF4cHBlVVU2eFRKUU9pdmdjcnl2QXFQVDVjWXZHNXdMNEk0MDJONXhNSVFWbzFMWTFTd3hIV2lzZmN2eDRKTXA1QWl5T0lmRkNhZEpFZ1daV0c4M0tSMkVZNDlGM01FSlFFek90Wmk2eENqVG9LX2xfYkRzLXlFbFgxa2Y2b2tUYnBkWG9NcVRhZ2pTUjN1aXQ1X04yNTZrN1VzZEFMNnlwQXpqUUJPZ1RjZGtFUkNUekJzZE5yN1BMMU9rZUpzZ0VkX0pwOWszM1owUkk1N2FNSkJfZkxES3R2Z2o5QjktYWZQUXFrOEt2el8wVmhISHpQanlGTHA1a0VmcW1kOGlyejNUZXdRTmlHX21QaWtkNXh1T1JnR0E?oc=5"
+    },
+    {
+      "title": "國泰君安國際私有化 明年2月退市",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNWZoWFNfZ3UzaldldURoZ2k1aUpZSURwVGREQTBqaUpoNm9UR193YUFGaHdqRXJHX1FuOEVvblF1cVAzUG8wa1AwdlFyUm85cW9lOVhhMFF2aWRLa0tFbDI1blNqRmZ5Ym9Gb2w1WFYtdkRrNTg1NjA5MFB3R0JrUEswRVRYYWlVa1Bid0gzZTJTMU1jWWRkOW16UzJ4WVU2NVZST09Ic09nUHB0UmR1WWtGTEpqSUU0dDZGNU9Sb1d6WEs5ZGMyNTRyUXVhd2d1VTlhT0J6MXA4bk1KVHl3emx1VGpZNlBSSExsZF9xamVjYjZlMnVxUG1NTGJHNUgxOUtVZ0EwMjZEdVYtdDI0Zw?oc=5"
+    },
+    {
+      "title": "今日外匯：歐元區通脹數據先於美國ISM 和 JOLTs 數據公布",
       "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2VxbGVjMEYxLS1PRVVrTnJZSU5CcEZLeWN5YkhjUHlCcEItcVQwY0JCOEZxUkZydHVBYVdJUWhfZnU0ZkZpWVU5VldCUktsMjI2bkxEeHA3eTA2SFBLV2hQMTNlME5MU2ZRNHFOaE5ibWl5N3IwTHdudGgyYmJBZnB2VzY5dw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQUhVUE1ZdW5yRWk3cWcyMDhHaFVUNHpWTmRKcFhsMVA1NjE4Mlh3cDBiSXN5YXdRcWo0ejJEWFNEV3JWNExTaXBHVy1STjR6aTZCM2VIbnBLVHc2TWFBdERUdlJTUHo0ekpiVWxJOTNFc3U1MWJqV2JTVGNKTndIZVZwSTVtdHZqSDdjZ3lKZUxVNWpMbkp6WVBib1ZQV0Q2YWNnQkR5UHNvV2pLMnJaV3dwV0EwNllPOWlGUjVTVC0zNHd5RXl6QlZGRExfY2c5R05NMHNZb051b0tCY2stTDNnY1lHZw?oc=5"
     },
     {
-      "title": "歐盟稱Meta承諾簡化涉嫌違法內容的舉報流程美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlpTaURVXzdTcGNKY3NXdjVOXzRzMkN0cW5GWDZMVUhXSWdpZFkyYmZ2N29Sd2FKN1RIdzJzVWt4Q0VmZWFRN3V2WWZBT19MSUZTdXN2bzlydTZsSkxObi1SNWhwMEJoOU53NnE5UVh0ODJkTmNWZFZQcGJpREo2eDA4ZTBjMU42V3c?oc=5"
-    },
-    {
-      "title": "國際刑警大會｜王小洪：中方就深化警務安全合作提出四點主張",
-      "source": "紫荊雜誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWlsWG5hWjNHcEJHcjFuNFVqd0NHVklmR3Q2YzhuOUZCVWo2Y0ZQU0VzR2xtZVRmX3JXRmhwM3R6ZzJZZHFDOVdYT0ItTmkweHBvWlZnN0xmOGd0cE1wa3gzRjdLUm9LY2pta0FMeGFfc0k4VGJjNWxsNW9uMG55OVd6YURUU3dEYWRlUHYtc2w?oc=5"
-    },
-    {
-      "title": "霸王茶姬發佈Q3財報：全球GMV達88.78億元，淨收入同比增25.1%，尹登峯出任全球CEO",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRV9WYldlOGFPbGZPR0F1WlBLVGVCUGUxbllUN2oxeU82Y2l0cXlrSkctczNjUGhJZ2M0bjVDUGlLM1FkRDVnYUFJc0NDbWZjQXBRY1pEc3k0MERrTHdrTXl0TGFEQ0pIUzRQTl9VTEZzYTlNNHRpUUp5TXFnN2gwVjJfZzN3bjJRbmc?oc=5"
+      "title": "歐洲「防火牆」再失守 極右添動力 - 20261201 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNNk9haGxVNi1vZGdfSmtsMml1OHdnOXM2bUR2OWRYVl80MjBlckp3T0d0MkxZTEpuT0liankxd1NianpTWHFWaFAzczMza2dMdWxuMnVYSVVSV25iVnNHRmN6MERrVjJZcUNnZ2F1UC1iYnJGeXoybFBXQjM0MU9TdVpzVFgzMGhibFJiendYR3J4SjJYTGFxWnpnSEFSYklzUjN6Qi0wVlg4QkZKdWRNaTR5N05ENGFVVnBrRTN2LV82ZG5WODFrZ2VZcDRyeU1CVW9hZkJsUUdWRHlXcXpGVExUR2hMbGdRcmtnLWYtUlN3a24wdnE4V1g4LU9kUThrTUJzcDMwalVIYVFVa1hfWXZ0SVFnalgwRFctQzBZXzhuRzVrWlV6MjF5VWNJZENnbFR4ZTctYWJjSy1TRVlrNzR6WW8?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "大摩喊買美股：牛市下一階段展開 趁Fed政策明朗前進場",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRVNxWGVyZlZ5Q0NzbjdVeDZvQzcyVkdUak9DMjMzWkxIS0xVQ2pmQjQ3Uy1TWlRhcHlpcHJIb2hleHhMRWV6Vko4OFZPbWNacmI5U01nRWZubTNHMV95RXphT3ZNYlNYZ2tYcEFGR0h6MkxFVlBYclpuNzVWQ3hfc0RUMWJtUHRoZHl5R25TbURWTnUwaXYwLTYtazhOX21MWlZZbS0yNTVENndwYXY3N1g1ZnVhV19rV0h2REJKMzZQV1h5OUFLNTFfSG5PNmliYUprRU1IWll3aDM5VjM0UXFiXzkzT1dPUWRIT0s1WTJjZVJrRXJWM1dva2FmY08tdjlCR09sQnlQX2dmT2YyS2VDaG9LX0Mtc2tfM1BudUFrbDNQb1pSUDJhRk5FRG5XYjY3dFl6NjdZc2J4SlgwWUMtQmFwZzlYbGVGNjU5SFcwMF9rMUFEVEVLZEhEZWhmOFE?oc=5"
+      "title": "科技股高檔震盪：美債的避險功能回來了嗎？",
+      "source": "CME Group",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80SU01RWJjSnlRSlpMcDVtVmdoR2dHM1lCSWs3ams2QnRLM2pjSXNoUHJYV0RHa1YzZ0xkSlBwMXBUUHdycnRrYnlpTmVhR0hlTG4zLVYxQXpCdEZqbHRsRUNJbG5TZ054Y0dGeUdROGxTRFpSLXNMWmwzSWVkTXc?oc=5"
     },
     {
-      "title": "大摩：美聯儲不確定性消退前就應買入美股美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "更新：華爾街股市盤中上升 科技股造好",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0lVMnRnRXM1S0d3R0dUdUltTzVqZlE3bzdGVjBoUngxTmttZ3BXcmpmR2J6QlpXMVBveUg4VmlvdHlYY0VuOHpVSEFJc0tDTGhURGowS2R3ZllqRkZOUjUzTDVuZ1dVWjBUcjV4dExhU0VPUVczajg1V0E4cTZ3djE3ekluejBWQVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkltcm9pU0FlX3Z1ck0tWU9nTTFHb0Z3R0ltSEpmam4zd0EyYnM4SnMyZk1SV0ktbVNJcjFkcWluLXZCTEFBRUNrcGhPYTN5TXlBNEdLZGxpVzViOHdNWXRERHZBWFVDSDI5cE1zWU1PdWp3LTRLUzZncFlUYVVNd1pRNGh4eTc4bDZnNWxJUkNxNmNxN0tLZmhpZk9vanNuN3c?oc=5"
     },
     {
-      "title": "Keysight Technologies內部人士據報出售價值3,854,872美元股份",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzVLUHBzRUo0SWswNmpTMWVTLTZORG8xdTBtUlY1RzZoZFdkblh1UTF4aFlKQldUR0sySk96TTU5ajhuclJHZUFrLUhZTEVkMG1wcW53eE5zdDVHWHNVVENNaTFQQ1dfTGFYaVRRVjVaY2F0TS1BTlZtWXAwZDc1M21STWgzOTZxV3E0?oc=5"
+      "title": "美股初段上升 納指升近1%",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uS1pQZGZsWHVZaTdNV1cxdVkzTV9HTi0wNmpCVU5QSk9mZTJZTFFqYkx1bF9PR2NNMlpickg4eml4WUVZQl9oN0JCSXpUbXZ4aUhaaUpPY2pWRXFpbXFEVk9JWFBWNTNrdGViWndFOA?oc=5"
     },
     {
-      "title": "歐盟稱Meta承諾簡化涉嫌違法內容的舉報流程美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlpTaURVXzdTcGNKY3NXdjVOXzRzMkN0cW5GWDZMVUhXSWdpZFkyYmZ2N29Sd2FKN1RIdzJzVWt4Q0VmZWFRN3V2WWZBT19MSUZTdXN2bzlydTZsSkxObi1SNWhwMEJoOU53NnE5UVh0ODJkTmNWZFZQcGJpREo2eDA4ZTBjMU42V3c?oc=5"
+      "title": "大摩吹奏「美股十兄弟」 谷歌應聲爆升",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUVRkX185dnpVRFdqNkNNWjJySS1QTUtJM0NXLUhfZTFzSDIyenFUUmVlbHZJZUc3blRDMjlTS0RiREptRG1HdzhqN0JzWTRjdGJSRHBvXzBlTGRsd3l2elJGdThhY1NVem43SUlnQjJEMlc4VU95U1NjZjVDTGhlYTJINWlLNndKVm9hQmJVTXlVQW95S1ZmeEFtbnJyN1loVkNPYVg4XzhDcDQ5STJBNnU4Vks3a2pQNkdWak5pdk9BSXhnSl8tYmFEendkVjFVMDlFUXc5emZCTXFvRFVFNlNuWXhxQ2RRamNOdkVsVnptajRjMHFQbDh3TzdOeld3dUJEWE94bDNFX2lDZmpZ?oc=5"
     },
     {
-      "title": "美股異動丨Strategy盤前跌超2%，遭MSCI正式移出指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQek9FSzRPQ005SEdHZlp6eEtGS1hHXzl4ZndiTlduYk8tbTZnUzVMbV9fdEU4YkVMajRrcklYZ0Q1bm50MWtGUGNuc3dDc2VyeF9KcWlIdEpNalAzVUo3eHp2aVlITExybXdpZnlweWRONVloZ1hNRVJjbENmTDRudnNrLUlXLVFib0E?oc=5"
+      "title": "美股｜科技股造好 道指早段升逾百點",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOcXNYRWlMY3VyRE5QT1pLNVAzV0luamFqWkZNQVhKOEl1aUxOZUt4a1hDM2Z2OHFZM2NpbTdKUUZNMWhEVEZTRDkxMmdNZnk5NV9tRUh5dVVKNC1CREVmc2s5UHpYVm1xSl9lZERaaWlUQ3hrU3VxRVZDODlSYnZNMjVSczNqZmNuN2lyaXN3d3RSZHdmY25OemlGdENrQk03UUxlNTVIeE1lZ2V3cHp0X1pzcXVPbGdFeEhMa2ZOWEp0UEg5bHFIbGdzdmlfeEFteUNNdkJQbWt1OTFRd0V4RktzM2lfVDl6aFUwRTR6elYyMUJPcWZzNkxybmcyb0VyVXZzX09ScnctVnQ5Mlg4al9PVnBmemM3aWJKWVFaTy1lalFBcS1KdWdjSmg?oc=5"
     },
     {
-      "title": "美股異動丨英偉達盤前跌近1%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbG5XMWFkNkVuU29TOXZKVFZVX3RPRkFJVE4yakRFZXYxejU3TDY2T1BocHRuT1hVVGVRcktRTGx3ZU1ZMVpXemp5a1hpQ2FwUlZUOW9wQm41X3lOSnc2Y3NRUGdjWXhjUVZZbGZ5UmhWR0pNbHhlZzRqamlodWFqMEo1bGpuWmQtYWc?oc=5"
+      "title": "美股走勢丨科技股造好 道指升逾百點",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNX2ZsTWowMmFqeFZJbEM4YUVVRFF4cHBlVVU2eFRKUU9pdmdjcnl2QXFQVDVjWXZHNXdMNEk0MDJONXhNSVFWbzFMWTFTd3hIV2lzZmN2eDRKTXA1QWl5T0lmRkNhZEpFZ1daV0c4M0tSMkVZNDlGM01FSlFFek90Wmk2eENqVG9LX2xfYkRzLXlFbFgxa2Y2b2tUYnBkWG9NcVRhZ2pTUjN1aXQ1X04yNTZrN1VzZEFMNnlwQXpqUUJPZ1RjZGtFUkNUekJzZE5yN1BMMU9rZUpzZ0VkX0pwOWszM1owUkk1N2FNSkJfZkxES3R2Z2o5QjktYWZQUXFrOEt2el8wVmhISHpQanlGTHA1a0VmcW1kOGlyejNUZXdRTmlHX21QaWtkNXh1T1JnR0E?oc=5"
     }
   ],
   "events": {
