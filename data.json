@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-01 07:15:26",
+  "updated_at": "2026-12-01 16:15:26",
   "gas": {
     "current_label": "12月1日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "12月2日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "147.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "城大創意媒體學院學者以跨學科創新拓展國際影響力",
-      "source": "紫荊雜誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHJ5TllFbnlBak5LcXZwNVhlYXktaXVDdkszZEJwOU9FcDB5SUtHaGN5cHU3dE1acER5QjhLY2xjbWdyQW55dVQ0WUNLMkYtbTBwTjNNbzJBdktxblBEcVBlcGkyNUV2ZHRqeldseHZ2NEgxNXVSYTlhV0E1VjU5WWh6aVh1V3p0ZUxjb3Z6alY?oc=5"
+      "title": "伊朗安全高官警告炸美中東數據中心 - 20261202 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWTh5UkdoS1pxSndIcDVPT0lJdGlGYkVXQ18tczZSOTJpdnVxanJpeEd4eTAycXhHRE14VlFMenFTYzJGWi1ybEJoYTBWbmhLVGg5bHNTQlljYnBrOFVTVXBtTDdMUW92czYwcDdTNzdBaWRrUS12MWtfVDlKb2hqVThQV20yYUJlbjRucTVkV0d1QjQtbjJLRE9lS2FRaVozUUlaOEs3VTdXR19KV2F2TWJDM05ZU0lma2lCM2xQX0owaE1mRGV3cU95b014X3NKYjVLaVI5X2hkbGNIalhYaHpCcm1WMnduY0tMRm9pY1VhQXBFQVlrX3lOcF9xMVd3MGJMR01NMVYyNlJZX1hzU0NySk1OdXNrQlAtdktvLWxOYVVYZVUtTEhUbTJ6N1dlWjJnUjB6SkJZLW9OSW1zV0M3LW1EVnVVbTZJRlc2cw?oc=5"
     },
     {
-      "title": "美媒：特朗普認真考慮美國政府入股英偉達美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGtHWFZ0YVdWbU5odFAxel96WWx2YzAyTzF3M3k4cTN6b0wzY0t4S3NXNV85azEzbDFaYkFaYUlHdG9Pa25rRUFyQThKaHZRMWpRNzZHTGJ4UEdVcmw3Q0lZMHJuQVJnZm1HcW1XbjdNM29yLVZTaFExV24zOTA4M0lMM0pqVlVxTXc?oc=5"
-    },
-    {
-      "title": "Anthropic Claude Mythos 5.2 首登美國政府雲 只限核實團隊",
-      "source": "unwire",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWpNcldlVHVJaEFLRExkdXJvRXExRGNNYmJxT04wSktlNzN4aHBoMGZVTjBkRkJwZVg1QllYSlZ3S2d6WnhDN2RxMXRoN2ZPY1NZUEY5NmJUamp0R3dlcldBV0NVODE4ZG03YnQzbkFSRWxsOFQyVGV3bTFjcnlJVG9xTUZ4aU84bXc?oc=5"
-    },
-    {
-      "title": "美國供應管理協會（ISM）製造業採購經理人指數（PMI）會加速美元回調嗎？",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZzRSMDU0VkZ3d2ZzXzlVQlpiVmxubWpsbWc0WDVYMWtnNjRiZmdFZm9PRE9KRVRZdkUyTkJYc185VmR2NXFqb2dJWnU5Q1gyU2RzWnltTktSR1dLY1JoOTBZM2hEaGVtUWxOUXBiTlkyWFF1VmV6azdBZ3JKUG43OU5wTmZBNFN2a3pDeDlaODJPVTZaS0c0ZHFPT29PVlBqT29DVWxGVFJZcURtaVFmTnkzS1hEUlpxY0pkdDlOQVdkZkY3dlowVEJaVHkweUU5U283YUpsVTdoVmJiVDl3b1RIblE4ekZpTkJtdVk3OGxRXzRJaTVkWnBEWHJNRml0VlE?oc=5"
-    },
-    {
-      "title": "北美來鴻 - 汲取烏克蘭慘痛教訓 加拿大聯同歐盟擺脫對星鏈的單一依賴",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOanlnblBuUEZ0SVhRd3JYTmJwM3N1cmlZUmhSbHE0YlVPT0dxbXlWX1hIMEh0RTVuWGlCVkwyaWtVYTlyOXJMZG1QMUNlb0Nmam5YUHRpNEFlQlBKdGJhSzJwc1lJd3hONVZoUWhLTXFtQU1jeFQ4VnVZampHcDBxajRKa1ZQdjFlbjRvRmFwTEM4SjJvdXhIUzNnUzYxUnpxdVVtdmJyaHdrY1ZOS1BKNUhTMFB2WHNUQ2hGbUZ2cHZmMTRWdzNCUWxJNld0cy1OWHpRNG1ONjFlclV6eW1qbGU4VFF3NHd3bE5uWDl2UGxiYV9taGVMTnhzenBRenFZYnBGSnpRNTlMOWstQW1ReVJWS0dNY0tMelE5Q1dfOXNwYXpzcWZEUG1fMF9oRW1ZdGxOdy1lYTg5SDNhVkFNOG4wMUxHUENQUjNaRWM1c0xuZHBMa19wdVBCcWl2TTdjSEl5a1V1UEVweXhVZkdTNEVYRzF0TmZIX2hTRk9wRzNtUVBsS19Qa0pENnFtNnJnbXVjMjBpd21ZQVdCUG9rRG5GYTZFV0Z3SFIyWFg5Rk56UWwzZlZoS1JJZG5US3lRdGhIWTRmQWNzNTg2V3kwYmd2UWRyTGloNVlZd2tnb18zUQ?oc=5"
-    },
-    {
-      "title": "蓋洛普民調：美國人對國家滿意度降至18% 創近年半新低",
-      "source": "am730",
-      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPbmt6Qms4LTY3V19NQWxtclVGUlNQOFRsa0dySTR3dllZOVFuQlBUT2hISnZ4SzJBSXc0ZmVrQ0M1MjZUa1V4SGtrTDdmYUsyRURibE9nd0JfajlmVVpXbXRIdTRuY0ppdnZ6T3dlVXlNUUlyQ3FmbEpuSGRvTUs1d3BrSHEtdi16TzExNDhsckZjSGROUFhSUWFteEVmSG1Tald2SWdyMlNfZXBsVVh6WUNISHFGQ1phMnNVOTdHOVFoZ0x4VXJ4ck0xMGFWUFJoWDBhdHpvZWZBZ2NWVGpXclAtb3lwT1hCUWYydTFXUWFFblNfS0xsc3kwS3dwLVhsNEk2eFJYTjZ1N1QydXFxdkd3YmZ3Z0Q0UklLSjlObk5ISFBfVWVoVlVpeEhPV1JEd2hmd0pMNXNxSF9NZ1Bfa2pCcl80VVkzRG9ta3FqRU5zRlpPeGwxMV9vRTdUQmNzcFVMa1Z0cHpUekppbVNn?oc=5"
-    },
-    {
-      "title": "尖沙咀龍堡國際酒店自助餐優惠！低至每位$120 另設長者第二位加$12 聖誕節適用",
+      "title": "美國消費力驚人 職位空缺超預期 聯儲局加息機會增",
       "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQNEFBd1VXdHhzMkgycXNSalNjQzFHcWZOVl9YR3E3eVlQZDR6bjBNWDZQQXZwbFpqOHV5OXgtWVVBS3hlRndja2tIWlp3bUJNODRJZ1FCNVNrVXRXY3lFUFpRd2xQenVYOWRwWmxGSWVCVFJrSGxzYmxnREE2Z2M4d3lSNE5VaFJ0dDFnM2k4OHoyWjcySDZEZ0hPaGpfXy1VSnpaVHU5c3FUSU1Ha0JDSHpTNklnYXNVa3hhdFd4d2pqZjBpd2stc3ptRGllemxfNm5yU0tSSTY0MTRRTGgtcmthZkVvZXNSZ2s0WXhuVmt0blc1TGxTd2NIOW5EODltZ3BEaVp3LV9xNmJvX29UbTFCTnN0a1RJQlBMV0ZEc0hmLXVNQm50T3BKYlNnajJ6R1ZFdWN0WDNQOU9EdGJqeExqeXFxdUtyZlgyREVUN2ctWEh1d05HTHFEZHVybXN2THFHWlliV0xGQW13cEJJQm93bkNUQnc3RUIyVkpPeHBIc0lTZzduVEZhNlpESER0RU91bTk2UnNwM0xGbVZoSWpFMjJuSmVaZlhqMWtRMDI2TVJ5V1Bqc3pDOWJkZ29aRUJydGdKR3dqQWczMVI0?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWWdDalpIai1YOS1OVTZldXlrSHlJZ0hYYWFYTTc2dzQ0eFp4SDV6bTdEaG1PZmtwWHUtTVk0SU5yU19OakVURDJOUTA3ZDFCamdIcC1xZzNnRUhMRjNlSkcxbUFycWJjaE9LMnVwT0JnRmhlc0dxRGQ0eFRzOTNpSWpKSjBBZldNUGxjWVYzTDVVR3ZjcWdSZWVYMTBjRVJSUlpWbmZDdEl6MUktczVlSTNVb1NwWGlrUDVRekNKRUtIMjNmZVNOX0tuMnJuWGhnVVZYZWk2aEdqX3RjT19Ielk5MndKU1ZDWnpHM0Vfc2pjOWQxM2VIZHVnSFRJTTJ2U191TkRnZDF2cjhIN3VPTjN4VHJ2Q3Vvd2t5OGxlX3lvRWxPRzlNSUNabThRSVRodm02bTZhUVlsUkR4SFIyV3JYbjg5Z0t3UGhfQ2FKT1pjV01zem5GUWZzSEtScHk4ZXNPX2VuMHhvQQ?oc=5"
+    },
+    {
+      "title": "今日外匯：澳大利亞GDP數據成為焦點，隨後是美國ADP報告",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORTFyT3N1QS1UeDRnZ3RxTEVNeTdXM2RmTmVyQjRNX095TmFmNU84WjBMSlY5dE5RTFE3emhhZ3VfREdUZWl3WGxpc3BCMzRVUUJMSU5vTzRHdHhxOGVsVlZTYjRIODNvWVA5X3R5YXFNVGZaRzV2TGZxeDlBLWVCRGU5dkFEVzN6ZnBOSldPUGRBWTRUVC1fQktzMzlGQ3dsOWc5elNia3U3OUtuTnp2d19VcmVJdnZMeUh4Q09Xb2hSWFNVVnZMdQ?oc=5"
+    },
+    {
+      "title": "美國11月ISM製造業指數高預期",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN1M4bklYb2xoTUMteXFuZS1qT3JCM1hPSVlnazlIenJ6bzhKVnhKQTV1U1BmZWhEdHk5Rk9OOEpacFFjQ2h3cHkyZk9TTS1rVUVackwyX29ILXdLekhMMmxGWl9wYmFHbkV6SFhqT0dqT2Fnd0hyVzN5OXBBMTY2WkV0UUtfZnRhM0p5UkJzUlg0UU9BSnc0SUcxUzRrOFFScTZJX3pnZVkyOFQ0OXQ0NER4czF5V1JCcUtTQzR3Q0UtSDNfd2FQcWZnZElrSjlVSHpTbWtPWTBOZDJ6a3M5S1AtOV9FTEJfalEzZkRCZ2JTV19YdEZhdjNVdw?oc=5"
+    },
+    {
+      "title": "48歲楊謹華被指懷孕 肚凸凸現身美國 - 20261202 - 娛樂",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNeXNwZXZvQ3RhQ3BlbVhWWUxmdVpnRjFxOGExTS1VRDhXaUVqb3EtVkVjTjlvTUoxR28wSFRBQ05ydTFLbzhoOUEwanZYZlBvQ0o4SFZud24tRTZZeGRjQnVsd0gzN0xVVHhwZGRjcnFNOXFCMzZuYmhCQk1wMGxwUThISXZMODdXSEZHOWU1MXZqOHp4WnEzMnJiUVJQdE1OYldCN2xJdTNpenkzbXQzRi1ITXNUN1BUb0lKMFNrUFNza2ZEMTh3bUZKWHpqM2FxQlEwajlrSVRlWE44N05iNm5FLWo4SXJ4cktMdEtsa3F3VnVUUm1uQjBVSU5NcWd5MUx4NHhRcDF5Q1pXb2VIWERHTUE3Z1Y3WnlxbGVlUUJ6UF9BQWZSRFhJVVlHU3Q4UnBGVVlVVW9wcmZ0cTdMRDFCdHMzeHc?oc=5"
+    },
+    {
+      "title": "超級厄爾尼諾致旱災 太平洋多國陷緊急狀態 - 20261202 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPbjE0cl9URWxhU2UzSkYxQXFlOF91YnpNYmlFVlh6cWpWaXZ5LWctRHhqQThyLVJHSS1PM2p5c2NVWjJzUDY4RUpNZzRMMF9wMFhvdFIyNjVobmhycVRVcTlaZEMyOGpaSURadTdCRHlydDJ0aE1QVy1RaWU1LUVVTnUwY012Z1JVYlZOX01NeEdTWGRDS05wRktwOXR2aTFfZklFX0FGM1dFYW1FOW1DS1ZHWFRWcGd2b2NNTVJvZ3NKdk04eTR6ZC1qMVB0SkVma29ITEU0QVRNcTlVVVl4OGVudG9zYk9CbTJoNzlwUmRscERoXzVaSXY1SUtGOEJBLUlqVVJra0NwODRYT0JOSGQ3dXZfeGZjaEpTQUdxTF9BYklheDlfdkRTRWpUcENzWk9LZm5ObXN2cG5mclY0aXl6ZDh6dFFJbVR2eW9USXpPOEJFRVotVkhzVWNrREZCQUhOV1BfeGVDRGpzVU8wcVpROWQ?oc=5"
+    },
+    {
+      "title": "12月1日美國主要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclVWVWZvcllSQ1p6Tms3bElTVVlkWEtaY3I0YkE5T0EzckR0S1VDQ3dzczBVQXNtYUp6SmVBYVNhV1JjOHNGM2w4ZUVyRzVKOUpxTWxEblJrMTRWWVJ1dFVqcmY4NlJIUVFrazVkTWh6VTAwbF85R296VVhqMVMxZW5XTU5weldRb0Qw?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "AppLovin VS Reddit：哪隻科技股更值得買入迎接2027？",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOT2JNZXEyTnFfckZFSzZsRkM2WVhkVkp6MFljc255ZE1tQXJYNnZkRVRaZXlMN1Z1MlFnVE9WeWZIRHJPUmdGVTdyTzVHNnRRLUdmd0hmSlNwWjBUdXplVUx4NEstdFpNU0pxSmh2NlR0Z3dSTVNNQjJvNzVUOURBLUg4T3NLSDl4ZzBLSVpmMTl4NWFncWxudkNMcVQwTVNhVVgtNm1CVFZIN0xMZVVuS3MzNnM0RTJtWmNENkk1cjlHYU1LMmRmMkxiMHRHNEhZdWpiWDFXZ0diZjd5RGZ2UTVLVFVXTlpweS1pYzU5eWxaTDY0U3NGWW5lT2Z5Sm1yNk5BZUxiSjdURmdG?oc=5"
-    },
-    {
-      "title": "美股異動丨英偉達盤前漲5%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "12月1日美國主要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUFEQnRaUGIzalY2cGJrYUtaUzg2c1BoYld1RldQMjZwQm42aktaSnJUUTBiMHdWN2VhSExWYXdwcENGdTdOeGJjMWdqRlI5U2NwbUlHNlJ5ZkRGRXVLbEhDYklFMEpJV2hsWUszbE13QWNGV3NmNGdmNWtqX2VlQnZmVkZSS0ZlYVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclVWVWZvcllSQ1p6Tms3bElTVVlkWEtaY3I0YkE5T0EzckR0S1VDQ3dzczBVQXNtYUp6SmVBYVNhV1JjOHNGM2w4ZUVyRzVKOUpxTWxEblJrMTRWWVJ1dFVqcmY4NlJIUVFrazVkTWh6VTAwbF85R296VVhqMVMxZW5XTU5weldRb0Qw?oc=5"
     },
     {
-      "title": "黃仁勳國會作證、Fed議息兩大考驗 輝達還能引領美股年終反彈行情？",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQa1FzRklqdmUtRi1wVTlfaVg4UHBOb251ZTBIZGE0bTFJdm9fZmNmU1hKVDdteUF2VkhCZnNXY0tPZ3Fsb2V4VEQ1NE5NaDRydy1uWFJoRDhMVDVKRmJtY1QxMGx3OTJNeGJlQmdkaFNDU19TczUzeUJfMnFQX0xKY3dRbGg3SkVBZUR0TFBsVHh2aUVpX3V4TWxTUHhWdllaMUpDeHMyd0FNTHdKdDY1VGR3TEZMcGtaM1lTSE9WcC0tVGN1NE5WWWdyTUZjaE54TEJOdDdTTk5VQmtSWm1VdDNHN01ySm9nR0tLTFF0YVZlbWRqeXpWMmtyVEc4QmRFNmsxX2dBYzNnZHRTbkFXZVRFQ2NLMVRUczNGUEdSRTA0bk54SElmVjF4ZWkzRVNVTHpMeU01V1JIakpHdEplTnBXal9PM081X29za2k4Z1Jibkw5Wmc2eWhPZ2syQy1LWXdhd3hQXzUyOGl4QjQ5Z0xjM2p0Mm5Dd0JIVUZwVm5BSzdyYTFXQ2I0bXlpUmVyeWlMSnM3a3F2NjVnRlVzVHllN0ZzQlYx?oc=5"
+      "title": "基金特區：安聯投資：AI屬長線增長主題 美科技股以外 留意亞洲科技股歐自主相關股 - 20261202 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxNWFJYRG5RaU9aVWtXZmFmTTVwTXZtX09KN2lxZ3NpWmxOMFFJWGtpLTVLYURrQ05zdHdCNXJyWUYyMUNvY1I5VlBvdlRrTmpjUHRSZGdXbDF3MU5WOWhjdHUxYkV0ME1JWGcyTVZDT3BGYy1ZN3NXbjVqaGliU2hhdnJINDdoOGhOT25HQ3czXzB2VERMa2hQb2ptUThkdWJfNEtndGJ0SWdjc3dOWWFvRFBBVFY0VXRPNm5wUjc5ZnBmVjFjYnlLbVdMZmo1UnBROXZMSEFJaXNzaWh2QTBBY1FhTXpadE53VGVLTzhmTVc3aFNyQzBRX0FIZkpVYnIydXE0QVc0ZTY3Q0NVR1JtZmhNSWl1SWRZa3lDTEJDV2xhUFVrQm1PWmRadWlNZTVUMFgzeVhQOHZ0UDFydFJiLWl2clhiQnJXeW1iWXlCSHd6ZS1ZQWR0N1dFUEFURnQ4dk93MVRCVHR5dDRDeDFIT29CYXAtQUJtQm8wNDVxOGpIZmlNSGd6Mi1NNWdQeUtGTlk4MjVsRlY4Y213dGRkRUoxQWwwMzRPVTNrQW5CNE1jY1VwLUJmQmdjYlo1cktZM2pabWpTWkRmcFVYQUl1OFJYcVZFSTRUcWxBbDZJR3NBOXpOd1kyT1ZRekVVNzN2RExOeVJmUXJ6dTJ6ZTdydVFMRXYzYzZUYUtUcHJ4YkRyanFPMFllVXc5QVMwSmNGMFZBNmo1UUdUa2hDTGpz?oc=5"
     },
     {
-      "title": "大摩重構美股量化選股策略：AI投資邏輯轉向盈利兌現、估值與研發能力",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0xYRkozVzJabGktUjE3SjM4a1dtU0ZBQ3BUcWVuQThyX0JWQ3hKRHppcjljeFFnRXNoQVkzRS0tbmwzWGxqUTViTGpESm40ZjdXMlJkRlRJYmVYTDdFMmFzMzFTSE5XSTkzUzhRd3VxQ21fczZ3dDR1b1dSR1hhY3NmN3FvQTF5dGc?oc=5"
+      "title": "美股初段靠穩",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aMEZILWJrbmpJZUNVai1xWDMwR3h4c21oank4MGREOVdIYmU5bU9BcWRoQXYzeG9qS0xKaGlnV1JKMGFiMjhFRjBRLVJDbE9kSFAySjFrX0VRUFZLRy1zRkFMNjI4VEJMV2N1TlNKSQ?oc=5"
     },
     {
-      "title": "美股異動｜Robinhood盤前漲超6%，擬於明年1月推出股票和ETF週末交易",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORWRJMDBpN281amNyTGNHMS15VE9WNWh6dG1kRHQ2aDB2c1hacjJ5em5vMGt0Vm9feUpheVpXcDRRUjNSMzlVTmFRNVotTk5oeHNmUTZyV3pxSWVoNjA3RmxuOTFOcmp6SVpKejQwSDdiREw0Uko2T0p1YUg2eU55X1lmZFhTR25PRHc?oc=5"
+      "title": "美國消費力驚人 職位空缺超預期 聯儲局加息機會增",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWWdDalpIai1YOS1OVTZldXlrSHlJZ0hYYWFYTTc2dzQ0eFp4SDV6bTdEaG1PZmtwWHUtTVk0SU5yU19OakVURDJOUTA3ZDFCamdIcC1xZzNnRUhMRjNlSkcxbUFycWJjaE9LMnVwT0JnRmhlc0dxRGQ0eFRzOTNpSWpKSjBBZldNUGxjWVYzTDVVR3ZjcWdSZWVYMTBjRVJSUlpWbmZDdEl6MUktczVlSTNVb1NwWGlrUDVRekNKRUtIMjNmZVNOX0tuMnJuWGhnVVZYZWk2aEdqX3RjT19Ielk5MndKU1ZDWnpHM0Vfc2pjOWQxM2VIZHVnSFRJTTJ2U191TkRnZDF2cjhIN3VPTjN4VHJ2Q3Vvd2t5OGxlX3lvRWxPRzlNSUNabThRSVRodm02bTZhUVlsUkR4SFIyV3JYbjg5Z0t3UGhfQ2FKT1pjV01zem5GUWZzSEtScHk4ZXNPX2VuMHhvQQ?oc=5"
     },
     {
-      "title": "美股“避風港”不再安全？“大空頭”Burry點名做空十大藍籌股美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkNoWHhBcnZBcHdBYzdnMi0wQ0otSWtiNGlwbXIwb1JwTEZqS2J0MTJBQVpxU2lZRHFfbFFmLWo1MEhfdUxoYlFCRDRKUy1qTE15VENEN0cxNmtVczNTYWkyOFJLXzFuRm9iVTdDTVhqdUlocXhtOEgtc0IxenJkekd5OHpUallaeFE?oc=5"
+      "title": "納斯達克指數和標普500指數觸及兩周高點，此前受挫的人工智能板塊趨於穩定",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sMi1YVWFPYURCSl9OMW1JRWNyd214aU9ZLUI5Wk1fcWwyQWpZRHdRU1dpLUd3Z2dLZm9PdkFBNUR6bDY1M2stRnNIb0o3X0pXN2dyYjNjTXhxd3JyQ0lZOXh6Y3ZLOHNIX2Nta0xtZnhoMHgxUE1V?oc=5"
+    },
+    {
+      "title": "美股動向｜華爾街擺脫2008年來最差11月，AI泡沫與聯儲局陰霾未散",
+      "source": "etnet 經濟通",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDM1ampQcEd4WVhVbnl4cWRzYWZtTVgxMDRFbVVsTU01UVhsalpHTjRZbC1BcXp5bkh6RXJjdW4wbGotTWlZcjYwdndaekdHcVdURk8zU010SHlodTJFdmdpTnd4akVCMHMyU2luX0hIV2ZDYVN3R0tZeVhoMlROWTZteUYxTVlmVGdZSzBIN0RGM2RJejF3WVFacW1GdHkz?oc=5"
     }
   ],
   "events": {
