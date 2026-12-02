@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-02 07:15:26",
+  "updated_at": "2026-12-02 12:13:42",
   "gas": {
     "current_label": "12月2日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "12月3日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "151.9",
+    "trend": "↑ 明日預測升 4.0 ¢",
+    "trend_class": "gas-up"
   },
   "news_world": [
+    {
+      "title": "自己的光刻機卻不能決定賣給誰？荷蘭首相大呼極不明智！",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOdFMtd3BQTUNTckV5QldubHVuUFR4TnN0M3FncjVjRzJnNDR5SnBFanctZ1lXbXVaNzBLS1U2bGR6aG1FR3ppa3l4dnNmZUpGUDZqaFppS0RSTjkyMkFmUksybjRfOVA0VWZRaTBrbVlwcC03eG9ZRWFteDljM3FnZFczRmNCMHpUdzdfS2l5V1lhRGM5c1BvS2hSR1VtTkRLY1J1SVhLSHJQbHZQeF9PV19tZXpfdVZBMUQxU1pmemJhNVRRcmxUdzcxdUhsZmVVV2NocVFiTjVOcEwya2FPZzl1STVUZ1VyblNId2Y0ZTZoemx1SWVFV1BScXhvallkWEhiYlZRUmRrTk5OdHUtMjZsRjZ4Z1JWNWZSQk9yZVFqRHR5NHZoa1BLdmpzUkhPUnVOZGdvUU1WVTJZbXJuWUpNOG5teE5Qd0w0SmQzSVRHeDItSy12UEpUNTdLYm9yb0hNbXNubGhIaVRtMFc00gHvAkFVX3lxTFBFZjB5QU9URXFaSDVOczdrSV9JR2M3LXlkek1WVDFScmFTdXI0Zk9lZ1FRUzZDa2E5aFA4V2E4R05PWnBxdndwa0J1ekljemthZ1BtZ0IxdTdoSnZkMkFYQ2RSLXBBQ1RiZ3Z6TVZLUjRiZENtbjJjbGhTcDRsZV9RSklZUTNHVjlOdC1PaWpkUjVMcy1FT2JLWlkyZnVnaDFRd3ZWMzZxc2RrckZZLVFFb3AxbWRqazZlbEp2N1E3bW5YeVQ1SEZBaUtQSElraXhuQXhrQkkzY3FBZEUtVm96TXhSZDRiWGx0cS11aDN2a29VNFhILWpremVpT242dnU0UkNrVGlReWZHWlk1c3psQWpXLVdFRWN3QzQycHV1UDBZZ2NKbEZRa01aM1ZnRlR6Nms3LVFyekZ3UVNTQk9LaG5yUFdMWmFyZkJlNksxSFNIbkRBd1RVOThVdVBlRFdhRU1XTlRCTVNFNVJReWM?oc=5"
+    },
+    {
+      "title": "建銀國際2027年投資展望策略會在港舉行",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSU1LNmY1N1N1S2Fadm12RWdESmxfdzI4bmEzSHJxRE1JMjRaakhaR1RsQkQxUldiVGtOZm1kdTRXTk9PV0xiU3JXdEZjd0ZhS3hOZmNKdEdzUExMTUlyU1pTeXJIWHJjcTZYWVNWd0d3S01xd3hoTG5yUV9GMk5uMjh5LTlNWFNLYnlXbHVXR3VOdUVFdm9ORTJXZjl6emVBcmdHQktYVlVNSmQxRDVzcDJ5X0E2ajhuU1l0aVMwZlUyZ1VYdWVnZHFvRG9VR3ZUX2lxZXUyUnZacFc3TkFYTjh6ZU1EMjV0Z2MwY1hFY2VjQWE3SFlaQlhWMFlnbVdJTV8zbnk3MkNFQ0hyVTIxdWRSNFcwaHpPbEVYdUZpdldfSFk?oc=5"
+    },
+    {
+      "title": "美國當週EIA庫存數據六大看點一覽",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mSmJ2RC04SnRpeXE3ZFc3MjI0NTdId3JHU0VlMnhVa2wyemRIdENKRXZnWW5wVk5DUWJsQXBaNXNlbXpMQ2VqWk9qY2lSV3NoNkVXRlg4dGwwT2Fja2ZveUdEczBYdzR2WURjT21Mdw?oc=5"
+    },
+    {
+      "title": "美股走勢丨投資者評估利率前景 道指漲逾400點",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNRFFzWXo3VWd6LUFmRTl6amNhOGdFbzFGdzN5OEJLcVkzV3RFZDRSTVBaWmRiTkJJZ2l5UURLcU5kWWdnWnhBXzRSelZUdXRhU3NaNmZzNlpCVE1aV0tTYkZHTWh3NnhkX0V5TFhnN2V1aDlfMWNrWjdwRTJvUm5Nd3B1ekI2WUhWa2xGQ0JsR3VfUG56WXZCWi1CdVN4VlV0eHo2dnhOelBWbzFjLXNSZlZOZjh4a1IydjJjejdvZXBmUloxdlBQS3pINHNRR241dms0T0d1YTIyMHo0TV9UdHJLb0wtUEk1UjFEd2VZYmVBZHNOSDBDSXdJaXhiSlZNTWlrb1dvMXBycEowV3A3ZGRuNnV3OG9zeWhLN0xOWFJLOGU0enV3NVNYcWMyX2tIU0ZiR1VMRXlUWHFRMktqV3FYcTZjejhicUxueG9EdlBUSVJha2l6bDlB?oc=5"
+    },
     {
       "title": "全球經濟指標",
       "source": "鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5"
     },
     {
-      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xdlJKWU5vWDZFYlVBcHVtajJETHVad3FYa1R0UWppbHNiNEhRaWhtWFM4eUdPMlowdnlxRjVZLWNaa1NkcnBvajJJWWlXaENpTmlfeDZmLW1ycHJDQWVCUkVqLTZWX0HSAWxBVV95cUxNSS1kWk5RTmZZNHFTY0FoR0hkajBQTFZxa2xPWFcySFo0c1QtN2pJU21oUmdSM0NSbDFBblYwQUQ1dzVneVF5aGZvXzJNUlpkTjJHN0RyX0FHdGpnTy1BbEdiZVAwN3puMlpMRlE?oc=5"
+      "title": "9國成立全球首家“防務銀行” 誰出資誰觀望？",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1MHpmUmZpZkg4SVNvMU5nVHlCNGRpUllNalp5bFY3cU5PNFVacFFXeUllQUg5MWxCcGs4Um1Gd3BESDUxOW5yS3B1OE15V3F2d2dsSm9ZWnN5dUtldGYyQy15aFFHSXBXNGlkY3A4VQ?oc=5"
     },
     {
-      "title": "俄烏戰爭｜波蘭促北約考慮在遭遇襲擊前 摧毀俄羅斯導彈與無人機",
-      "source": "am730",
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxOaHBxOWdDSmltQy05dExFR2JhdTFrMUdLRXllY1YxY0xmT2ZOdzJuUWdmU25vWVRQYThNSE9IZzU3WHUwSW0tNi1lTnRJa3lsU2JhTXZrMG5ncVRNWkZVR0ZlU0loMzlFdGxadzBEbzVRZUMtdkZuNVFRSWEtY1hFNTB4VzBPWnIydjBGVk1IaThsRy1WRUFrVEhscXZhbVRIRG14Q0ozdUR4blpyc0NUVnFjTGVJY2M2emRFT2hUSFBvb1hQY1VyTS1nQVlTTmYwb0p4TG1FdGtGNFBzVzUxaGwtSkRLNmtGUmVaTGh5c2NiMXJvNU42TmhLQUZkTjEyMFhwYWhRNDhmeHJ6MUVnYmdKaVRnY3BpSDF6TjRUcGhvNlgxRWM2SE55Zk1Ed01ncEpmcVNDSTlVZ3pCVU02TE9ueFBfdWdjdEx0WmdTWlhuQzFfTXlHV250bUM1UjdwWFJid0RaekVSMHZzci14X1lrMVc0Sy10cXdxVDJGbTFQa2dlTDJTc1dXRzdCc19EX2ViMUhBWUtZdlpGWnV2dy1KY2NOQndTTHlXUm1Tbmw3QVFy?oc=5"
-    },
-    {
-      "title": "蔡思韵首演韓國電影《青魚》 挑戰失語角色衝出國際",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOYnNJTE1RUVAzQ0Zqd0dsUW52dk43SDhQdDZHVnpwd3lPQTFYSGJYWHZnUnNoOFdpQW9KNmZNTUZGVy1scGhhWE9EOXBQVzNhTlN3Q2tpcGpuOTRVNFl6eXMwSU5TdW5iT0hXZ2x3X1MwMmFzRTRYQmQwb3R3bDloUk95VER4Q0JVSVRGTmh2czVHQ1BmNEdUQjlfb19XTmRMd19lR08yVUhaeGhwUVJ4Rm1jMTBOMW41VWs0ZVVfc0JYRHJ0VmYyZjhuRDF6aU42ekZEQTFMV2ZNeTF2eVFSSVNGcXQ1UUtRcGg0aElKR1JQWDhlcmxTcE1kOVEtTTI3S0xRNVBDZUo1TlZ5Y1FZWWkxQ29fMFZnY0dqTFRDcUFkYkJ2SExtU3FfUGkxTXJtYzhTcGtFWjJPeXROMW1xdC1RT1NjNGduaTFmMy1XQlhKa3dQTnlF?oc=5"
-    },
-    {
-      "title": "法國報紙摘要 - 美國民主黨議員：黃仁勳聽證會證詞自相矛盾",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNNktJRWsxTlkwRmVRYUNHeVdkRHpJU3RIVUd3aUZWYTlCUVlST3lVWUFZODJWeXluVkhINUR2b2JCalZrUDBTY3kzaXpsb1ZqRVl5dWNFYUxfSkNKMnNhcWxvRml0MVd5dXBXMl9GeHN5VWIyQU1MaXRrdVZSYkpMMjZCbW9jZzJFaG9YLVotOFZnUnBDcnlBN2dua0Vyd282RlRib1FtN3d0X1ZMMHRpOGNTLTVuX3FZb0JMNUdFcTZ1NFBpT25idm5adFhQYWVFYjBlRTBRb0hQRVhMLUl3Y3FFcGRYYXZiNGhFdWtKVllxeEdETld1eHhYYVF2WDVid1dycFE0N3NIcmtIdldNVThucnhaV2NEcXR5bHNvMU9VR3hHdHBvMjJnUm9XNE1ralpTODUtdHF3eFg5WjJ4cFZKeHkwNEtabEQzbW5qdXMtdm1yemVEZlhHeDRrWUZ5Z3ZXTV9YcFNoYU9DVHU3bUNqVzEzY282U0hFVkctSG1zY1p0V0ZvMkl0azJOdDR4SGktZzNHZHlpS3pqaG1zUmplYVl5aUZRY1FMam5OQ0piVW9y?oc=5"
-    },
-    {
-      "title": "美國國防部：中國最近在近地軌道測試太空武器(曾維駿報道)",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4VGNRcXVSVWkyWmluZzlRbVNQX0xBLVlmY3RJMjBLRFZPLVY3ZzJiTGFPNnRVeVoycXJZeU00QjZNYjI1dkNXeWcyMW8xcU9uUG9VcTRidXVFTnJZUWpTeHZpdmpmcEx6Q1N0V0k3eUpVdHl2Ync?oc=5"
-    },
-    {
-      "title": "國際刑警大會｜鄧炳強參觀國家展覽區 讚歎國家智慧警務快速進步",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQU3dUUmdaSlpBekE3dmtmejNGUDBFdzkzMGhRZEdHdTFfQmttY1NRZi1oS0Myb3Y0MUphM3pvU2Eyd3FFMUNfQng4X1BzVXRGZGNfNFRpT2s2OUg0bGtPbERueFdmc1ktWUhOSGdYMUVUS1pfeEpsMThDMVBWa1pfU203dXpXbS1QVG9lT0lNYWhjcHBPelQ4S2RTVEUwbkx4SUdlU2VGVUUxVjk2YUFXX01EMTVmSVJtOWdsdzNvREgzSHBFQ21PazY0M1lxR1RzaW0xWS1MVWN5WEI2SWlMRlZrZHk3UVVRamVtcWhXX2hQVFRqM2NlNW8yd2R6TExIUUgwZWZ6VjBhSVNVdHg1QXp2WTQzdjgzSjNlY0NtREw3R3dwZllsZ1dZTk5BSjdfdHNrNWE1ZDVLa3BnMVQ2YlNmSzJQOUlmRktYUHVRbWdWYV9rYzQ3dUFmd1lrR091OF80NUhWcGhCc1ZDTTZqOWJ3OGVfQzBlRDlsZmVOdE9aV3dWYWZzUDRtMi1ZRDJJUkdZTHowZk5MMHpxaHNtbDM0eGxhTkpLQ1RtWEdraw?oc=5"
+      "title": "大國外交｜李強與國際經濟組織負責人舉行對話會 中方：願同各方做大經貿蛋糕",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPV3E1OGlZaG9nOUNLRkJEdDlVaFlkLWhPTV9qcUZQQzJsZGFKcTNrcVVqN25aZ1p2NjlLVkNWVTdYdnRoV0Z0QW5jT3RyazJjdElUS3RLWHBfX004M0p0ZktBRjNzZGpDb012THBZOWFPYzlUZUtfV0RqYzJLSjh2NDVZX25lb09JUjRHN29rVGFVbTJqalNxV2F5UzJOak5LWHNpUnN5dWNVSDlzZWV5RWJPcHh1U0ItMDBVbGIxQzE0eTdMZ2JER1lvcGMxdmYxZGdTT3lzc2xkZ1dPc2N2Y0U5blpadi16U2k5dTNXWWRPYk9JTk43SEVaamhyYncxLXZGb3d3bEJ4blZwUXlTdFM0UUZ3TVNzZEJyYm52WENIel96Mkd3czBQdmNRZkdqLWtCT2FrcHREUHBsVjRtb29iRHNocXN1dE9XTElPeTRJckc0Qjg5UWhDNlo5OXp2c21sa2U2dVZuaEJqSldDOTJNaW93VXg2SkJxZHBlRmRFVVdEM3gyaDlLMExFMjJxeUhUTkJJUE5FTDd5UVdhWHZRWERKSWJtbXFfeHlDNzFqWWhCdVd4UkotVGh2VlpKVF9ZMEpIRlE2Q3Jucl8zbnozZw?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股異動丨Rocket盤前漲6% 公司獲加入標普500指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXVlY2p0U3dWLWhGajhQeU1GMWZyZHdlMjFyZ0dGU2lTM1VNcTlRN1MxVk1Pc1dPeVM5TjlGNTZvZm1idDZrcUVLTkhKQmRHTV9ldzl0cGRjMnB2d1REaVNybWQ4QUw4SVY4c01CcHdyb0xwUFYtWVVJdFdxU0lNeVltNS1USEJNbEE?oc=5"
-    },
-    {
-      "title": "特朗普剛再提議新一輪關稅 時機對華爾街再差不過",
+      "title": "法興估明年3月Fed升息收尾 美股有望大反彈 AI選股先看誰能賺錢",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdWxpSmVDNzY3SzBtWkk2ZFd6aDczU2lzdmV1cGFjbWgtc2xNLWl4YjMydnJGUVpsb1I3Rnl4RmtMM19XUC1hdnhVQ1VkbXBHYkRsTFVXWjVfdG8yNnlBaWlnd2ZrWjlzeThNTzRmV09rRmFYaWJmTTJlWDg4eTlKYW1lazlnRnN2Q1ZSZUx2eS1OWmpFTFE1a2Zlc3V3R0R3SXhMWWVIYWJxSmltUFVIenVnWUpqREZ2VFpTcFF6NzhVbkVqRXBDd3JTcWIyOTN1enpQUmZReXNQQjlzcmNuVGdZN3ROc1phUkVfWmllZ3NaSnVHN1lVaDdKZTM3UTdLNVlHeGpLNWtBMzhEMDNJR1pUcnJIcFoyU0s3VFpWcVM1b1BPYUk4Z3NLbFFDancwWjQzaEFacGhSM0V4WHB3ODdONG9RS3pzUEREV1hLNkVLT3cxMUtKUFFSNnE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxPWkNHQXU0VXBwcHBBU1NkcU8zd0hBZHNDaUZjdmZyNE1HS2Y3MGx2SHlZMGRxQ2hpQk0wclR3eTZkQk9OUTVtUWtVQnBJR2VxMlJwbjJOS3N3TGJYN2ZvVi1ZZTliTVZHR042S2RkeWlhODZTR3pBdXduOFVTdjJwUVpBSjRYVXAyVVVsS19xQVFIVlpibTVwVVBkRy1raHlPUldzbE9UdjRFVzItdzFtYzlpSjhFNkw4ODVpQkFWYndJUkMwX2k0Rl9VaE1FZk1udmdVMGJTTXl3dGF4dGlfZzZEb0kyX0FmVlBHZTdOODNaSzJ2REpOeUxpcFB3S3pGYnBydGdwSnlxaTViQjIyNDNMMUdHM1N1NTd5aWZLN3VTcEJNR0ZXWW5jMEQ0STdGUjlwbTlRREM0UU9PdFNEVkxrUjk4R0trblF5dXRkY1pEZGk2bEhnWDhEMEdpQmFMbjQ3bjFWcFhwcnhNZnJvQVNSZUVDajFMZjVBWWNOT3Zxd2YzSnBSZTBOQnVYWkdvdHgycQ?oc=5"
     },
     {
-      "title": "【李浩然專欄】美股大跌令總統被迫插手黃仁勳重掌英偉達CEO 市值反彈萬億美元美股大至不能倒暗藏更大危機",
-      "source": "BusinessFocus",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZzhDYWotcmtEMDNRWjBKS1hjQ2pnQjdkUVI0WVBkTUcyekZaWDFFX1h5OVVBcGZpaktVYWRKRjc2bWJGMFBFQ1lxcmFBaEhERlZ4b3N6SkV1cDZSNDNGYi1KVHNzdkduaGttUjhiTFg4bEFjek5HbnRQUl9VbVNKUmpBMnVnVjJkTU8zRXhrYXZVMS05QlhMNm1kd3o4LWRnb2dBZzY0dlktN2RxS2VITWc0U0ZNNlZXTC01STdRZ1M?oc=5"
-    },
-    {
-      "title": "美股低位反彈 AI投資焦點正在轉移？｜莊主",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQeVpEdHJCczVtSGJjLWJDU0Nfb1Babnc2QjdwZTNyay14UVRRTnJtMU5iVThlYzM4REdsd0UwYzltQV83dDdzalpTNDIxX3A3ZFFpNmVibDRETk5ZRVRaNWpvdGVZdUp6dVZHbkg5MDhpbEFKNlFGWTB4elFUdXVfdVpPT3hVNi1zaVBDeXRkN0hGNk5rUktJNzJFaVREenpDcHlNOVRmVzZpWG1VTi1hcmJjQkRXS1c1Wlo3OVNpb1FSTFl6b0dXZWxPZHBoYTBaRllyQmhhdWRfUllZdWNwSVkzNEYxQjFBcVQ3SW9PNWtBWmcyWWN6dlhMVTBvbHF0WGR1YklYVXpOczA5S0VQZlFmZS1uTnJrYUNiZTJFcUxLY1d1SEJPeTlZR25zV0RxOGxJekJSZG5ZUmc?oc=5"
-    },
-    {
-      "title": "南非：標普上調評級後債券需求增強——法國興業銀行",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeEhQVWx4UVY5VDJkVGpMV3hFMk5SdjNRblh2eGtUMjV0Rk96eWhkY0M4LUdjeDhOaFI1ZFBkZXJoY29GcDNrSlFqZHBEUGdDOTdvRUNnckhZUTdGeEFWRWNEdi1GTXZLQTRsTkhNYmJZT3IzZ3ExbVJiVDRGSUl6THZCeUJTREFwMkZHVV9LOThvcFhxaGQwSU80WGthNzJpaExHdy1TTjhWaGdac0Z1aGgtdGxOMTlNTUUxQXlXQjBSeWt1WHNhTGVwa20?oc=5"
-    },
-    {
-      "title": "美元觸及21個月高位後小幅回落，美股科技股漲勢降温美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美股異動｜Anthropic漲超3%，較歷史低位反彈超55%，本月有望被納入納斯達克100指數",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1RfQmNuVEJCNUdWelY4UmlMNlVzbGJhZ1ZpOWg0ekVOYVFxNF9RNTZiUUR5SzFEek84dURkN1BHMmY1TDJtN3VLcThWOTVSc1RDM25BSnVjNEVvY1p3T1J3enYzNVZwLWlqM2FvZ016QXI2XzZqRkJhZHN3UkhFUUZPNEFkUFJ5dFE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEZDV3Z0eEFOWDBvZ3Vnc3AyWWMwRkpfdW9vaDdKZzByb3o0LVh1RHZQRWwyLXVfcFl5SmhXMUlDN2oxNFN4LXhzT2RIYVlXeTd5Zmp3VHlCOThMeTU0eW13RDNQNmZNak5KQnJBakZmVWd6NUZSZ3JlSEd0ZkFDOWF3WUNhYlVvVmc?oc=5"
+    },
+    {
+      "title": "美股走勢丨科技股受壓 道指早段升逾200點",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWG5rR3J4VnZGZG02cXZkeHd3Q0tZdUx1RjBqenNENFRsQkpFS1FzX01HNnlLand0dkVwbHR4ZjlzOThOaTdNbTg2R195SG9ZN0VOYXZOdG5QS09BR2c3b3NiZDJ6dFdiTGZJaVA3VVJ0bVQwTkJlTE9OYnMzWUJfVXQyb1lFZjZ4aFVOa2w1RDVfWDVsTVBQbDVncjFYNmhNWWdLUlk2ZUJUT3c0VmFsWmg4bkpUaktOazBKNkRwVmpmNWZrMUpxV1dIZkdTOWh3VHM1Yk9QMHNtclhBVGZKbmxBakFDSU1vMEU1MXhGTUZkRUlNUXV6Zk1DdndYZ1V6ZXVGVVdhS0xkU1VtTWtRR29LQWw2SHk5dzZaaUI5LU15eXJySmZaYUNuX1FpZTJvUzZKVjdka2swTDh2c01TUmJn?oc=5"
+    },
+    {
+      "title": "美股｜道指最新約升400點 納指早段曾跌逾200點",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNNF9hekxKenR6Z2w3bmtEZ1g5MlYwS2dCRG5EN29kSUFvLWM4V28tMGV3UU43T1E4c2Yxb0I1NUp1VWU2b3hFTlpyNTJURGNUN0NSTGpjZDVfNmNuSHRMU05pbFBmZE1TQU96Ry14dmNhcy1EYi16ejNrdmMzcmNJbHh0bmJVU1FOV1ViVkxKakJhVEZJUHlfVUdBZGVmbDZfeEpBa1J1UENBOGxFak9VY3ZUdTNfdkpuRm0waWQxaV8zaVUwcWp5SEpfYm53c2RmUm0zR3RGOEVCWVh5dUVWRjU3dEp1cG1RTXpZcjJwRHV0LU90OVpmenFEU3NVeEttV1V5SkhjNWRDVU1helFsdzZ0VFpORjhLMkNnTldNaVkyeFMyZDBURld3dWF6c0hOVk5RZnptclQyUWtYR2dXMk9VemlTU09FUFZqcw?oc=5"
+    },
+    {
+      "title": "AI下半場 美債美息拐點展望|香港經濟日報",
+      "source": "香港經濟日報HKET",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORS1NVW9DVmNxYXNXMnQ2ZklDcHdnbGg5WGpsamd4bV9YZkpna2FHZk5OMUsxV094RVVQNy1CY1VXaUJ1ZGRqNmNtc3NDcHZZRDVzQmgyVVc5ZkpzWHJIWGMxUDJZekJ3Z0wwTGlwc2pGVXZ4Y0M1d3pSdjNldklfS1hFS2JMWE91cW5wazd6R0Q3T2xub1NjMmZ3ZGdMb3pyM2pYRWc4MUhCSGEwSUtSX1V0Yzh2Q0ZaTzRaYl9lX2NNb3hRcnpUYjJ0QnY5a0tUWXk1X216c01FTElycnFUTEs5Nko0N0tiOWc?oc=5"
+    },
+    {
+      "title": "美債動向 | 長線投資美國債券優於股票的三個理由",
+      "source": "etnet 經濟通",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYl9FaElMOGtHMkNYb1FWRjlSbE5qUzhaMExWeURVUTB0Q3hnN1JfZTRldUVyN3NiMWIwdHROb1RMdkhKcGw5Z0NVSU12OExhUnZSZGF2c2hWbDMwVWhsbm9FZWdmV21oakhvcjRKSFFNbGZPZHNtaXY3dDdoTzlWdXozSHhDaE02NHpSUThla2pNclhEOFJaNlRSYVRjZE13?oc=5"
     }
   ],
   "events": {
