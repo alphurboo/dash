@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03 16:15:27",
+  "updated_at": "2026-12-03 16:19:03",
   "gas": {
     "current_label": "12月3日 (現行油價)",
-    "current_price": "151.9",
+    "current_price": "153.9",
     "predict_label": "12月4日 (明日預測)",
     "predict_price": "153.9",
-    "trend": "↑ 明日預測升 2.0 ¢",
-    "trend_class": "gas-up"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
@@ -15,19 +15,14 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRWtnZHMxaXowaHZSOE9nV1ZHckZ4dDQtbldtb3Q0dTV2aVFwZjNVWEd0cXlNUkhWOGtDM1NISXBNNlpleVRaY1BRS1JiSmVJbVJ2VnhHMkh0V2k5UDRWcW43QjhkRlBwMUJaY2RmVkM?oc=5"
     },
     {
-      "title": "中東局勢丨英方通報中東海域多宗船舶遇襲事件",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOY0lkUWlacEpuMUdxUkhvYmI4YldZbTlRbjl5THZLX2RiS0RhdjNmVWpMWnJOV2tRY2NXQTMyT2xGMVRNMjFzOXBqYXBmRVFfS1hvT2pESnl4QWNFdlFaT3JsUjJFLVZiS3ZhNmdLdDhSZDRhWkd0aE14QnhMQVl1SHJJU2VZbXpaZXByMEFaMTh0NTk3cUQ5NWVWenRRaFB3MnludkRBWkFvLThjb1REdWc4cHMtZk9ZRUpTdzY2d3VZWkNyMXFCRGdiUlB5eDFlNmRQcWxsNG1hQkZhMVppVGVtT2ZRYlJPVzI3azc4Y1lOZnFvQWFoalhaMG9HZnhkWUhWVXVtUnhEOGVrd012OXdjV3lCVW5GOHhxYXZuMnpKbXVWTlhCdDlmNjI0cjEwdTROcVdCVDh6OTFGYmE3aGRkelVha3NXU0lzUk9VdzVFVGg3aEZjcnJqd21OUWZtVElWSzVfSlBTdkpE?oc=5"
-    },
-    {
       "title": "歐盟成員國同意收緊對俄簽證政策",
       "source": "metrohk.com.hk",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUWw5ckJlWVQtUm1nUUU0RlBqaG9uN3BxU29UOU9xajh5WkpvSmVWNkFrQnBMTlRuQnRabnVaMVN5dDNMSUVjbFkxS182VTVQSjlXREwxSi1reWpuX3diNS1nOTRhdHFjN3BfVkxSUVZDVDhNaTUxdE8xZ1hfbk5BRUNzdmRDM1hfWkVZeHROTTI5TWV0aHI0dU9iSTFxMTVaeDFUZF9mVmFwZ0tDZ0xxX05WMG9HWXY5N3ozdzlCWmdjVzhjVUhuR1I5N2xVY0FJdDFReUMzd2NXTUlER0FJNnRaRnZqdjBMc3VVc3lCS1A3bGdscFY4M1BaNnZkOHNReldqVWtlZi1mMHhmdkR5ZFJB?oc=5"
     },
     {
-      "title": "輝達聽證會丨黃仁勳:美國應始終率先獲得最先進晶片",
+      "title": "中東局勢丨英方通報中東海域多宗船舶遇襲事件",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSEVwQl9JQnQ1NS03M1NUOEZZTEt4dHNkVHhmVmhiRE85NjZkVUVDOFZXekNYUENtZkNtSkQ4R2hhR05mbzJxa1Y2NkRfWE9wa2luSmh0SDV4NmJBQXpHN2dwOWd5RThHdjgxRDRIMTIxOUlOdnpYN193VzJCSExCUjc4TjU1d0xXQTdrbnpJQUdnZWhrREN4UjdWQzF3V0JQR2VkWUh0Q0VmY0hFam5zandRY2VCNEM2ejBKc3JHaGN2NTZGeEExU1QwNF9raEk4RHIwVkhsSXJlMGRXeTJzdmlLVll2ZmdMRkpZeEdTelVWUGt0bEZocEVURjlDY25QZG1VLUh0NFFNdDRjU240ZGdfc05WR2FQbUUxcFJGUjM2a0hEVG41Q1ZtQVhwbVJha3hkYzNqdkFlWXZsZ1hZQXltUzN4OEowSUJoTHZCWGllenNsdnY1eWZhMGhINlAtUFAxRTBVNERiVEMzU3VPTXBYRHZhUGZ2U00xUm5KTXFMdDkzcllVZg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOY0lkUWlacEpuMUdxUkhvYmI4YldZbTlRbjl5THZLX2RiS0RhdjNmVWpMWnJOV2tRY2NXQTMyT2xGMVRNMjFzOXBqYXBmRVFfS1hvT2pESnl4QWNFdlFaT3JsUjJFLVZiS3ZhNmdLdDhSZDRhWkd0aE14QnhMQVl1SHJJU2VZbXpaZXByMEFaMTh0NTk3cUQ5NWVWenRRaFB3MnludkRBWkFvLThjb1REdWc4cHMtZk9ZRUpTdzY2d3VZWkNyMXFCRGdiUlB5eDFlNmRQcWxsNG1hQkZhMVppVGVtT2ZRYlJPVzI3azc4Y1lOZnFvQWFoalhaMG9HZnhkWUhWVXVtUnhEOGVrd012OXdjV3lCVW5GOHhxYXZuMnpKbXVWTlhCdDlmNjI0cjEwdTROcVdCVDh6OTFGYmE3aGRkelVha3NXU0lzUk9VdzVFVGg3aEZjcnJqd21OUWZtVElWSzVfSlBTdkpE?oc=5"
     },
     {
       "title": "今日外匯：美國非農就業人數備受關注",
@@ -35,14 +30,19 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEFFbkJkaF9oYW5DZEFlNjNHQ01NUkJDeHcwMG5mZmRfLWd0WUlqMXl1Z2N1MjZZU0lnUjdabmN2dWktOUE2VFRwY3JTdzc5YkIwLWZIYlUwakRIWXFyUW1rc2JxMWFaTnBsRzBXZVFzZU9ZTHZETXhVaXB6UFJWQ0FXMHM5NGFwVFF1Q1ZWODg4MTI0bG9JQUZ0QlktVHhrM1B4Z3VTWHFUQQ?oc=5"
     },
     {
-      "title": "中國歐盟商會主席彥辭：討論補貼正合中國心意，歐洲應關注經濟安全",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdGpzdkkzM09vWktxeldQOFJmLVlWSHJoWXVCWHJEQWx4SWhGWlJvNnBLcmUwazk0dWREOEV5VTE0NjBFQVc5ZUNEcm5fSk01U0VqV1ZYMnBvQzBtbENVLW1HWWN1c01tcEZjMlpvVlMxT2tFYlBTdlB5RHJmTWJ1R2FfRlRRVTFkRWRneGNHUmxILVBERlRKbnZOT3ZmWE5KeW5YdXowSEF4R2NwcHJJN3U5QmRiU1FvdDNKY3JNc1hpdlBYdHFFY0M3elItcWhRS3ZYZ2ZBWG52TDgwWC1makk4NWJsNktHeXFFejJacml1LUI2anBhU3ZQLWd3TjVrM24tUHljLVdIT093bDZsSTNuMWRCU2p6NW45c1ZhVDYzX0NRdGdhU2loVkR5TXV0LUJvdEhNZ203VDhTYWE40gG_AkFVX3lxTFB0anN2STMzT29aS3F6V1A4UmYtWVZIcmhZdUJYckRBbHhJaEZaUm82cEtyZTBrOTR1ZEQ4RXlVMTQ2MEVBVzllQ0Rybl9KTTVTRWpXVlgycG9DMG1sQ1UtbUdZY3VzTW1wRmMyWm9WUzFPa0ViUFN2UHlEcmZNYnVHYV9GVFFVMWRFZGd4Y0dSbEgtUERGVEpudk5PdmZYTkp5blh1ejBIQXhHY3Bwckk3dTlCZGJTUW90M0pjck1zWGl2UFh0cUVjQzd6Ui1xaFFLdlhnZkFYbnZMODBYLWZqSTg1Ymw2S0d5cUV6MlpyaXUtQjZqcGFTdlAtZ3dONWszbi1QeWMtV0hPT3dsNmxJM24xZEJTano1bjlzVmFUNjNfQ1F0Z2FTaWhWRHlNdXQtQm90SE1nbTdUOFNhYTg?oc=5"
+      "title": "輝達聽證會丨黃仁勳:美國應始終率先獲得最先進晶片",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSEVwQl9JQnQ1NS03M1NUOEZZTEt4dHNkVHhmVmhiRE85NjZkVUVDOFZXekNYUENtZkNtSkQ4R2hhR05mbzJxa1Y2NkRfWE9wa2luSmh0SDV4NmJBQXpHN2dwOWd5RThHdjgxRDRIMTIxOUlOdnpYN193VzJCSExCUjc4TjU1d0xXQTdrbnpJQUdnZWhrREN4UjdWQzF3V0JQR2VkWUh0Q0VmY0hFam5zandRY2VCNEM2ejBKc3JHaGN2NTZGeEExU1QwNF9raEk4RHIwVkhsSXJlMGRXeTJzdmlLVll2ZmdMRkpZeEdTelVWUGt0bEZocEVURjlDY25QZG1VLUh0NFFNdDRjU240ZGdfc05WR2FQbUUxcFJGUjM2a0hEVG41Q1ZtQVhwbVJha3hkYzNqdkFlWXZsZ1hZQXltUzN4OEowSUJoTHZCWGllenNsdnY1eWZhMGhINlAtUFAxRTBVNERiVEMzU3VPTXBYRHZhUGZ2U00xUm5KTXFMdDkzcllVZg?oc=5"
     },
     {
-      "title": "俄襲擊基輔歷史中心 俄烏衝突升級",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqYkFIRW9UZjRxdHkyX2V2bi15Y3VBaHlpWjlCMUxLbUg5Ym9KTzlqTXh3WUhwN0dFeU9qMWZ3WThnTVplbEVPcExZQmt2TlFpQ2U4VDN0QzZUbmllR2NCWHd3c0NxcnZ6dEtrbDhyTQ?oc=5"
+      "title": "美國11月非農就業人數料增加90,000 失業率預計維持4.1%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcFpqYU9SUjlHMnFhb0Q2endleGx3cW9fcWlRTTdwdk5xUFFNSEpob1BySEhxMGtaSGIxNVBkX3Z6SzhuSDB1V21YSUJKVlRIa0ZjdGNSeDJBTktzNWhXaW12SHhJeC1Odk4yaVF2MWo5TlNELUdlOEZNUzRJZFVWZUViTUFzeWYxbDRB?oc=5"
+    },
+    {
+      "title": "瑞銀：全球億萬富豪增13% 財富增長25% 創新高 - 20261204 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeV9HXzlFY0NkbjBOS1poUi1PcFRSejdCTkRmT0lVdlVjb0JpTXlmX0t4RUVpcDRqdVg0S1JGV0dNT21QYVVJV3F1TUFkY2tQRUdSbW1fZE5yQTY0MVhaTjNQQUxxZjJqYW03WjRyLUVJYlM0NFVIbWJMUm9Oc1Zzd2lMalpqZVFNcGJqakM4UkdfR0twQ2o5SVBjaU5ZckFZanpUdGJkNDFiOXZfaEwzajdtRGdHbVlaZzNtMWJ1dG85OHBZZ3otOXpNd1dNNUE5SjJ6ZTRoVVVTQ3Bqbl9pYU5pd0ZLRV9QekNtZDViVEhranJTQXlONTdKX09xbnFnMzdrdjJvZ0FSMGlBNl9tUUhwT0pNRTBXTk00cVVBOVctN3pHLVZPWHNlbm1lMXV3U0pmOWxPYkRMRzdSeFpDeWtSN0ZNM0F2WEFqV2tjdXhtOEFIbDgzTg?oc=5"
     }
   ],
   "news_stock": [
