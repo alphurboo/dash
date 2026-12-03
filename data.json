@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-02 16:15:25",
+  "updated_at": "2026-12-03 07:15:21",
   "gas": {
-    "current_label": "12月2日 (現行油價)",
+    "current_label": "12月3日 (現行油價)",
     "current_price": "151.9",
-    "predict_label": "12月3日 (明日預測)",
-    "predict_price": "151.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月4日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "美國空氣品質",
-      "source": "IQAir",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZMDNjN3hrd0NGa1NONGRsZjFRREpITHVBNDJ1ZkpPRXRCTmt2c3Vnbko4UW0tS1BUYUxpV1ZqLVZ1RW5OY1Fkb1dVaHl1Z1c0N3c?oc=5"
-    },
-    {
-      "title": "自己的光刻機卻不能決定賣給誰？荷蘭首相大呼極不明智！",
+      "title": "中國歐盟商會主席彥辭：討論補貼正合中國心意，歐洲應關注經濟安全",
       "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQRWYweUFPVEVxWkg1TnM3a0lfSUdjNy15ZHpNVlQxUnJhU3VyNGZPZWdRUVM2Q2thOWhQOFdhOEdOT1pwcXZ3cGtCdXpJY3prYWdQbWdCMXU3aEp2ZDJBWENkUi1wQUNUYmd2ek1WS1I0YmRDbW4yY2xoU3A0bGVfUUpJWVEzR1Y5TnQtT2lqZFI1THMtRU9iS1pZMmZ1Z2gxUXd2VjM2cXNka3JGWS1RRW9wMW1kams2ZWxKdjdRN21uWHlUNUhGQWlLUEhJa2l4bkF4a0JJM2NxQWRFLVZvek14UmQ0YlhsdHEtdWgzdmtvVTRYSC1qa3plaU9uNnZ1NFJDa1RpUXlmR1pZNXN6bEFqVy1XRUVjd0M0MnB1dVAwWWdjSmxGUWtNWjNWZ0ZUejZrNy1RcnpGd1FTU0JPS2huclBXTFphcmZCZTZLMUhTSG5EQXdUVTk4VXVQZURXYUVNV05UQk1TRTVSUXlj0gHvAkFVX3lxTFBFZjB5QU9URXFaSDVOczdrSV9JR2M3LXlkek1WVDFScmFTdXI0Zk9lZ1FRUzZDa2E5aFA4V2E4R05PWnBxdndwa0J1ekljemthZ1BtZ0IxdTdoSnZkMkFYQ2RSLXBBQ1RiZ3Z6TVZLUjRiZENtbjJjbGhTcDRsZV9RSklZUTNHVjlOdC1PaWpkUjVMcy1FT2JLWlkyZnVnaDFRd3ZWMzZxc2RrckZZLVFFb3AxbWRqazZlbEp2N1E3bW5YeVQ1SEZBaUtQSElraXhuQXhrQkkzY3FBZEUtVm96TXhSZDRiWGx0cS11aDN2a29VNFhILWpremVpT242dnU0UkNrVGlReWZHWlk1c3psQWpXLVdFRWN3QzQycHV1UDBZZ2NKbEZRa01aM1ZnRlR6Nms3LVFyekZ3UVNTQk9LaG5yUFdMWmFyZkJlNksxSFNIbkRBd1RVOThVdVBlRFdhRU1XTlRCTVNFNVJReWM?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQWEx1aDZEaTNLM2FFTG4zSVVBM3F5OFdwR2tfQllqX3BRWWZ1bkVHS0NJdFMxTGtKemhHbVNxdl9JZFBZcUZiX3JNM3ZjVmIxYW5QbkhrdFVlWllUOXU3UFVjN0dkaHFaa2FTZUNGVVh5c1ZRZVZrckV5bXY5ZGRqU2F1ZmgtYlZ1aWJEWTM5bXpEYmY2eVV1RzU5cEF5UW1OZlNxaDJrYUFTbnZRcjBBYWtkNXVucWd6ZS00UGMtR2F2a1I0ZXpINWY1N21OSjNjR2xsaFpDT0VrVGlISlhpUEx3dDR3ZWQzODRQQk1vZUUxSG5RV21JNmNSTFpWaUpCV3ZKT0NBaGtmV0gzbDVXVlg5cWVwaVRXOFVramdxYWpvdGZscFQyUGtzYnI2SXVCbU1UWHpLXzNYNDFHU3hZ0gG_AkFVX3lxTFB0anN2STMzT29aS3F6V1A4UmYtWVZIcmhZdUJYckRBbHhJaEZaUm82cEtyZTBrOTR1ZEQ4RXlVMTQ2MEVBVzllQ0Rybl9KTTVTRWpXVlgycG9DMG1sQ1UtbUdZY3VzTW1wRmMyWm9WUzFPa0ViUFN2UHlEcmZNYnVHYV9GVFFVMWRFZGd4Y0dSbEgtUERGVEpudk5PdmZYTkp5blh1ejBIQXhHY3Bwckk3dTlCZGJTUW90M0pjck1zWGl2UFh0cUVjQzd6Ui1xaFFLdlhnZkFYbnZMODBYLWZqSTg1Ymw2S0d5cUV6MlpyaXUtQjZqcGFTdlAtZ3dONWszbi1QeWMtV0hPT3dsNmxJM24xZEJTano1bjlzVmFUNjNfQ1F0Z2FTaWhWRHlNdXQtQm90SE1nbTdUOFNhYTg?oc=5"
     },
     {
-      "title": "12月2日美國重要經濟數據每日摘要",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNaXdXT0M5VkxITmlCMlFaSkhaaXZsZmN2Z2VyTzRUanE1d3BvREJieVF4dXY4QjkzOUcyWGxscWg5R3Q3R2xzTU1UQ1E3WFhsSWJXaEtBM0FqbHpPNnVqRjNEbFVFaUVWRC1HQ3U5bHE?oc=5"
+      "title": "美國務卿：俄烏衝突或進一步外溢",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHVk9iWi1ydjZtc1pGNFJmbFhOaHE2Q2loeHFVVjhVcDFSMkZaM3NmVUFTWVN3eUg3TTVkc1h2N0dDOE90ZjQ2SXpyUkR5Vm9rREpSY2RWVTBGMjFlSlRhYXNxUDV6N1dSQWd2QWNndw?oc=5"
     },
     {
-      "title": "金正恩提升國際形象 擴經貿合作紓制裁壓力 - 20261203 - 中國",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQaDlNQ19DdU8zUnhud1U1RHpMUXE2YkR3cmthTE9PU1lOQ01WRWtrS3Yzd2J2MlJxTGhGWmVZTlY3OFJIZHFxVy1NTDJqU3NMVkZuakFRNGFuMW56WHBWV1oyUHBWbjhGLVJYOURHTTEtOXRBMG1XYU9MWVRGd1pHMWtOb3JhMUptQ2Rudk5CSlFuX0E4Z1EwVjIwZ2k0WkFlTUREUXlGZjViaU01Mk03eVZmZ0p2VW5adjFvOWdvbGoyaUkyR1RWVVhHcjlOakgwTXkwN29GY0p0NnNsNjFybnJ1ZllZOFNuZVJvcFhqTmtvWTBpcGx2YUN3YmxjNEt1NjRNOFlHVGp4MFd5REF3UGRmT1FfLW0xSHZ2c0trSEdGRDMteFpfR0VfTGkzazZHYi1LTXhhM2hYSkpwd1RNLXdKZHJhNkVVWV9pQ2Y4V2VhcUxBUk9rc2lNYVRSM25pLVkyLW54N21DNmI3WDJBVkdIbU0?oc=5"
-    },
-    {
-      "title": "黃金無視5%的美國國債收益率，ADP數據不及預期提振金價",
+      "title": "美元：數據支持令美元保持買盤– 荷蘭國際集團",
       "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkJocTB2em1jUU1mNG5MZ1Zpc0k2MldQeF9pZGlObGRkY2pfVU9vcVgwZVlqQlhIZlJOWEl5T3Bab1k1VERKa05HMjFkMmpkbnFZeER2NTJHNC1sUng0VkQ1VWxucGdiaFVIcEtLdkRKOXlzODM3X1BSYUNfSG9fSThFcG96bnhrU0pKY20wSENuazB2TkRHZ25lSThvYmQ2emdqckZPMWpDN1o3S1REa1Fla2diX1hwZFV1N3lobi1jamFrRWx3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0NPS3hUTlhKYkVMVUxFNmlkTkFGR2xDanJVVV9BSmJ6SWhwMGdJOHF5SXhER3N5ejRBVGF5LVh0NzFJLXp0Z00xQ1VMdXZnbVFXcXJYd2JBSFRqcndPNEZqUXFtZmIzcmRlUkMyNFNsLVY2c3ZwaEx1RXZ5VTQyMEpuUXZMUE5uN0tXenFna0ZnMUV1Ml9OSlJYV2RIS285TUg4a0g2NXR5NFE3R0p0MGVB?oc=5"
     },
     {
-      "title": "今日外匯：美國“例外主義”面臨考驗",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlNEV2p2bmJxSlUxUFNYYnVEMHRyRVhWbzR0TnVINk5DNU1EMXo0VENpZ1RvUGxmVzRheS1ObUE4cGQtVlRtZXlQUnZYd1Y3ZXFXYTBUemp2RWJ2cjE0R0xnbmhCUDk2aEprcGtBOVBVOFltOGlnUWFqX1ZLaEdQLURFQ0t6cHotLXo3amR0NkFXUzVRSlRKMExlNA?oc=5"
+      "title": "中大領導國際研究改變科學界對細菌演化理解 「適者生存」非唯一答案 隨機過程亦可催生新物種",
+      "source": "CUHK Communications and Public Relations Office",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVy1QRTNkOXpmXzFycXBYemlEOFhDLWRnMmgwek94R0xoWjhlTnZOWEN0SWo3VHQwZmE1TDlrNVEtTTBaU2U1eERIZVF5WWNhUTVpU0tWbE9Yd0M3QzF6cXNoS0VBRlpGTjcyWnBtWXNkWkVSSGF1b2tBTWdWemJKSW1nN3NNV09DbUJVU2QyZHFCV05DN3FXZWpoaTR4YkVqZFhkWlpFaXIzRUxzRU9laEwzR1FtOXhCbGFoeDN5NlZnVEhJbi1qcWtRaWNpZEsxZFJFeERJYmJmWWRjNUxpTVRoQQ?oc=5"
     },
     {
-      "title": "牙買加女足爆冷挫美國 決戰加拿大爭中北美錦標 - 20261203 - 體育",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxOOGxiaXVHbWZUUjVfVVZDeXEwanFpd19ydzM1Y0VqbDdKR3JzYkxQakh0M3NqZzl6dTNya2hZRVdfNlZxNk80TUF1dVNoWVhTZUJCeFdzNzA5UXVhRlhMRm5zNFlPU3pQWU8zNGJYdEdQVXlCb25VYUFaSHRyWHR2c3J0dEM5Q0lTTC1TVlhadmNHcUllcUd0SHNPdDBYS0pDRzQtQVBsUFJxdWVnU1ZXSF9qOEVWc04wZXVPYWlYU3psSHE1OW9QUXVxc0QtTU1xS1hxYkE3Y3NKQUJnWUNhTVloQzE0T2dtVkxWTlRLRFNURmtwU194Y3dLc1JSYURzelVYQWhCa1lpVFB2NzlOWjVSXzdlVHdTazNVNjdDSmU3d0hDSVlteE5VRXBqVFA4Vi1ac0tfTmtqOGNiMklpaDJJUnA3cllsTXdkR0VLd0tVRkdwZ1otOEVCZWVKZkpodUw4SmRxOGJrVDVyeXBQTlZHSTRPRzVjYWtaclpWOXFLUll5R2JZcmNXcDE?oc=5"
+      "title": "德國正研究是否簡化針對來自其他歐盟成員國無家可歸者的遣返程序。漢堡市推動相關提案，公益組織則警告，此舉可能使弱勢群體處於更不公平的境地。",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPa3IyUUFGazVNSkJpSF9JYXVweHNfTnc2aFRBaVBpOW4yTHEtdkVxZXp6bkIxV0NJcGd5aUllOXBkR0RYcHZBZEkwbmpKR0FJRlVINzl5N0h0aC14UElvTURyVkhLckloZ2xGM21BSGNoaTQtZUUtYk9IWjRSQXkxNW9JNlZWYnBHSTRjc2Q3bmJpOVhhVmI0RVJPellibEFWUmJNV01PNWpyWE9FNEh3S0d4R0FHMmliaFJMSTFxLXcwbTBIbnRxY3NCQnFzZm1PbUQxYUFWUHozSmVOc3Q3cGtxczhkZzRWWEdIbkotOXpYTDhqNTlYMDhlT3U5bWdHMVlHU002dU4yYkJraUdN0gGPAkFVX3lxTE9rcjJRQUZrNU1KQmlIX0lhdXB4c19OdzZoVEFpUGk5bjJMcS12RXFlenpuQjFXQ0lwZ3lpSWU5cGRHRFhwdkFkSTBuakpHQUlGVUg3OXk3SHRoLXhQSW9NRHJWSEtySWhnbEYzbUFIY2hpNC1lRS1iT0haNFJBeTE1b0k2VlZicEdJNGNzZDduYmk5WGFWYjRFUk96WWJsQVZSYk1XTU81anJYT0U0SHdLR3hHQUcyaWJoUkxJMXEtdzBtMEhudHFjc0JCcXNmbU9tRDFhQVZQejNKZU5zdDdwa3FzOGRnNFZYR0huSi05elhMOGo1OVgwOGVPdTltZ0cxWUdTTTZ1TjJiQmtpR00?oc=5"
+    },
+    {
+      "title": "國際刑警大會閉幕 李家超：全球執法合作可謂如魚得水",
+      "source": "i-CABLE",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQZDJWVkNhSXRjSDdXM3FELV9UeVFMc2xqUlRhVEp5SzRUYWpjSEhNYlZJQWtMc0ZRQVFQWEF3bjBNRmtuQlR5NXVGZzQtdjNLS3hKNVFaQlA3TVlHeU9RTWxqcEN6dzRpTVFtZHBETzZSNFVMeUYwYmdBcmNkcExIMUtUR3BjeXlnYzhtdHVjUjNVeHN2QVJXNGxyM2I1djR0d3lqNDc4YUtWVmN1QWZjMWExbmgwOTNJaTlPcDFfUW5kUmZRWWhPdld1SV9PVURMNjdOR1pGOXI1X0hsclVOR1JJLXBHOU9zZjJ0VjZjYmROdFJnWkItM3pQTFR6bnpvX3VuOUs5MW1QMDRpTjVrREYtTWZvVkkwOEM2WllsWWYxRXU1VUc0OHU2UlZRajlaRFFZSGNBbE9MbThFd2VHbGFtU3JEM3dVMGVNTHREc1ZGQWZwSXpUUXhCYkI1d1ZCRkFZbXFmYm4tdw?oc=5"
+    },
+    {
+      "title": "黃仁勳將公開作證　美國議員稱其證詞與英偉達首席律師不一致",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vS0ZuZXRLQ25Hd2xyQ19SRDBzRW5FdDNYSXhvX09wMXl3T09BWHJIeWFIa0gxN1VhdEV5Nm9fSW44MzUwRy1GSjZsY0FOdHBhNTdkNThLS3VQR2dDRUt4U2xZMjhBTk3SAWxBVV95cUxQQmFDXzZ0UnVNRHhyWGp0cVhDQlJTVWtnV1hpcWh5M2ptYUhhdHJDblpZWWxnM2gwNnZnYkFVZ0pqSjFCeHFhaVdqUXpNUkZfbzRUYUxDZG9WbW9Ta0FCOGJlNHFxMGxRUTh4Z0g?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股｜道指最新約升400點 納指早段曾跌逾200點",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNNF9hekxKenR6Z2w3bmtEZ1g5MlYwS2dCRG5EN29kSUFvLWM4V28tMGV3UU43T1E4c2Yxb0I1NUp1VWU2b3hFTlpyNTJURGNUN0NSTGpjZDVfNmNuSHRMU05pbFBmZE1TQU96Ry14dmNhcy1EYi16ejNrdmMzcmNJbHh0bmJVU1FOV1ViVkxKakJhVEZJUHlfVUdBZGVmbDZfeEpBa1J1UENBOGxFak9VY3ZUdTNfdkpuRm0waWQxaV8zaVUwcWp5SEpfYm53c2RmUm0zR3RGOEVCWVh5dUVWRjU3dEp1cG1RTXpZcjJwRHV0LU90OVpmenFEU3NVeEttV1V5SkhjNWRDVU1helFsdzZ0VFpORjhLMkNnTldNaVkyeFMyZDBURld3dWF6c0hOVk5RZnptclQyUWtYR2dXMk9VemlTU09FUFZqcw?oc=5"
-    },
-    {
-      "title": "12月2日美國重要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美債孳息率回落 市場關注就業數據及聯儲局本月議息決定",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1BrckhIX2h6YWdlNFpVdTFpU0xVb3FpZ3NqbVd4b2pmaldrdmRpd1ZhTDZFM0hDWWtfQ3N1UGhBNWNqODRfRTJVbTk1RzlJUnIyWV96bnpBWjY2S1F0eGNmdGZFaWxnSXRPRnQyWTc1N1dMYnk3Yy1kRWtoS1RNbm1LdlYyOVBMck9Z?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyX3MyLWVMbjBIbDFoR2Y2NGVjTGN4ZVpWaGJjQVA1ZlV4LU9xZk80RzZlb3I2QnFTT2xCRHhaendvcU5zS25MWWhwNk5ZeEViSmsyMGd0MWFSUlNhd0l5WFJRb3RrUFI2WDdhTVVTbGk?oc=5"
     },
     {
-      "title": "華爾街股市漲跌不一；英偉達拖累納斯達克指數",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSVW9weEdxcXhwMVlqOUpWS2pKSWRaaXl0NzRpRDFKZ0pUMFh2R1ZQTklPeHRnUktHd0dIb25mNDR2R3ZOZE53WHdTVUVVbVdrRk1fdHYtOXdBZC03M1c0eGJwT0pLczlQWTlkNmJsMWhpVnBNRlJN?oc=5"
+      "title": "斯科特警告黃仁勛：要麼清理整頓要麼掩蓋真相美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3FVaVRwZEpmQnFJV3ZraVVFZG16ZnR6eTNOSTVlUk9JVGN0cjRfMGpQTmZpMFhnVmwwV1praXBHcEtZOFNTb2xvdU5UNzZURkoxTjltVVhycnJ6UHJmN21QZ1N4MVBLa0JlclhBQzhBWktIR2RLNk1DbGFrMTZxdWdmRVpIZEJMbVE?oc=5"
     },
     {
-      "title": "美股「一字千金」 「M」傳預留微軟 最終花落Macy’s",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQkYyYWNMZkQ5aUVlZGNyRVF4VlNuakxTVnFIU29NNnZQSUV4UE5RYlVSYzkyckV1ejdBQ1FkYWdfSUY3Y1EwOFBCUkNBY1Nfa25OUmhCU3NvUnJaRjlTS09MTFlyVE9XX0tfMDVHdXFKQTRmOXdtazlXY21tZmtqS3BDMVFtQzhvb2VzTEhLX29vcDdoai02SjlNeUFIM3U5NnBVcXFzWHRPeGFGcWw4VkQ3bHUyTWE0ZkxBa0cyNzhDb3cxOGhzVDJuUVFBTUdVQ1VXYU5OWUtXamgwSmsxYnpPbldQSUhHUTNMV0lLVHB6cmttd0plMVlZU1plRzRleVRyYUdqd0lOVnRHd0RpTWtkQURwRFZi?oc=5"
+      "title": "《經濟》歐元區11月標普綜合PMI終值上修至51.9 創兩個月高兼勝預期",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFVmFYc1dxbUFHTUQ3MHFpeXJ6Mno4MlNmX2dLOU96X2dja2RPNmRENUc3N2UtRW5STTZRN2JNekRHaDhLbXFZMDNfNGh0bEdHOXFXRmtnVlo5TGpYSDVVdTNjMXVXSzJIMXhBeWJ4Wks?oc=5"
     },
     {
-      "title": "美股走勢丨科技股受壓 道指早段升逾200點",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWG5rR3J4VnZGZG02cXZkeHd3Q0tZdUx1RjBqenNENFRsQkpFS1FzX01HNnlLand0dkVwbHR4ZjlzOThOaTdNbTg2R195SG9ZN0VOYXZOdG5QS09BR2c3b3NiZDJ6dFdiTGZJaVA3VVJ0bVQwTkJlTE9OYnMzWUJfVXQyb1lFZjZ4aFVOa2w1RDVfWDVsTVBQbDVncjFYNmhNWWdLUlk2ZUJUT3c0VmFsWmg4bkpUaktOazBKNkRwVmpmNWZrMUpxV1dIZkdTOWh3VHM1Yk9QMHNtclhBVGZKbmxBakFDSU1vMEU1MXhGTUZkRUlNUXV6Zk1DdndYZ1V6ZXVGVVdhS0xkU1VtTWtRR29LQWw2SHk5dzZaaUI5LU15eXJySmZaYUNuX1FpZTJvUzZKVjdka2swTDh2c01TUmJn?oc=5"
+      "title": "《經濟》意大利11月標普服務業PMI降至49.1 半年來首陷收縮",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZMXNHak45OTVrcXF0SkQwQXFLU19tYXlMaXFyUk05NU95NzlpVzhXQ000b1N2Q0Zuc0tpUXlaQUdOSTRPbm5pN09UQ3BsNWUycWJQallYTDZiOTJzb2EzN3pmMkxDTndudFotOXFqU1Y?oc=5"
     },
     {
-      "title": "AI下半場 美債美息拐點展望|香港經濟日報",
-      "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORS1NVW9DVmNxYXNXMnQ2ZklDcHdnbGg5WGpsamd4bV9YZkpna2FHZk5OMUsxV094RVVQNy1CY1VXaUJ1ZGRqNmNtc3NDcHZZRDVzQmgyVVc5ZkpzWHJIWGMxUDJZekJ3Z0wwTGlwc2pGVXZ4Y0M1d3pSdjNldklfS1hFS2JMWE91cW5wazd6R0Q3T2xub1NjMmZ3ZGdMb3pyM2pYRWc4MUhCSGEwSUtSX1V0Yzh2Q0ZaTzRaYl9lX2NNb3hRcnpUYjJ0QnY5a0tUWXk1X216c01FTElycnFUTEs5Nko0N0tiOWc?oc=5"
+      "title": "Truist稱Snowflake產品收入展望「保守」 因業務動能強勁美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSm1SbG1aWFZHRVN2WlZvM2VhU1ZJWkVFOEFVVGZBNkd2YzFDOHg0RXRXZ1ZpdUFURW1UQWhHUkRqUjNSOWEtcFdNOWFCbkdtNkJZUVg2aDFkUHIxcVRwTXJjZ05xRGlUNUxjSzdRMEI4Ti1uYzEwd0NiY2NCQ1Vya0xTanJuQWJYWXBB?oc=5"
+    },
+    {
+      "title": "《經濟》法國11月標普綜合PMI終值上修至47.1 高於預期",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sX3hIWTlzem1yVmFMcl94MElOc18zX1hCU0JWZlBoU2FoZWJqdkppeTlHNHJBMDlIR3BnSGYzTnRUa1JXMHdfMXM4bEJMSWJEMDFkd3dsY0tuYzFhZmF0ci1mbGdRLTFTd3dGUjBrS3A?oc=5"
     }
   ],
   "events": {
