@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-04 07:15:24",
+  "updated_at": "2026-12-04 16:15:25",
   "gas": {
     "current_label": "12月4日 (現行油價)",
     "current_price": "153.9",
     "predict_label": "12月5日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "151.9",
+    "trend": "↓ 明日預測跌 2.0 ¢",
+    "trend_class": "gas-down"
   },
   "news_world": [
+    {
+      "title": "Redfin稱按揭利率創2000年以來最高 美國樓市2027年料持續疲弱",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMb0o0TFZpWHpFa3RyREYtSGlWV3lZQjdXejQ3WVRaOXk1Z3FPeDE3RHBFRjBJaUxBZWZJeEhsekFldUhxMVA4T3hoVDFNNDBQVEtvUkNyQ3R2aU9rOU5hSTJjOFFFa013X1F3S2FrOFE?oc=5"
+    },
+    {
+      "title": "歐盟內部就EV優待範圍存在分歧 日本車適用與否仍不明朗",
+      "source": "共同網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44NXF2dkxUSk1vZHRmakUtTUFDWE5ZbHhTZmRHRE1sZk1Va0dGVXRzRHNGY1VVMlJtam0zSlpaZV9MM1ktdVpoWWQxc1M5dWxWc3FjTDRoNGE?oc=5"
+    },
+    {
+      "title": "展望下週：央行和美國通脹成為焦點",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTMwN2RqV29kSndTcUtPbmhuZENrTi12ckpQVkhSdTNTVkJIZi15NGNPSWdXc2k1TU84ZU50WVJOMGhCX0VhNHFMeDhWVVJMMnZLd3RqN0pIdGMwMnYtdGpQbDh5djZDbURueENBVkdBcGxnNThiTFcwblNoV3ZEWUMzMnczRFhUaVktd3dSeXhHUU9Jd1dUYXFXNXplLXNrVUd6WFhYdzZXdUh6WkoxU2hLYUZ1ekE?oc=5"
+    },
+    {
+      "title": "特朗普：英偉達完全依賴黃仁勳",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVTRPYTY2U2x2LVJsZkdYeFl5SkZreXAwcUtYYlJZNjRQNVBIU0RhWFI1bno5QkhUdjUwenk2OFBMa01mSTFXeWtjaGRuNkFGNUZWdlN2UTF3S1VjVlk1R2VjQXZZdjJ6ZGNXSWVGTUlFdTFMbU1EVW1BblZVSXdRQ29ZNGo3YVhmNk8zdE1hMmpkbk5DbFkxRWxpZ2JobHZZSG1FSHI5Q3drc3JSOFRhTWNkc3NLQThTWnRtaElRbG5pMW5qNGNXVEYwNG1YV2taZVJFdHNFWV9jX18zZF9jQWR6TUZVWTRfNUZnaVhSM1ZIeEdtRXVBWmNDNzk?oc=5"
+    },
+    {
+      "title": "經合組織上調2026年及2027年全球及美國經濟增長預測 警告緩衝因素正在減弱",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVg0WU5OZVV6VFUwdU1QSmkwTTBIbENzSDVkMFlfMUIxWFVUcW1MV1U3Rmk4OTdhby1fTDZ2LVE1ZXFYMkxDV0xJMXU2bWthWVVSYnl3OGNsblNxZ1ltNXpBYWlfekJ3UUpmRWJZOExiYzZzcmJoT2Nzc3B1aGY0Ykg4QnpHOW42bnFV?oc=5"
+    },
+    {
+      "title": "澳元從疲弱的美國非農就業數據中獲得一些喘息，但澳洲聯儲前景施壓",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbnpfWnhzeGxidDFSZFVSanM1cWRTSDJkMm1WMEJzc3FSclp3OXp6NXZxMGNnRXM2SC00WTBOMDhCR21SeVE1OUw2RGpqczZkajFFR2ROU0VNWE14OFo3TGF1QURmOUZMZWpwMGF6LXJCczhZaWVGLUNWSjExOGNJNzYtR1VPQVpWbFM4Zl9tcGo4em8yOWRJVW9UamhScEM1TktYcFo3ZmZzc1dfVUtWUzk4OUJ1NHByOU9pU2VSTW9HN21jUXVscWtFeHZSLW8yM3pPT2NxSHE3bmNWaTdLRWg3c3MyQThlQWRYUkJ4N2Y0QklC?oc=5"
+    },
     {
       "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0eXZNRkFjekNXSkJMUnB3VFlsTW9oZ2RZa1JlQVU1TlZ1cHltUkhXRmVYMjBrM0loWUtuQnlWczF2Mm9LeTg5TFkzOEZXbXF5bXp3TW5BdWJ1cEl1QWRCSjd5WENuZzDSAWxBVV95cUxQRS1uNGlVUVNwSHdncnlvQTZIV01vRTZhRlNiTFR5TTN6aGpvX2s2NFpRVHRQbXFUeXhKbGgxZ0IyWWgtcS1YZ2xiZ3pkV29oSDdNUFhuVEpNbElLME11R0xiRXROcE1Wb2k5VmU?oc=5"
-    },
-    {
-      "title": "經合組織上調全球經濟增長預測料明年中國及美國為4.3%及2.4%財經新聞Financial News",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0s3bVh4a2RRWEFsbWcyRGczMFU2UzA4NGtKUHVzdUpEeFFNM21hTDctQ0tOSEdOSlVjUGNUVlBxMGFSdWcwVkl0YVdUa0xZR3o0OGhoQV9rdTJHdGdlNTBDb25OMmJKWDJSY0JpT2k1dmtzanFXUUQ4UHpabE9veW1mRmxnamZX?oc=5"
-    },
-    {
-      "title": "OECD稱全球經濟成長具有韌性 但AI可能對緩衝能力構成考驗",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPUm5JLXJZbjh4N2FtUl9kcUtmb1Z2bnB3LURQYkRkaFNSTUtwWWJZNlJwdkpWZWF6b3ZHZmV6RzNUTWM3QzFLRnQ2SVJaelNRX2xyYjB0V2hQRlhGNVlPOENCaURrOWdHcGlvNmNTRjl6OUZNenlmNWZFb2hnRTRLMGhHal9IYWt0aHNKMTBKVGRiVUlZNU5LbFp1M2R1MldYWldkYjdSVkVGUHhYUVM5bG5VRmlNczI4X2JsY0JTQzduZDBHNVFLU25hWG9FX1ZwakpTM0dWLVd1ZnNCUWtJODdtZkx1VGpsdjd2aW5yVlB4OG9uT1diTEc5OHhMUkN1MlFyS19sR3BSMHRkN18tZnJ4YTJuaVlyV29WR0hQSVpnXzBpc0g5dTAwZUwtLW9ZQ3ZOMW4yUFhkbjZObnFLZHI2MnFTQjAxbV9MWkt5a0NndzB2REpxYmJMMXFqR0drNHQ5NWF0RVZyeEFpTUhuNVNINjJEcW5YOC1j?oc=5"
-    },
-    {
-      "title": "美元指數價格預測：進一步走勢取決於美國非農就業數據",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0UtWUJONjBMSzdZQWZSY014bGQ3YkprSlNfaE8wMzg1NWVYbDVxSjFGSUQtNTRuTC1FT0tWR0FBLWVsUE9IaVJhbE8tQlRuTGM0MWE5UXFXNTZPR3VTZjRTcTNBZFlqcHBTQjVxQ3hacGZLNEJKM1d4N3ZPSHRRX2pmbF9pRFQ1RGlBTGVhWndXdi1ablBGSkw0Zy1KOWRKV2F1SDRSRXdPRS1GXzZQd1ZRMmoyM3JMaFlyTEVqeUdCczc1N3c?oc=5"
-    },
-    {
-      "title": "科技股暴跌、美元上揚之際，黃金在美國非農就業人數公布前大跌",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1M1U3dDVXFYNUhBZE0tWllBUlp2UHhnVWd0Wmp4MjVuUWU2WlJQSUpGY21XWnVjeW12QXlXM1hqU1lFQXYwcjd1Mm0wcEFkXzhIaW8tdWZNb21LNmNfdnpfSkV3U2hUN1c0Z2pkOFkyMi1fb2ZhRXFLODB1bE1HLTlmRFFiOUNQUnJEWTBtamxJZk1ZVG1ibjV4OUp3amg5RER0WXZGODFhQ2lndlhNRUJ4Zkl5RGM4bm16eDZzel9YM1R2YlRyLWJoMmVCMWFVTlRTbXNZbXpVOHNNLVBGX2dSUQ?oc=5"
-    },
-    {
-      "title": "融資受阻｜美國收緊晶片出口管制 傳字節巴西數據中心融資受阻 銀行重新評估逾93億貸款",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxOUGJqdlJNNVRzWl9XbWNCcy1kQWtESmNOQUhoR2pMMmV1aW02TGR5UExrallqTzd0QUpCbTdIbjRkS25kaE9xU1VDbUtiSjBiRDVxMXY3dHNwemRTS19QVmlVQkJwSmthbUMtYUFmTk5WbTlEaHBQZW1VUEYzNkoxSldQcHhtbEdxTXRkeGNZLVgwLVcxelNkUXVNT0tOSzNXOVY0VEUyRnJBc1ROLVBFNC05UmdhbnF6clhrWExlVXIxWTR1YmpOdjJhWENYelVmcVVHejdWQ21MbmZfeVY1MmVhQVFrc1ZJOHN1eVZILXJBbzZjVHliX3o5d2p0ejA3aU5FRkVxbm50MEtiby1HS3VIRjEwdm9WcW9DWTNOSU0wemduUTMzRDJWRktFYm1NeURVNUZ5dm5udTZZdE9QSWFrQXBUZXUxbFJCT3pXRjVQazFjMmMyUGpURktaeTJhUTdaT09hdlJ6d1VrX3ZId1NBWDU2SXg5TXc4aUM3VC05S09LNXpNRTYwZ0ctT2cyY1IxUDU5dDEwV3RPTmloVnozUVdGXzc0Rk44b1RCbDktLWQtUjBIc2hnSU1LNWFXSDV0TWd2N2Z5dm5jb1BTWEJUTFVoc0hBMWJWUmswZWtrcnRBTjhQOC1vR1phWVhQVmRFa2NscTBBSi0wdmt3UUo0cDYxb3B5eThlSF80QXlpUEpzRkZGeUJkT0V1cEpn?oc=5"
-    },
-    {
-      "title": "美國非農就業數據公布前市場避險情緒升溫",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY0dHbFNBdEtNQWoxeFl6WUVxbDBXWENjRmF4N04yY1g4WGxkZEsyRmJZbzZhVmRfZWpMeFBTMDV3OFNxSXZTNGt3WEdScmNJSlF4b0s3c2pBRlNfc29YYWNxZDdXUDRacTdmazhPWXpKdkxLZ3VEWGNHVW84SjFESjQ2WFVXSVd5ZE42TDFCOHlSOERfelBqdXphTjMzWlp2cnAxOTRJVkx1RU5iVGNsOUIzRjJhUEJlZDFkeVotUDNBcTg?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "標普：隨著AI重塑消費者流量美團(03690.HK)競爭護城河面臨新風險財經新聞Financial News",
+      "title": "Polymarket：黃仁勳再度離職機率飆升美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnN6aUlJN1R6di1US2RpTVExWVV6MS1sUkxFWWhWeEllMVlXZ0hSck95dVA3X2xNeHdXTDJIaURXSlA2V0V1MzJaQzJDMC1HQ0o3TFZ6LUFEUnIzemZXMDZBbmhQODZDbWhpay1hRUhyRlZEN2h4eDVhUjhwdFIxYjFRT014Zw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkVaTUI2LThjby04T2RqOHdpS2ljdEpCQnVzM2J2Rjcyd012NjlwalpfbThqMHZjaHd0clczT0hjZUJ6LVVnVGFoNjg5b2xWbHdxczA5TzY0bzN3dXJaaGs0T2xvbk1VU1BTTmF0UC1SbkhJUnZQRlJaZ2doVEw3TEwyM1RTY3BP?oc=5"
     },
     {
-      "title": "美股下週一進入「通宵時代」！全日23小時交易 港人告別捱夜",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQMWxUb05oR2d3a0FQUmFnOEZKSzdhOTJsQ1YzSDl3OEx3OE1EMnpoaFkyOFhPcDJrTTB3bzc2blI5a05VM3h5ZjN1Nk4wM0NwU3VCV3NCeHc2Q2tsRVdDZzVZM1ZWVGZha05lRHRzejRWaU5oT2hieDdRbGhOMVEyUi10cUdxQ0xsTGNpVDBxaGE3SkxrNVZqbVJkQ2tFaUUzWXFuckVxQ1pKVkRNSDFIVWpUdF9EQ3VpbUpPUmdrcmRjSnVyQmM5QTlacmJWVEtzeG1FbXBONjBhdEVSVFJTQlVuT1Y3U2dEbVNjY0I4QTRWdUZMUktYMXdvaS1pVGNyTDhYUGNUWExRdDVoOUpSM2tOWTNpcGFBcDNsMHVCV2xNY0VNSHFWMHdEcjROV3RsMlVwUldHd29MWmJwV3VDMFBzbVNraWIzMVFOYjVlVC0zbzNiX3FmS1VuSV9uY1VwOXBsQmhaekJjaUZwX1dYdFBXdHM1WWF2THBxTHpUY2o0cXVhRjhQd3hQSW9jWHlv?oc=5"
+      "title": "美股走勢丨道指尾段瀉逾500點 甲骨文挫超過10%",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQTlhuQ0swZlM4MmJ4eDY3UWM0b0V0RER4Y19zOGdaWmdXSHE3ZzdCdUJUazQ4dUQzTlpLdW5FdlVmLUd3Y0FGbDJsc1ludUVZN1VyRHpjNk85R1dSU3NPLTRhby1WUXNIcVphUS0tM1lJUUo2YXFtaGhXZ2RkcVZBd2pQMnNZTVVSNk5obEg0aWs4M3U1YVBoZHVVd1JoU2t2bUpfLVhJWkFOM0RWMXJQcTJCSy11MnBCNGEzZEhmb0NpOUluaEgtQjl5YTFtcURKcXRSbllac1RJX0Y3czU0OUdmRldsRHN4bUNtYXZ6ZGtzQVQzLU5qaUQycDZFUG56U21RZGc5X1lSbkJfOUpEdTVhaDZUaTZKbHppMm9kRUJEOGF1TjNoZERNUUxtRVk1ZkZ5UlJOUjN2a2Ryc3FXOXc1Q2tYc1BDTGk2YUYxalpxSUNN?oc=5"
     },
     {
-      "title": "科技股暴跌、美元上揚之際，黃金在美國非農就業人數公布前大跌",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1M1U3dDVXFYNUhBZE0tWllBUlp2UHhnVWd0Wmp4MjVuUWU2WlJQSUpGY21XWnVjeW12QXlXM1hqU1lFQXYwcjd1Mm0wcEFkXzhIaW8tdWZNb21LNmNfdnpfSkV3U2hUN1c0Z2pkOFkyMi1fb2ZhRXFLODB1bE1HLTlmRFFiOUNQUnJEWTBtamxJZk1ZVG1ibjV4OUp3amg5RER0WXZGODFhQ2lndlhNRUJ4Zkl5RGM4bm16eDZzel9YM1R2YlRyLWJoMmVCMWFVTlRTbXNZbXpVOHNNLVBGX2dSUQ?oc=5"
+      "title": "Cointelegraph：Tether持有1228亿美元美债，占海外官方持仓43%",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ODJPUm5xX2hkMTVDLWNsdjFkNWZoM1czaFg0bXQxSVEzVTlORE1IS2lhU2gteEE2WEVPb3BtLTR0RmlmV2d2eVVYbWNrWG8xaTVuR2lXOVFTYzBKWVFsMkdnYmZrZw?oc=5"
     },
     {
-      "title": "美股異動｜Uipath盤前大跌超10%，Q3營收及每股收益雙雙遜預期",
+      "title": "【小龍專欄】加息幽靈引爆美元陷阱美債重上5厘掀全球債匯風暴日圓跌穿干預防線印尼股匯債三殺",
+      "source": "BusinessFocus",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHpudkREaW9iZzdWejlvMnh2MWFRZ0hldlBDZDZ4SUEybldTMDBjQzc4YVhUSjh5SExucDdleDNZVEZSQ2dSNEhIdDhncmJIN19tRlpzS1AtcHFJYjF5LUFCZGttM29uN0JodGZ3ZThtdnV0eXlkSEotZ05iRVNMZnctOXdwNE1GQlFSZkhySE9Ub29HQXBuXzdDWFpnUElQc18tekJ4RGdJTzRoMWFHTEdraw?oc=5"
+    },
+    {
+      "title": "更新：股市盤中下跌輝達領跌科技股美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNldSSllkTDRPQU4zVlpiQTlXcFR3ZDkyZTBNS3l0dWFydUxjU1VPdXpYUW5QMXFoUDRlVmFydHBySDJobjdHM2JaVnF5R2d6clY2QkhCcG4zamFuaTJvM3pHd2JYa3BLbjNxNm9OWExyNGhTaUxNNWk2NWg5a2dORWpqZjNuazBnZVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXdIZHJsNFM2STVGLVp4bWpXT2syZHFhZGpfdjdFQV9MaVpvTkJuTExtQWZteW5YSjZ3d0hXTjd4dXJRTlNDeVlmQjVveGYtYm5KMkhIYlNYaG8zWUp4WkwyVzJaVUZpYWxHaGlhNk9WUnJHbkNSM3U4MXBJQXd0clRpaWVCcWRsZTJB?oc=5"
     },
     {
-      "title": "美股異動丨BriaCell盤前跌超34%，折價37.7%增發募資640萬美元",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWVja1BWNGZXd1hwemZaMUx5YXFvV0RvY0FNVWZNU2l6czdjWF9YRGRZaFc0ek9MeTctdXpuU09tV3BjdFVBTDJMaThLV2NWQ3pITjFlUzVRcktXUFE1aTZjS1lPeVc2dENnSVJPeHRLOF9QUWhrTUQzTEticHBhMF9acUV0RjY0NHc?oc=5"
-    },
-    {
-      "title": "美股異動丨光通信概念股盤前集體下跌，Lumentum、邁威爾跌超6%",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1sckpJTzRRR29ZLWJfS0FuaE14Z1FEM3pXM2VvUmd5d1ZVUmVsUmFiRERvOVRtOC1HS285dW1LX2xSN0ZiOGNITE9rRGdfWGZxdWRIaEw5MlRlM0JTY0lmSkItbzFhckpaS3djbkZBRkExS04wX1JCUTN0ZzBWTEdRYUdhTHZqRmc?oc=5"
+      "title": "美股走勢丨輝達或延後公布季績 道指升幅受限",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPVmsyalpDMFpTbmJsN1RpbWVVNm9jSURPc01kWkJnZ2pFQ0FmWWk2bzJTZENRVThKZlcwenhyWDNmUUVRck50VDFGSWRVOHJSV1NScHZTV3JFTnFJVVJsdW1Ud0RwZGNCQ0k4UnZnNDZSdUtYb3BLdDNLQjFBN0JUU2tQY2ZnQV9aVjA5Vnp4ckZhOVhwMVp2dUNKRGFRaTZDU0tVSGU1QjBVekJKMXZBVzhYODM0cEZvMzA2bUFCQ19GLVJhazB2ZVNqV1pra0pQLVhJaW13OXpaOEhZQmlRODJiUmdPZU00QVBrUjgyNktacWNxX3lMTGpWak1JRTBhaVpMelZIZ0NhdkQzNEIwYUVzN1lnMndIeUg5cTFOd3hkTXFxYmVHU2FGaWloU0ZTQVFTdDU4SEExN0FDYWI4RUY5dVB3UzllNlV2UlRjbDFsN0w1STNNWTQ4UFZVcW1uS3c?oc=5"
     }
   ],
   "events": {
