@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-04 22:19:36",
+  "updated_at": "2026-12-05 07:15:25",
   "gas": {
-    "current_label": "12月4日 (現行油價)",
+    "current_label": "12月5日 (現行油價)",
     "current_price": "151.9",
-    "predict_label": "12月5日 (明日預測)",
-    "predict_price": "151.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月6日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "特朗普最新表態稱美國不得不對伊朗採取“行動”",
-      "source": "觀點網",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04bzJWSTY2cWVWNVVrUmRMalYzQ0dpRjR0U0hTXzItcHZYNGlxZExESTNPSXZ5bmJLYWRXQzNRQ1VVMEVzVHhiWmdkVHQzUVBUdlhJVTVEb2F1Q1lPUXBxR3B4MTI?oc=5"
-    },
-    {
-      "title": "在黃仁勛前往國會作證前，白宮律師曾向其團隊提供“指導”美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3pFV0hrRERfZTBneVQ4X3ZrS2NyTXpScm1lM2FtTTF6Z0JuWV8zRDVpZDV4VEZ4eEU2MTFSM2lacFRncGxkd0ZibXpRa05ueE9neEI5SzQzbXc4QTlhaXUyc19zQjZ6SlJoN0tsU3JEVFc5cENQSzlNY092cnNzUW1zNWw3eXp2R1E?oc=5"
-    },
-    {
-      "title": "美國國會議員如何拷問黃仁勳？",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUcjF6eS1lMG94am1aY0FWR1N2b0EyY3JUQkdtLVBUc3VyVU5lTDZ3NjhnSWZkbHlRd2VCLVJlQmhFaEQwMVZwRE1JX1R4VG54Y3RheU1QU1BUR0YzVVlQbFJvT1VGVzTSAWxBVV95cUxNZ2NaTFR2OWV0WVFPSUJsNmp3TktsVEVFMTVYRmMybU41VWN2V0xvZThJc2xfLUFMbUQ5MWFYTzRVS2sxTHNjSVo0YUNNS1NEZm1xa1FYb1E2WUR2dnRfU0R2VEt4WUxwUkNyUUQ?oc=5"
-    },
-    {
-      "title": "歐盟擬就AI智能體逃逸事件正式調查Anthropic和OpenAI美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdE5WYnh1N3E2WTZNMF9aYlRxUEJtMXJxeXRPbXRFTk44cVlUREpPQ0RPbkd3MndIMFA4Z2U5NmhXUXdiMjFDV3ExUFZhVG5iX2RHaTdMd3JvQl9LanBQYmN6RTRRXzdQbmVmTWQ1LWJfTkx2LVlpVWFMOElfNi1vbzNmR2dOc1R4T0E?oc=5"
-    },
-    {
-      "title": "公司股價低迷美國銀行投資者施壓莫伊尼漢交出管理權美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3VrWk5xRkt3WFhLVlpIemZSNGpBX0xFSnF0YmxnQlFzdXB4Q095MGV3LVdGZXdycEVjWUdoTnRwRGJMSXoySXNSYk14UDQ0Ny11b09aeHJUcThGUVRvTVhaUEl4NHcyRWFTcld3eEVpTUtjd2Rkb0hXdUFQT1g4NGRiNzAtbVNQcUE?oc=5"
-    },
-    {
-      "title": "美國、中國及俄羅斯在印尼競逐，協助塑造印尼的核能未來",
-      "source": "pathofdemocracy.hk",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORzQ0OERzdnRXWnZwbWtaT3lGNWMwd2lDbndVSjgtZloyRzVWV1FPNm9NY3ZGNXlwMlRjblNJY1BaSUxEX1pyMDFCdDhZNHV3dVgtMUY1cUw1ZWNIVFUyUUNGWkhIeDZLM2xMVlNidkUxQWx6OU8zNkNXOGFUWmI1aFV1R3drOWhKdFBrZDVydlB4Zm1kc3k1UVF6VTF6RGRrMHMxSHJWOExkaXhja2pSdXctQnJEWXVhSmJnR0JlYXVIUmczTmY5QUJYR0ZOdHRySnluamNKQTFycFVIWnptUmhkeXFZVVhWWHdHX3hSSkNQZHNXSldXb1NwT1ZBTkZkTTNKZHhkank5UlFZWWxlcVVYVktDcWc5YzFQcjBmb09uR1c2M29SY1owQU1URlNyWWhURE5ybFpETUQ5V0kySG11cFhCMlBoYUE?oc=5"
+      "title": "川普任命駐聯合國大使沃爾茲為白宮新聞秘書 將於下月履新",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNQmQ3UUw4dlEwbGdZaDFVYlp6NTJGZjVyNmloWlcxcy05ZXdJaUtPNkRwb1BsanlkVWM0TllIUktHQVRJNGY3UUZQelB1Z24xNkVrU3JCYnVuM3Yxb0taQllxQ3c2ZUEtRWx3Wm5pV0xaZVdWWDRmSjZwVFBwTFhvV29vVjJJUWphSGF1ZHd6VUtraDlOcGpLelJNbmhGSkNrWUtHX3V0b3lNemNoVWdLRHZZUkZlb0wtcFBMaE9KaXUxMjRidXZzUU9ER2xHSDFaaEl5SnBFV1VnVDQwbXlrVzZqNzBvX2R5TDZ2S1MtZ3VFT1Qzcm0yVWZuSGhOYjQzOHI0S01YblJ3OFF4Vml0UFVkV0g2WFRBb2NIMTU0aVZtaDlFTjNUMVd4ZGtndDF0c2FBNmRSb2VDejV1UVlNY2ptSDhHejAxb1ZTQm5nTnNQVE9mclVqSzF6WUN2RV9rRkpNUmIzUkNtSDRBMmRCemNwTHAtLUNlQXRoblJTUGdUcFJlN3ZJa1U1YnVYOWphRW92czVpNA?oc=5"
     },
     {
       "title": "國際早班車丨輝達:延後遞交季度10-Q報告 內部控制存在重大缺陷",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNMTdVM0kxTWo2TElZd3cxaVZEUjJ4cDUtbVVtNnhSc0hqUEpjSVFnMTFqSjAzb2U2UUJXanF5blAtUGlDck1XdDRSX25ta0FEck83a2kzYk43SW5xRlNLMl9oT3JuSlN5OWhnclV2Ym9MZHVhanl4cXc2c3lJUDZWSlBWY3J5QklCeXN1cWVSUFktT29FSmRYQVFadXhWclY4SlVXb2d4UHBaZkpOR3FJVV9DRU9VVWx0VnlKaS0takhnRFlZenNTZm9IWTlaOFJOZXdpMnRJTmMyWWFCNWZvVkh4NUpCTGpFTExyazFIS2lQb2NyMjFMMTE0Nll2SUs1RnlwWnpWV29kS1VWU1ZEdF96TGwwODZTRVBoTDEtSFhXRjRjU0RJX2hWbWFjcHcxbk1veEJKeENrZGFPN0tSSGF6Sk1rY2Q0SEVpYzRVMUFuZE5nVTdOZEtTZGQxQVNSTzlUbmhrNmpNdHFCM2dGTnpJMTd6U3ZfY3RiemVZVGRFdWhHR2gzVEZpYVpFQzhvVWpXTXBLUWZraktkbWZIZEQ3N1FzYkFSdTlvOEFpWUhqcGs?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vX1ZaQmdzeDdhdmlnYnVreWxHQkwxdHBPaGp6VFRHZVRfcTdIU3dUVEIyN3lDb25kZ2dBbHJTTlhqV29fNlhaMWdwaTNkbUstcVFYZEd5X0FRUDhGS0F5M3lvNFNSQQ?oc=5"
+    },
+    {
+      "title": "美民調：半數青年視以色列為敵 反對供武",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JTE9meFJqSmNHZjVneG83V0NDVTR6MmRBY29LckpqaHdzTnJmZlZzb1VKWnlnUGttdENjTjByQ1dEeGVjWE1OWGtBLXlNaWhtZzI1VEhvWFpJUkE3dlpJOVJvNFRYbWJmLWdITk1DTQ?oc=5"
+    },
+    {
+      "title": "美國常駐聯合國代表華爾茲將出任白宮新聞秘書",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaVdqV2c1eFZuemphQU9rOE80c0htUTR3V04xam5FVDI5V1JVTGNaYWJ5a1dSNlprOEYzTXA1S1I0TEl0dkVlYWN4dnFtWTJkWG54VlJwRnlGcFdPNFVWU3FPVDNPdmdhRVZobk55UlplekFuZ1E?oc=5"
+    },
+    {
+      "title": "黃仁勳眾院作證逐字稿 113處提及黃樂 138次說不記得",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOcUlvMlc1bmUxMnNjUnJ1Skk2SElmVkh5cnFrQS1NajZCYVlyTV93QWxfby14Q3B2ZE5GRUpiT1ZQbko3SlcwQUlQVl9QZlhRUThEZTFrTzRxRWE1U1ZKRjVmR3dYMm1ZUnhTckZVQWZwY2Y4a05mUDFwWjFiWmhjTzlJdVpNNjlYTW9aVXpwLWh2TlAyZEdabDdsMUpIQmY3RW96NkU2Rjk4MHNyb3hBQmZiaXJNTVZmRzVqV052OERpOHdTRGtVaTdmT1ByOXJ4QjlnWnJvR040TUVkUHdYSG43V0dBZUlDVHhBN0tfOXdaenhVUlBHUDA3OFZYNmhWMDlvY2lkYU4wZ3U5YkZTb0tZYV83aWJBUW1RamN3MVdhRWNUYk0wdXpSNnc2UXo4VVpyU1J1amJzWW5ERzBpMWJvek5lQmZnbjlPUnAxTjQtbjdlOTNkOVVKVE5RZk5Ldmo0aUdfRURWTHM?oc=5"
+    },
+    {
+      "title": "美國2021年房價中位數34.69萬美元 同比漲16.9%",
+      "source": "觀點網",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsQW8zOU9JSlpnVHhZdmVuOG0zRGxzTzVJeFI3M2dNQzJQWmgyOXRzemZUQk1nTFpDU096MThWNFA4NTFCVV9DMURhaHk0dUhFNFRXTnhndWJqS2RFZTlENHl5RUo?oc=5"
+    },
+    {
+      "title": "美國會議員“圍獵”黃仁勳，網友嘲諷：很像一群文盲……",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qeUVoYnJIQVlHWGRwV3pPQ0dfT00wRkNkbEl3c29MVGZ1TWNDTWRyelRTZWRpelBOODA5aGZ6UlhObkJDRVpQQTBGTW54aVV6YkVPWDBHTEhpVnhFMmFXN291QzRhU1FtTmh2aTUzNA?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股將開啟23小時交易，韓國券商加緊改造系統美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "馬斯克要報廢約1000顆星鏈衛星美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmZqR293S2NCOUppQzhPc2UwYUsxVGZpdEd0Y0l2dnpaWjZtLXZTSkVMNlpQZWMxTHVzZGd4c2NxNjQ4STE2ZHVVSTZzQ0NhTEM5NGVCSzU1SGk5aEZVTUhIdGdqT3VWM3ZKR1pHNzh4SjhqVjFXXzE4TmM4bnJacFFVQ3c4UDZOYnc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnJxSWVlZ3V6OG5ad202bW9VY3ViWDhqd2NpbzAtVE9PaHdEQ1FhNHFuUVpsWnd3ZlREZS1NaGRENmFyNElPaFoyTWNKQnlyTG1XS0FtQ211akVfZTRsRmhTX3BRYnpoZFhUR1VhTFV5cGJaRi1TVWQ4Y2lPenBUaWVFeXhYZW9Hd1E?oc=5"
     },
     {
-      "title": "美股走勢丨道指收市跌396點 納指挫2.37%",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNZ2F5dEs5dWZKN05raWtmajV4UmZ1bWhqX3RQbkRuc3F6SWtialdZVjFOUmdIQUc3cTh0cWZzYkFIRTV5Snk1YmxXZy0zQXdSLVZROFRQQUdsQURISERYSTNCZ0lxZmdVUmlxRkJOMUpKQTAtQlZqbGdRbHVBa1QtSFZ2VUJrdkNrdElXeFhPSkk4VE5pR2RGRFdMbk1TUVFJM0pxTGdOcmZkTW9DdXdtMkZkUHpORi1PQmNuN0FkRURFX0Jmb0YzaHVMRVdlNHhZNnhqMVJ3UXhMN3N4YkRfUHlId2NOZi03TkFHRHIwU2RlYmJLMWpyd2ZIb1FFWUNRQzFtMXMxQ1VxZEJzWUNiaXY4NG9YdzU0dFhHUm1hSnpDOV9JRGY0?oc=5"
+      "title": "美股分析｜記憶體三巨頭：三星、海力士、美光｜AI股最新投資策略",
+      "source": "香港財經時報HKBT",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSnZtUXRTOWVmNFpXQVBWV1ktVHVmUi1UZjM5TTNnb3VwSjllRzFrY0tlMEk1bzFyd1RHSnYxMnJvUDB5QkRPbHBSWVh0cmRwT0pyaTZGaHFJc1JGSE0tM1ZQWFNvNW9EMmE2NUNTSU5WRHBlRURrQ0NMVW9kbHNiMC1Zb0M4bVdwOHJEYWMzeVE2MUNCaTkxVTk1a185dVp4ZEdpU0ozbmhMcG1FdDdlOURrbzlVdGNtSlFWelRDcGhqZUx0MGtZMUZvbmdRNzF4MDQyVFZnUFdrNjFDeWt2ay1yR3B1ZnVHd2lIaEprOHMzdk9UUUEycUt6bjBBaEs3YWtGMWhiZGl6WDljbUd4b0d1NzV1MTZ1dzNfdGlXdDNncS1IZlJoT3dVbzlmaXlxVy1GSUZB?oc=5"
     },
     {
-      "title": "美股收盘Neocloud、光模块/高速互联集体重挫，Bitdeer Group跌超16%",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kN3FTeG5xYm85SGtmaVRYdHpvaFVOU0hJQ2JGRHZjNWgxSTBUTndCeGdKLTZzRTZHaE9RckpoTTBNMlNaQmtmenpKQmVqcmtLZVV2eC1hTXFYbFFjU0s3ME8yV2c4dw?oc=5"
+      "title": "華爾街收市走勢混合；英偉達拖累納斯達克",
+      "source": "pathofdemocracy.hk",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNTElPSy1TNkJqM1BET2FPR1pxeFdUc19RdENzOWxnb05LRkxWTzNKUlRETDc0Y19KaUd1SGRITVQzOFhHRXExa0c0RFVBUm9UZDZ4Ujd0bTk3UHdGMDBUWXM2ODZNTWE2TkVXTFB3V25TZTRlOHRoZF9XS2dPc2ZkVjQteDVXdGJJMzhKWUROeHpVVm9ZbjBaM1dob3J1Zmpwcjl5M09SWklqLWRRcUZJQnIxcVNVb2l5a0NLX3VCRkIyZGcycTRiMnRhdVUxbjFuR0I2Njc2b0RCRW1fVldHeFpLdWl0d0FjdjVnX3pxUmZlc2FfNF8zNE91dkx3MGFJaHhidG9MYmJObDQ4dFpIRWhvYmVrMzAxcnRXLU9ES3RnRHBVQXc?oc=5"
     },
     {
-      "title": "華爾街AI復甦勢頭後繼乏力",
-      "source": "华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEJTVXAzbzdHY0tuUlVaUW5sOXVZYk4tVENnYjBhUEdpbm5CMVpRcWtiZWJJQnZTRGIzbXZ6bTlKQi1UNHR0WDhoZ2ljMWdyZHIxWnh6dUtXOFNLWktHRXcyQTFpRWVwQms2NTFpSmduSXFwdVlabm5weGctaFd3RXRrb1RRLTJ4SFpfdW1sMlBxaW5BdXFfS0lDV3ZubHNvd2lram1nRVpZbzl0Q05wdEFCR3NnaTU1SUZuXzRFM0g3b1Z6TTE5SVpWMDNhQlVxaVZLSg?oc=5"
+      "title": "Nvidia延交季報股價挫7.8%累美股跌 英國股市創新高 (15:31) - 20261205 - 即時財經新聞",
+      "source": "明報財經網",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQdk5rSnRheDZWRUkxZXhIaDdzUDNMb0toSnVnSGRRSncxRkc5NndGeW9EZWdENzVIa0tyOEpKTVlUTDgxZVdSR0lXZTJfWWNfc0tnVmtfM2lkTkUxV2VvV3pBeVRYVDlPWjFmTDhtbENHNVdWU2MxSGRvdS1ISW03bDJyOTdndS0xY0FxTkhvSUY5M1MxUml6WHJvSEN3TnhQVGpOY2ZOODk4NU1xX3hKRXFhNUtCVHVJMUw2MWVzSkpGLVhxa0d2dW40ZFhXSHdPZ1hHMnIwbldOUjc5d2FrZzU2NDZKZVlUekpvakVDdnVqbVVtZWJqSllCRUdjNklUbTZ0TnU1VTViMHlyWk5JZ1lqSEJFU0ZaSnFYVk84YU9fNi0tXzd1anhTZkhDTEMzdWhIR2FmWFQ5Zm1yV1dTMG1zWmhvdXJyR1p1aTJqeEJES1BHdzdMag?oc=5"
     },
     {
-      "title": "標普500指數將納入Cheniere與Roivant兩家公司",
-      "source": "觀點網",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9faEtPU3FLN1Q5eEFLenNRNm54X2pmSjV6cnBjVVhmMkFScXZ1VG4tNkZXSUcwTmwtUDExaF81RENWd1RSc3hHOWxCSnNRRjZQYVBMbTZWODVGcWVPZTBTUk5LLWo?oc=5"
+      "title": "標普500指數(.SPX)股票股價, 市值, 即時行情, 走勢圖, 財報",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQWGQ5am4xRmlpYzMwS3diQk0tcnh0Nl9fY042QjMzdFhMaWIybU9td3pucHZOQ0VPelZNaVNMTkVOcWN3Qk1BWEtRQkVUSkIxUzNaTDFqdUNWNDhLVGJ0bzNLQnlnaktlcHk2OE12SDNoY3Y4SXRkMnpVTDBkc1FGcERlSWtUdkt1SVF3MHZ4Q3NsNExQWXFONGlzWGxtLUpKMnRwbVVzTGkzSUNRVmI5cW1hQ0hHbFA2MktUUkFHczhBZkZpel9BaWpET09ZbzE4YUpEYXlFSEg4dTZPLUt6QUJfYXNLeXVSOEsydmpPcmZMMlVkeC1SVndpeHoybFV6M1B5UDFHT1hNQjBncm9ySmFIMUdoTlJRMmdIelRYOVZtYVdwQTBnQmtzU1dPdXZqMHlxZ2Q1Znc1amZ0Ri1V?oc=5"
     },
     {
-      "title": "AI相關股拖累美股下跌 納指跌逾2%",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aQUpsbnU2QVR4NC02dWpGd2xURHJhTm8zQ1dSM1pCWU5QOF82U0hVMC1pVUN4UXdOX1BoTGNpbkRNUmQwMTRoLUpVMmlMLVJmeDJsZnZ5WEdUUkRRSGhjUnlBUEU?oc=5"
+      "title": "美銀：標普500反彈之後，50日均線將成為下壹道考驗",
+      "source": "風火輪傳媒有限公司",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYVjZpRlViZFk3WVVDUjlMZk5oTDdvbDMtaDFBTEFfeDh6R29xeVNqZDhBLU1BWmFfeW1IUDM0c1B5U1lCRHh5YkVxa25yci1SUEZtU21XY2Q1Z2ZuazFSZ0ttaWxXTElDbU5hcloyWURpQUN5?oc=5"
     }
   ],
   "events": {
