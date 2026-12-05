@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-05 07:15:25",
+  "updated_at": "2026-12-05 16:15:22",
   "gas": {
     "current_label": "12月5日 (現行油價)",
     "current_price": "151.9",
     "predict_label": "12月6日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "148.9",
+    "trend": "↓ 明日預測跌 3.0 ¢",
+    "trend_class": "gas-down"
   },
   "news_world": [
     {
-      "title": "川普任命駐聯合國大使沃爾茲為白宮新聞秘書 將於下月履新",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNQmQ3UUw4dlEwbGdZaDFVYlp6NTJGZjVyNmloWlcxcy05ZXdJaUtPNkRwb1BsanlkVWM0TllIUktHQVRJNGY3UUZQelB1Z24xNkVrU3JCYnVuM3Yxb0taQllxQ3c2ZUEtRWx3Wm5pV0xaZVdWWDRmSjZwVFBwTFhvV29vVjJJUWphSGF1ZHd6VUtraDlOcGpLelJNbmhGSkNrWUtHX3V0b3lNemNoVWdLRHZZUkZlb0wtcFBMaE9KaXUxMjRidXZzUU9ER2xHSDFaaEl5SnBFV1VnVDQwbXlrVzZqNzBvX2R5TDZ2S1MtZ3VFT1Qzcm0yVWZuSGhOYjQzOHI0S01YblJ3OFF4Vml0UFVkV0g2WFRBb2NIMTU0aVZtaDlFTjNUMVd4ZGtndDF0c2FBNmRSb2VDejV1UVlNY2ptSDhHejAxb1ZTQm5nTnNQVE9mclVqSzF6WUN2RV9rRkpNUmIzUkNtSDRBMmRCemNwTHAtLUNlQXRoblJTUGdUcFJlN3ZJa1U1YnVYOWphRW92czVpNA?oc=5"
+      "title": "川普称普丁或不出席佛州G20峰會——俄方宣佈由拉夫羅夫率團赴會，俄烏停火談判前景黯淡",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNHRCMFFDMFUtWmxjNUZlazFjal9aNXIxZ0lobFg2T0Z5VkVKUWhsbVJtVXRXU1ZQQUhzaU5aUjFJYlNrZi14VE5OMlF5UExmQ25ESmlPY2FmSDJHV1MyNUFMdU15dkk4cDY5Wm9rczhHUGtLek1nUDJFRGNQZ3V1czBOT0ZMdUM4WGN6b2x3VlpsdEJORWZObngtdWQtS2hscnNKLWh1bUh4R1Nsb1NTMVZKdE1xMDhfWGdlcFFybjdnODVlZThFTFNBZTYxX0hBcFhCc2lycjRNQjIzTVM2TmYxLXYwRzFUOGI3TVNIanM1MXJuLWc5T2NPMXlJbzBmektreWoycUnSAYgCQVVfeXFMTTR0QjBRQzBVLVpsYzVGZWsxY2pfWjVyMWdJaGxYNk9GeVZFSlFobG1SbVV0V1NWUEFIc2lOWlIxSWJTa2YteFROTjJReVBMZkNuREppT2NhZkgyR1dTMjVBTHVNeXZJOHA2OVpva3M4R1BrS3pNZ1AyRURjUGd1dXMwTk9GTHVDOFhjem9sd1ZabHRCTkVmTm54LXVkLUtobHJzSi1odW1IeEdTbG9TUzFWSnRNcTA4X1hnZXBRcm43Zzg1ZWU4RUxTQWU2MV9IQXBYQnNpcnI0TUIyM01TNk5mMS12MEcxVDhiN01TSGpzNTFybi1nOU9jTzF5SW8wZnpLa3lqMnFJ?oc=5"
     },
     {
-      "title": "國際早班車丨輝達:延後遞交季度10-Q報告 內部控制存在重大缺陷",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vX1ZaQmdzeDdhdmlnYnVreWxHQkwxdHBPaGp6VFRHZVRfcTdIU3dUVEIyN3lDb25kZ2dBbHJTTlhqV29fNlhaMWdwaTNkbUstcVFYZEd5X0FRUDhGS0F5M3lvNFNSQQ?oc=5"
+      "title": "小型飛機古巴空投「獨立宣言」傳單 - 20261206 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdGtoM0d3Mnh4SVJvQnJzTHo4cEQwWmJOYWpRRXdKN1QwQWRzNEF2NXhndjV3b2lmSkx6ZzRidTl0aXZnTFNmTzJRcG43aV9NdHkyaG1lMUVPOVlERnJYbnkzNzJLZVB0b1Fqb3BJemVjb0p4NE9HWTR4Q0JiQXlHZ3VxN0VzMEVXLS1pTTI0a0plTDNJWDROMVRRQ29LUWdzbDFWdThZRmtPVGhUeWZIWGxYQWRPNGRBOWU3UUxMcTNnTHJycWZja0VicnVOd1RkTmk3TE9nQ2lrMHlGT0I1QTFaLWt1WHZoSjBvRDRHaE1zeVNGMUJqZkNVU1VfLWdrWU9sQmM5aEtVZ25IZ0MtYno0Z29paF9XVnhjLS1FSXA4TC1Dbi1faWFtall3R2ZMV213SVYtWUFIcXVkRE5PQUJNZ3RmdlhIZFM0WnMtTQ?oc=5"
     },
     {
-      "title": "美民調：半數青年視以色列為敵 反對供武",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JTE9meFJqSmNHZjVneG83V0NDVTR6MmRBY29LckpqaHdzTnJmZlZzb1VKWnlnUGttdENjTjByQ1dEeGVjWE1OWGtBLXlNaWhtZzI1VEhvWFpJUkE3dlpJOVJvNFRYbWJmLWdITk1DTQ?oc=5"
+      "title": "中國國際航空航天博覽會即將開幕",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQM3ZyWHNCU2hSLXNXbmVOV3FaYkhkU2JKWE5KRzZ3VVA3QTBlLUFEeFJmRDlNTWpvSDFFNXBCdXo0SGZpR2w2dFJNWWptX0htQnprOFl0UzdlZXhORGU4cFp0R2wyckptU1g5VkY5NVNZNGYyWVRVLTZlQnk5TnJjZW13WmtsTDdhOUtSbEJ4dXVpUjFCMVRDUWJ4LU4yOWtQbndsSV9WcEJDeTJ4SzBLeGdZWTZZLWdJSkNCcHVuMW9lWU14cEdZendfV2QxSldGU2o0MVVFM3hvOTlXVDRIamRhN1NLbUh1OFF1ajZDdHdIR3pTeGxybnVrYWtrMmdGV2VoQkc1bzVxTEZNNVRKRTZfWQ?oc=5"
     },
     {
-      "title": "美國常駐聯合國代表華爾茲將出任白宮新聞秘書",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaVdqV2c1eFZuemphQU9rOE80c0htUTR3V04xam5FVDI5V1JVTGNaYWJ5a1dSNlprOEYzTXA1S1I0TEl0dkVlYWN4dnFtWTJkWG54VlJwRnlGcFdPNFVWU3FPVDNPdmdhRVZobk55UlplekFuZ1E?oc=5"
+      "title": "伊朗外長：不接受「非戰非和」局面持續",
+      "source": "metrohk.com.hk",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRTk2aGVYSDdsaW1STTJiQnhfVnV6eUxjY3BYSGJ6b1RfMDBCd0l0emNPbDdtT2F3VjhxMEJLYkJ3YVVhVklWQTY1OXhYS2QtNDNwdFFUandIT0tjZERuOVZXbjByaUd4a01yVjFwMHhuc2Z3YVRpVm5xN0JUcnBwLXRYODBFMTVYSmgyUElya3RBaGg0RGpLVzlOeHFXdmxGNlJWeHRCRTluMFBNTDlRTW8tRWNUY1hpSi1BX3ZnYnZPQ2staEw2dUdndktEYTlKeXppSm1LVVRrQjVFRFVYOUJDSGF0ZlpNS1RkS0txMFA3cFR5cmJqR2xZOGUwR2p2U0kzcDRraHM3cmtxY0tfMjFGZ09WUQ?oc=5"
     },
     {
-      "title": "黃仁勳眾院作證逐字稿 113處提及黃樂 138次說不記得",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOcUlvMlc1bmUxMnNjUnJ1Skk2SElmVkh5cnFrQS1NajZCYVlyTV93QWxfby14Q3B2ZE5GRUpiT1ZQbko3SlcwQUlQVl9QZlhRUThEZTFrTzRxRWE1U1ZKRjVmR3dYMm1ZUnhTckZVQWZwY2Y4a05mUDFwWjFiWmhjTzlJdVpNNjlYTW9aVXpwLWh2TlAyZEdabDdsMUpIQmY3RW96NkU2Rjk4MHNyb3hBQmZiaXJNTVZmRzVqV052OERpOHdTRGtVaTdmT1ByOXJ4QjlnWnJvR040TUVkUHdYSG43V0dBZUlDVHhBN0tfOXdaenhVUlBHUDA3OFZYNmhWMDlvY2lkYU4wZ3U5YkZTb0tZYV83aWJBUW1RamN3MVdhRWNUYk0wdXpSNnc2UXo4VVpyU1J1amJzWW5ERzBpMWJvek5lQmZnbjlPUnAxTjQtbjdlOTNkOVVKVE5RZk5Ldmo0aUdfRURWTHM?oc=5"
+      "title": "美國最高法院保守派對禁止突擊步槍的禁令表示懷疑",
+      "source": "pathofdemocracy.hk",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPdkphTHBXWlpUSzFUdlZoOWJUam4yQWdTV1FzNGRKa3pBQmJRSHExei1WYlg4N1VORTN5Z3hLc2lHUUJ0cTJzRHhibHdiNzlWbVpVdFRheEM1T2M3YlFBRG5rTWxqeVFzRkJ1M2dEVWNYTzZ3R0ZnZEk5cTNYZWFLVXBtYmpFTTZ4dll0MWcxV1puTUR4cHBxd0lZblZzZzc2T0VWbzJCMFhoMFFTTmVPTE9aRXNZcVJiYmQ0MTIxeE90aW9ueWFnZ3BiODhmRkxPVEJXN3VFdTJUaFRvMEI0VDBVd0RWOV9oMDliTHNteDd1WHl2YTFkWURrUkkyRVpoM2ltbWFtbElSX1F4MmxnN2s5ekZrNUZLRFdWNWpSaHVhellSMzFNazdIbkxfanRwLURrY0tOR0V1REFnam5LRjJ3TXRWMjdOWHc?oc=5"
     },
     {
-      "title": "美國2021年房價中位數34.69萬美元 同比漲16.9%",
-      "source": "觀點網",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsQW8zOU9JSlpnVHhZdmVuOG0zRGxzTzVJeFI3M2dNQzJQWmgyOXRzemZUQk1nTFpDU096MThWNFA4NTFCVV9DMURhaHk0dUhFNFRXTnhndWJqS2RFZTlENHl5RUo?oc=5"
+      "title": "應家柏網誌 - 行政架構 - 馬會知多少",
+      "source": "HKJC CEO Blog",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mXzh1MDFNRUwwTmtXZU9qX3hza0xmOG5jSXM1Q1RUbXEyUjE0Q1l5bFE3YUJMZlloUGlmeFBPSmE1R1lSdFBQZw?oc=5"
     },
     {
-      "title": "美國會議員“圍獵”黃仁勳，網友嘲諷：很像一群文盲……",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qeUVoYnJIQVlHWGRwV3pPQ0dfT00wRkNkbEl3c29MVGZ1TWNDTWRyelRTZWRpelBOODA5aGZ6UlhObkJDRVpQQTBGTW54aVV6YkVPWDBHTEhpVnhFMmFXN291QzRhU1FtTmh2aTUzNA?oc=5"
+      "title": "美駐聯合國大使華爾茲 獲任命為白宮發言人",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNWWYxaW9taUhTbTA5ZDRSc3VsNVVBSkZPWk04RmE0bjVMX3c3anppbWE3MERWOE5Jd0hSX1B4a2YzUHZDNzFxWWlhM3huWFBFTF9LaDc1MFR3T0U1Vmp4OE9fYUJVZVF3Z1MxaGVCeW1tS0t0MGVRU0Y1NndJQ3B6M29YTUllT0Fsdzk0OUJac25pSkxXY1pub3NLaWZfcmh3aFZmRzJadWR2Zkc1NUkyZV9xbzVMUjh1X2JPaExrNVd6alFPalFxSE50THhrZEthTmdha0NZUXc4UThteGgyckFmRGdYSHd6dVRQdTNZUmVHN2ctbURxWUJfblRfVHd1bHdEeDRweUpYa2NLTEtvXzhVSFhyN0Zqcm5kSDh4NmRGOHBfcURPdVR3UjRIc1g5Mm0talBPTVRnSFZHbC13ZHQ0Y3ZNQmtJWUE?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "馬斯克要報廢約1000顆星鏈衛星美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnJxSWVlZ3V6OG5ad202bW9VY3ViWDhqd2NpbzAtVE9PaHdEQ1FhNHFuUVpsWnd3ZlREZS1NaGRENmFyNElPaFoyTWNKQnlyTG1XS0FtQ211akVfZTRsRmhTX3BRYnpoZFhUR1VhTFV5cGJaRi1TVWQ4Y2lPenBUaWVFeXhYZW9Hd1E?oc=5"
+      "title": "科技股慘被夾擊納指挫近600點",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNVk1QXl4WENRQXRCV2c3eXZ0OGtLcV83WmxMRHhFeWNPbmluMGRSdUZGQ0VMbTMxUFh5TUxsQjk2QmxHX3oxb0J0TUdzOUpoWkVTNTFKaE9uZlFpbFNPY3dHU2NZX2twSE5nMFM0cjZQRWVscDFJVmloMDBFSHNMN1FkZ0VaY1R6YVc5Q2dMT2VmRnlSRFFVdGJQdk5yZEtWUmlhOTFfeXJBUUdVQ09WbWdISlV4Nk1mVjRZempsQnNmd3ZBY3FyendEeWZXVk85bjRJeGxQTi1DVU9FSjJBV1hnampoVHRzSFc2X0NSMTdzZw?oc=5"
     },
     {
-      "title": "美股分析｜記憶體三巨頭：三星、海力士、美光｜AI股最新投資策略",
-      "source": "香港財經時報HKBT",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSnZtUXRTOWVmNFpXQVBWV1ktVHVmUi1UZjM5TTNnb3VwSjllRzFrY0tlMEk1bzFyd1RHSnYxMnJvUDB5QkRPbHBSWVh0cmRwT0pyaTZGaHFJc1JGSE0tM1ZQWFNvNW9EMmE2NUNTSU5WRHBlRURrQ0NMVW9kbHNiMC1Zb0M4bVdwOHJEYWMzeVE2MUNCaTkxVTk1a185dVp4ZEdpU0ozbmhMcG1FdDdlOURrbzlVdGNtSlFWelRDcGhqZUx0MGtZMUZvbmdRNzF4MDQyVFZnUFdrNjFDeWt2ay1yR3B1ZnVHd2lIaEprOHMzdk9UUUEycUt6bjBBaEs3YWtGMWhiZGl6WDljbUd4b0d1NzV1MTZ1dzNfdGlXdDNncS1IZlJoT3dVbzlmaXlxVy1GSUZB?oc=5"
+      "title": "亞洲投資人上班可以買！美股23小時交易催動商機| 全球財經| 全球",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BS0FHVWQxbXFlOFlMdnFxZXBMVy1nV0h5bWtESkNSVGdsVkhqTWFYaTNGS3U5Vm5rOUdkNUl0MWZNTFJ3RHh1S2VQajU5Y0RM?oc=5"
     },
     {
-      "title": "華爾街收市走勢混合；英偉達拖累納斯達克",
-      "source": "pathofdemocracy.hk",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNTElPSy1TNkJqM1BET2FPR1pxeFdUc19RdENzOWxnb05LRkxWTzNKUlRETDc0Y19KaUd1SGRITVQzOFhHRXExa0c0RFVBUm9UZDZ4Ujd0bTk3UHdGMDBUWXM2ODZNTWE2TkVXTFB3V25TZTRlOHRoZF9XS2dPc2ZkVjQteDVXdGJJMzhKWUROeHpVVm9ZbjBaM1dob3J1Zmpwcjl5M09SWklqLWRRcUZJQnIxcVNVb2l5a0NLX3VCRkIyZGcycTRiMnRhdVUxbjFuR0I2Njc2b0RCRW1fVldHeFpLdWl0d0FjdjVnX3pxUmZlc2FfNF8zNE91dkx3MGFJaHhidG9MYmJObDQ4dFpIRWhvYmVrMzAxcnRXLU9ES3RnRHBVQXc?oc=5"
+      "title": "Anthropic月底加入納斯達克100指數",
+      "source": "metrohk.com.hk",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYkw0S0xUblpScFVRWWVZekdBTXZSNGw4eE1WS2xZRENTMFZXeUZVZWxhTGdEakRQLTJRZGhZbWZ0cGpmUk9Ha3FTcHJHODNOb1BwaTJkMEM5T3pSb0t3eWZpUm1CM2NCblJFalFwOXNONXppX2g1Y05ib2xoQmhjMnFtc3hqVHE3MzRpVEJoUlJXUGtjTkUyWm1WNUwwNGp5YWNuZEVVUzlGMldPX1J2Nmt0MkVwbEZIZFRjZmR6ZTk4bVAwdGZzRm9BQmhyR3hVazFnM2puSWhvR0tiVndINXk0blVTZw?oc=5"
     },
     {
-      "title": "Nvidia延交季報股價挫7.8%累美股跌 英國股市創新高 (15:31) - 20261205 - 即時財經新聞",
-      "source": "明報財經網",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQdk5rSnRheDZWRUkxZXhIaDdzUDNMb0toSnVnSGRRSncxRkc5NndGeW9EZWdENzVIa0tyOEpKTVlUTDgxZVdSR0lXZTJfWWNfc0tnVmtfM2lkTkUxV2VvV3pBeVRYVDlPWjFmTDhtbENHNVdWU2MxSGRvdS1ISW03bDJyOTdndS0xY0FxTkhvSUY5M1MxUml6WHJvSEN3TnhQVGpOY2ZOODk4NU1xX3hKRXFhNUtCVHVJMUw2MWVzSkpGLVhxa0d2dW40ZFhXSHdPZ1hHMnIwbldOUjc5d2FrZzU2NDZKZVlUekpvakVDdnVqbVVtZWJqSllCRUdjNklUbTZ0TnU1VTViMHlyWk5JZ1lqSEJFU0ZaSnFYVk84YU9fNi0tXzd1anhTZkhDTEMzdWhIR2FmWFQ5Zm1yV1dTMG1zWmhvdXJyR1p1aTJqeEJES1BHdzdMag?oc=5"
-    },
-    {
-      "title": "標普500指數(.SPX)股票股價, 市值, 即時行情, 走勢圖, 財報",
+      "title": "慧榮科技（納斯達克代碼：SIMO）爲何引起投資者關注",
       "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQWGQ5am4xRmlpYzMwS3diQk0tcnh0Nl9fY042QjMzdFhMaWIybU9td3pucHZOQ0VPelZNaVNMTkVOcWN3Qk1BWEtRQkVUSkIxUzNaTDFqdUNWNDhLVGJ0bzNLQnlnaktlcHk2OE12SDNoY3Y4SXRkMnpVTDBkc1FGcERlSWtUdkt1SVF3MHZ4Q3NsNExQWXFONGlzWGxtLUpKMnRwbVVzTGkzSUNRVmI5cW1hQ0hHbFA2MktUUkFHczhBZkZpel9BaWpET09ZbzE4YUpEYXlFSEg4dTZPLUt6QUJfYXNLeXVSOEsydmpPcmZMMlVkeC1SVndpeHoybFV6M1B5UDFHT1hNQjBncm9ySmFIMUdoTlJRMmdIelRYOVZtYVdwQTBnQmtzU1dPdXZqMHlxZ2Q1Znc1amZ0Ri1V?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTU8yNk1zSjFXMmdMd3lYYzBuWENwc0tOX0M1WjU1U2J1TzdtZnlaRTJmN1BUWXlwUTE2bzZQUkJCS20yQm9pRldCc0lTVUF2cnBucnJIMkFrOVVicjc0b2dhZlBEQ0lGUWduTm9iMER1bTVsaWxWb0RRckFhUnB2NG5TbDJsQ3hWTHRzMDJxNE4yNFZ6cS1BS2RCZmNHdjdCaG9iSGd1a3lPNHV1?oc=5"
     },
     {
-      "title": "美銀：標普500反彈之後，50日均線將成為下壹道考驗",
-      "source": "風火輪傳媒有限公司",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYVjZpRlViZFk3WVVDUjlMZk5oTDdvbDMtaDFBTEFfeDh6R29xeVNqZDhBLU1BWmFfeW1IUDM0c1B5U1lCRHh5YkVxa25yci1SUEZtU21XY2Q1Z2ZuazFSZ0ttaWxXTElDbU5hcloyWURpQUN5?oc=5"
+      "title": "美股公用事業逆風翻紅、全球能源版圖震盪：選舉、AI泡沫與伊朗戰火正改寫電力市場",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVJZbTZ1dFA4NkZOMFJCd3NDUWRCVk1GZW5sV1pzS1ZKTlRMaW1RMm5NYXR5QkFaSlNaZnRrc2tyQ3phVF9CVDlxRXlsQWd2eFZKOVQxRW8zWUNtcnNVRk1GN2xPLU9VbC1EZHBabXVNczhoaENfc3FRUGVVM2J5dVRLMmE2RExSYnVpT2FB?oc=5"
+    },
+    {
+      "title": "美股震盪價值股逆勢突圍 專家倡跨國分散配置抗通膨",
+      "source": "商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOcU5SX3VqZlU2T29HNkFsdTRDV2RaVzJIVllIdlpZdmdSYzRpX0g1VDdqbjBMZHd2cndXdUFWVmg4SDVqN3A3SE5pN254OUtDTU9oangzUEZ6ei1SY09Jc0pyNlhvLW9tdmFFQ1U1cjJJY3ljVjR5S2xHY05kemdTMmdYVnppOFNVMUpxMDRPYi1yczJGNzYwYlE1RFBmeWtOamEzWWtIR24yRGluNEQweDJMTUkxb0Zqby1vR3JSQm9BOTBfMWo5ZkFham9pZnlTNDdXb19SVXpmNUdmWG9sMlIzU0pDWlRSWXN3M1oya3hHclk4Tm12VzNrSGpiWmZDWmY1M0gxX2ZXQWdRZDkyeFhjS09telhnWkotQlBrM1gwVkxnWlpCZjBJVEExckpXcDVQTzE2WXE1LTJoZ2J1M3RXVzZKNkNtVmplS0NnVzhRLWo2V1l0b2tYbDFIMlNfb0gxOGZtS0lydThxbmp5MjNCV1dvb1U?oc=5"
     }
   ],
   "events": {
