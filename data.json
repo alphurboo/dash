@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-06 07:15:23",
+  "updated_at": "2026-12-06 16:15:22",
   "gas": {
     "current_label": "12月6日 (現行油價)",
     "current_price": "148.9",
     "predict_label": "12月7日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "148.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "川普削減風能太陽能支持，美國新增電力裝機卻九成以上來自可再生能源，「陽光和風不必經過霍爾木茲海峽」",
+      "title": "富達國際：美股明年仍看好 惟續波動 - 20261207 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONTBtOWsweEhGNHN0Tl9TR0tnWU9OREdIckhnZzdKdkstajhRLUEwWk8xZURjMThuWWdKRnFmSWNZdDhMX3Zpd1ZITV9BSEFaeWpGRjR5LUx1cGU1bHJPaDFpbHVZdktsRnNXVW1wMDNjV3lnenB3LVdhOUVYVDY4aGowdU9qRmpfTGxnUDJGX1pTcnoyQlFmR2M0aDluQ2VzS19aS2o5UUd4RDJ1T2xOMUtNMDRnY3paa0xKbTE4c0tmQ2o5SHpTNElQc3R1eFJEcDdyVGVJWjVnczhZRm41TXNVV2xjbV94Q2YyM3JyRTZmc3JINk9SNk5vNjF3bDZXMTRpSDRibE81YjhiM2J6dHg4TFd1ajBxSzNLS2xJbGtod2JIR1BuNnJjZGZWZS1FRlJTejVkUDh3R2xRWUluTlFWQVpmdw?oc=5"
+    },
+    {
+      "title": "時隔一年再次訪華，瓦德富爾期待取得哪些成果？",
       "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQZkY1QzVKejRFQ1huMU5tejR5empFdUFhQUxSX0V4TDJ5dWZFN0NsQ0xxVlZvUDlGS0JidzEwVTZyYjVOenUyanktR1phbWlmZTJEMkJ6cjMwaDhMbWdwUlhkSkhvQ2ZwYlJKTUs1QkI0Nnl2bTRReVd1WW15U0dYNHhJSnFFVGNDVXRoZ1V3THl1Q25IaHdfMDU5eFZ1LWxnazNhVzVpcThLVDNQZVAzMTBFZjNMcGFLUHIxb2E5MXo5Z0ZuWnJhRExGV01Zd0xmS3dWdUNKUEh4emRJdUZSRmR4djdjRXluT0k3Qm9tN1N0Ui1DdEE5THdacy1fek9jSEVnYkU0Z2x0cDNYc01rSEM0SF9jVXc3enczZHByemNsQmJiMktZaE9JZWYtNlBBVEtzUdIBtAJBVV95cUxQZkY1QzVKejRFQ1huMU5tejR5empFdUFhQUxSX0V4TDJ5dWZFN0NsQ0xxVlZvUDlGS0JidzEwVTZyYjVOenUyanktR1phbWlmZTJEMkJ6cjMwaDhMbWdwUlhkSkhvQ2ZwYlJKTUs1QkI0Nnl2bTRReVd1WW15U0dYNHhJSnFFVGNDVXRoZ1V3THl1Q25IaHdfMDU5eFZ1LWxnazNhVzVpcThLVDNQZVAzMTBFZjNMcGFLUHIxb2E5MXo5Z0ZuWnJhRExGV01Zd0xmS3dWdUNKUEh4emRJdUZSRmR4djdjRXluT0k3Qm9tN1N0Ui1DdEE5THdacy1fek9jSEVnYkU0Z2x0cDNYc01rSEM0SF9jVXc3enczZHByemNsQmJiMktZaE9JZWYtNlBBVEtzUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbjh5R1RrOEFRTnhmcTVUV1QwNG5BaWhkLTNodExwN045clMxYzA1Q1FDTExQZVc1QkN4NUd6U3hPSXZaY2wzTGxPd3hjZ2RfZW1hNUQ3TUJ4M3lYdXJhNTRoVFFPTDVZOHZtMFp4T053bmlzUzlVOXhOdkRvaTlWN2JfVWYwZ2ROUFdtYzFJUzdLdUFZWndLQ24ybmZneGxoT1JBcnBra0FvSkd5bnFRSGNtLVVmbFJwX2ZlT19SN193dmRIUjNUbW1uOXBhQ2k0TnI2cncwOWpGU1kyUzU3aFJvNlJYNWlya3owYlRlZ0V5a2Y5SVBDLVN4emJSMmNUVGJGb190Z2xTT3F1ay1Ea9IBkAJBVV95cUxNbjh5R1RrOEFRTnhmcTVUV1QwNG5BaWhkLTNodExwN045clMxYzA1Q1FDTExQZVc1QkN4NUd6U3hPSXZaY2wzTGxPd3hjZ2RfZW1hNUQ3TUJ4M3lYdXJhNTRoVFFPTDVZOHZtMFp4T053bmlzUzlVOXhOdkRvaTlWN2JfVWYwZ2ROUFdtYzFJUzdLdUFZWndLQ24ybmZneGxoT1JBcnBra0FvSkd5bnFRSGNtLVVmbFJwX2ZlT19SN193dmRIUjNUbW1uOXBhQ2k0TnI2cncwOWpGU1kyUzU3aFJvNlJYNWlya3owYlRlZ0V5a2Y5SVBDLVN4emJSMmNUVGJGb190Z2xTT3F1ay1Eaw?oc=5"
     },
     {
-      "title": "2026年「Gran Turismo全球系列賽」世界總決賽：東京結果 - GT全球系列賽 - 跑車浪漫旅 7",
-      "source": "gran-turismo.com",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DTU5UMUVGNDlpNzFlbFVwUnFMUlphR1RiQk5NTG93Ry1jdG1SbFJURHV5OHA1X0NGQ19ud2xiMHk5VWpTdFlBNmZKZWNObE5nSFRwV3pqRk44X2VnaFl0TGJtU0wyRzQ?oc=5"
-    },
-    {
-      "title": "華裔廚師在紐約地鐵遭毆打後身亡 數千民眾遊行悼念",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsU01oLUVScFBNMDk5eVpGemdyMDV5ZEl3ZVdYSExvMFhHZlQ1ZEFsT2J5T2cxbEYzaXJiQXBvOEFHdUpldFRiZFF0TnpibzRYQWFUN2Rpd01sTTN3OENWMEEydWtqdk3SAWxBVV95cUxNem1DYloyb245QlJ5SUM4d1Zzb1hTZllobEVkUjNBcjBuSTdFdWZ1VVYyaWQ5YU1JMDJMMDFIWEVUa0U1TGl4QkhEODh2cG9GOWFuR2s0Zlg1NnVwNmRWQTh4M3I2ZDZpM08weks?oc=5"
-    },
-    {
-      "title": "中方嚴正拒絕美國等國涉華聲明 89國聯聲反雙重標準",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqS2diZkhsWkhtdFNTRmI5bFdYQVNOWTNJUDRnMHpNdlNJdUllVmFkRHhka1NsOFFwMUhJZUYwcmdQek1rUzZhUjhDTXFZdXNLUGotQXRrLTZ6cTdNeHJ0ekpxclE4NjVqMGtjRWpjNA?oc=5"
-    },
-    {
-      "title": "美國通脹壓力持續，美聯儲或於下周再次加息",
+      "title": "澤連斯基到訪英國",
       "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOZlpjQ29Qdkp0VExnQlJ2M214VzF3NGtSWWI4WGg5VjNJUE5kbDN2QWxzS2hGX0lxeTBFNHdBTjNYNmVYWlZOZXBqd0h2elNaZUFLYmtvaTdnY21oMnJ3Q2ctclVUTF94d19pQmRvdlJTZEVEVGhSWElrYlpOQnFvZFRzSHBiamhGQlNJelJWUzN1X1JtaEczeGlmUHUzcnFFOHBWTlFTOTR6Yy05WVM4X0tQSmY4YUNZZFpDZHgwZVRIMlpZbUpMV0haQUJzLXZJaGZqMjdtcXVxWjFEa2hvX0ZPY3JJem5oR0gwRHZNanlpcVd6V3VsUXVPNVdJQUpRcFE1X05oX2Z2SWd0MEZHdm1UOFkxemZocE5kTDlGbmg4LV9WV0lJakV3REd3QnZTaEZyZXlsXzlEYl9YN0FqSFV3V1FZdkhsZ252SGR5QQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmZVcFNjdzdrLUtLS1lrSGUyaE0zckNxT1NvU05JUVlKQjNUWUVsWVM1NEtNMks3Tm9KN2VYU1EwRWF4S2hMR3NuQWY0V0RUV1pQV2JkU1JRYkY1ZVkzSUF5Y1I2WjI3LWJNb2NuVUZWVFZZZk1UYXdfcU5xY2x5Nk9OYzlucUFYa1RvMlE4Y3F2WVZMVzVlZjVsay1PWWNxalRyNkhwYnA5Wl8tMDZMLTBlRXRKZTRaT2NIRFhJVQ?oc=5"
     },
     {
-      "title": "浸大首爾國際發明展勇奪七獎 科研轉化實力獲國際肯定",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPdWZJOUdHbnF1ak1tM1prclNHbUNycjgtYllsTGZtNlFFQWNtQlYxN3Rvb19RMWVmN2FuRUNmTXFnT09hOEFsaUhlZldrUHkxSUVXU2cybFRMZTlaemM4a0RxZXVqazJUT3l2ODFtRUczd3N6bFhJV3RiM1hCTVI2TWFaX0xndTNlalcyWk5udWlBM0lTZlZzTF9yRlBOOXc4S3Nzd2tXNFBobFo4aFpqZ05BS0d2VDdsczZPNHdKMEFOZWdtMTMwS0FjS0VFODEta0tQWHdXcFlmazdxS2dMU2w1ajFab2o2Sm80czJ4X3ExRWVraGpOYlhoT3lEdzVjLTYtYkdjZVNINlg5eGw5cS1jaHlrNWRPUkc2emdrSWVvV3NKQ2R0cGd6UjZhcmQ5eC10d1l5RlJWYUFZSWhLTkROeUZ1VVV3a2tOR3Y3ZDdRdmNTUHg5VzZ3dUY3WFVXU1ZoaXE4Ykt0ajNOUWxfdkpWU1JyZjVnTlRwX01MbDNDQQ?oc=5"
+      "title": "美國AI不是泡沫 圍堵戰拋離中國",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNU9GbFBjaWExaVp2d3E5bjUybkh5RVFSeDZEOWhvNTgyNTVsSGtNbzh6X1lPQnJIRlpXTzE0OW1lZUlDcWZlXzlQTnNJeFVTb0kwTlcyWkdjTmpsZWplZEM1Wl85aVRvS3VHd3p6X2ZITVpiZnNBaVBIemxuc1JuM05wbDZwcnQ0NVctV1BLNjNGYkg5Wktqa01mcWNzZWFCYWNDc2poNkxOejdqdnJiN3NkTnBPNTJvb21SNlNwaDU2c2ZidnlfZURLMEs0cTdSSDZ4RE80N3JmaF8zNFV4UGJpcVNrU3J6T3hqVUxmMGxrWVlqc3o3ZHBGR0NhNXdkTkE?oc=5"
     },
     {
-      "title": "中國AI模型價廉物美 美眾議院警告切莫過度依賴",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbHBqbngxN2VPTTBHWl9OQ1pnejF5dklpLUpfQzhLX0c0QnJ4am5oakFYcTR5RDlOVWZ4aHJxblpOaUg4enhBQ1ZlWGUxNnRIbnF4dWFvMnhUYWlKbm5kdUlycE1HbkNtTGVydWZzWEtPdk5UV3ozemRIS1dtQ29lZVBoUFNHd3Njd0xUU0RxaUJQR2hUSGVTamJHOTJZYjlhYm50RmY2V29FMnEyWjd0MnF1c3ptNXdDMHhTeWEzMXFBUl9wRUNYS2tucGRKTVlTaFU4aFQ2TndGeXhLNDZCRXNXNDk5TDBXZlpoSE5qWE1WOHZIeE1QV3UxMnY3ZldsX0pjQUUxUVNTVTVtVmFtU05JVi1RVTVlQ3VNeHJfLVYzU2ZoNDJ1WDBmb2RvLVFYcW84N1NR0gG2AkFVX3lxTFBscGpueDE3ZU9NMEdaX05DWmd6MXl2SWktSl9DOEtfRzRCcnhqbmhqQVhxNHlEOU5VZnhocnFuWk5pSDh6eEFDVmVYZTE2dEhucXh1YW8yeFRhaUpubmR1SXJwTUduQ21MZXJ1ZnNYS092TlRXejN6ZEhLV21Db2VlUGhQU0d3c2N3TFRTRHFpQlBHaFRIZVNqYkc5MlliOWFibnRGZjZXb0UycTJaN3QycXVzem01d0MweFN5YTMxcUFSX3BFQ1hLa25wZEpNWVNoVThoVDZOd0Z5eEs0NkJFc1c0OTlMMFdmWmhITmpYTVY4dkh4TVBXdTEydjdmV2xfSmNBRTFRU1NVNW1WYW1TTklWLVFVNWVDdU14cl8tVjNTZmg0MnVYMGZvZG8tUVhxbzg3U1E?oc=5"
+      "title": "美國防長演講中表示期待日本增加防衛費",
+      "source": "共同網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGVV95Q3V4ZnEwTFJpOUZkSFBIeXJsV2lEWEc2enRUTjhFTWgwbS1xc0NlU1JKTkFOLWVSUGdwTmgzYVpiN1hjbTAxX3kwbGNnMVduTlNtQXI?oc=5"
+    },
+    {
+      "title": "以國組閣屆死線 成敗今揭盅 - 20261207 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNHlCMUM2NmJQUGdJRjlGa1BjN3FzVGJiVDNfclFsYkwtUnEtWnM2MERQWENqc2RCTmJlVVVXWlY4VGtDa2h2U3NVUmp3anBQN1BkbVBfNERlaEJkME1VaG9pemFuQUs3WjhGdmtoanNWQTVzcHhYWnVVc2xQbjZvUmpvQUxSeW5qcDVHXzhKRXB6XzJ3STIxMGhNRmxfV1VpMUpzRTR4UWlUbTJYX2Vndmtjb1dMbXM3SzltOGdtTjJZM0pmcUZJbzY2VXlFcEotM3NRNEl4dHBkT2RhN1pVaHFfaUU5TEpFb05VYjFTaGprTjJBQUVaeGEwYUxsREVMQ3VTT1NXbS1KdThDN2FUTThkZklkUHJSSW56OE1GamI?oc=5"
+    },
+    {
+      "title": "美司法部長稱沒有證據表明英偉達正違反美國刑事法律",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOXzBLay0tUHhvMXdnd19TaDNPcEl6NkVSblZqN2w0YS12RHhiN09RWW1jQ3kyX0ZZem0taUVLaWdEOUJrN2h5VEVqVmdYbndvR0lxbl9PMzAwYi1zT1NVQVh0UHFxelJvR09DckpfdXFHY1FjUFZoenBUQjhEamxVMDkyUWU4Z1A4UEFYVTdycTM2V1BGVGtqSUtSYVk4cnpkbHBOdTA3R29uSXR5bFFqX1V5ZnhvY0ZBUGE0UFo5ZTVwQm9wc3UxV0thUXNzNUNUSlFZOFBCQkJLUXZHYmFBSVV0X3RjR1VlbFhOeFJNQVdZTjN1dVp1OUJFWDloOWt2RFM0V0VWc0Y2RjlCWGcxZkt4UzAwdHZhR2lmdF9yR0J5MFJVZFNMZ2NrbFdZWU12MlZMbXJNZUdvU1Z6cVBKVnhrQXRhOUtpNlRrS0s5bW42YkxkSUNvZ0k3M1RneFNtRTR3dEllbTVBNU9vS2lzU3JnN2w?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股即將邁入23小時交易時代，但大型機構投資者暫不計劃參與夜盤交易",
+      "title": "富達國際：美股明年仍看好 惟續波動 - 20261207 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONTBtOWsweEhGNHN0Tl9TR0tnWU9OREdIckhnZzdKdkstajhRLUEwWk8xZURjMThuWWdKRnFmSWNZdDhMX3Zpd1ZITV9BSEFaeWpGRjR5LUx1cGU1bHJPaDFpbHVZdktsRnNXVW1wMDNjV3lnenB3LVdhOUVYVDY4aGowdU9qRmpfTGxnUDJGX1pTcnoyQlFmR2M0aDluQ2VzS19aS2o5UUd4RDJ1T2xOMUtNMDRnY3paa0xKbTE4c0tmQ2o5SHpTNElQc3R1eFJEcDdyVGVJWjVnczhZRm41TXNVV2xjbV94Q2YyM3JyRTZmc3JINk9SNk5vNjF3bDZXMTRpSDRibE81YjhiM2J6dHg4TFd1ajBxSzNLS2xJbGtod2JIR1BuNnJjZGZWZS1FRlJTejVkUDh3R2xRWUluTlFWQVpmdw?oc=5"
+    },
+    {
+      "title": "美股每周5/23交易 衝擊加密幣屬性",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR3g4cXRyWUdJTXc2eE4taks5cFVvSV8tUnpaREFzbUFXSXhaVGxxNll5b2JvaEp0TVhvazI1QWVRNzYxbU1COWJqUk50VDl1ckNfTi11R2lCZy02WjdGLU9ZY3pkaFlSTkJsVlpFa1M3WmpDSGwxMmlkeFlMeDFvVDhfQW5XSURkZWF1dUJPMlhlTkF3bjZMV2NlZFM4eC00d0tlMkdnSVM5TWZycDZmemt3elZoeVZVSUUtcGhlMXNBMVg0cjZ3ZGhUZWVzdklOd0hPenJvMThRVXNfbkU2eU02dDhhWVhFd0NBdDEzWm1VLWxLYW1vcHZNMHJ6aE0xbURWcjFHRFJSdHlI?oc=5"
+    },
+    {
+      "title": "美股韓股週一價格預告：SK海力士預計開盤漲約3.5%，美股盤前普遍走強",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjQzNEhneXpPXzlDZ0g1TnBCRWZmY25ZQVJRTzE0VHlYT3pYNjhZZlZJS0sydVk1cnVqMVNRR0dTTDZoclZlWFdjbDBHRkwtUlN3d0dKc2tCazdlSnRvTEJhR1h2b28tcGhoRjZhbl9zd3U1VFJ1VlVacUFQMHdrT0ZSY21wY2VjWEE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanVxY2MyUHVxR0xVWjVXOEZSMnBqSVZEbGRPM2F4NVlsT3d5YjFjZWxsazd0bWNJUDdveEZlcVhIS2QtSlRJTDNQM2FDTzczT043WnhrUDhlbGlKZlpkLXBYS3VwV0diVmIxeDJyWU03MjFFdXpReDN6SEU4TWJUaTFPeWtHRGtnb1E?oc=5"
     },
     {
-      "title": "下週市場前瞻（聚焦聯儲局利率決議；博通業績）",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVTIzbE04elZsblFjb1Q2RmphR1RIcmpWdmd3UWtFdkF6cTZBcDc4TTVnUVUwSXhpMFNfTlhzRXJZVjBLUUhkQW51REpCdl9qNDk1a2lXVnBHeFFLVEI4a0ZhS0IyZWRkejcxMWNDRU9TTVdEWHNWRGxhdk0tM24xamZycXFQMXhoQ3FURzlpYlFOU3l4OVVGODZsWTduMFFOWS1tSHdB?oc=5"
-    },
-    {
-      "title": "澆亞洲散戶冷水 美股23小時交易明登場！花旗高層直言：期待爆量的人可能會相當失望",
+      "title": "美股交易時間拉長至23小時！游庭皓揭最大問題 網友苦笑：全天候虧錢",
       "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOa0RzTFZhaVdFYm1EeWVkV2o3SnhNWUpOUXFnODVtbFpUNG81SFFLb2VLNzRwaXFUZ0Y5MjVoektTYkVsMU5YejlzUE9mOVBRa3R1NmdQM3VDbkh6NTNTRXl3S090eE1yeExySmlKVHpBMlVMNGJudU9ZX2RNYldXTnp4czkyR0wyY1k2NzRnUEJPR251cDh2OGpQMzlNVy1BV2RYd05yaEo5cGRiTnBNcHFMeF9yeU1NSi15VmZIRE5fSENEaDZVMGdLZkxJSzVUS2c4WWtGT0N2T3dlN1JkM1pHV0EwRHFpSk4tc1Y0VlNoUTZRblBTQlk4Y3g1UjJXSExDVkVHWnNTOFhfNF8wTWp0V0h6RVdwclhZNGxIUnl2YU4xUzh2TFpQUzdabWhWY0VaSUdoaWNIaDI2UlhxMlJIX1h2OGNoc3I2cG15UXFyUlRkaUhHSWZwRl9wdXRfSHZfcmwwM0VPTHYtV1lmNExEdXN4a0NLZGtVbkszbFAyU1Z6bVp2T09JeXA2dV80Z01VaXJ4ci1ObE9QVThlaFktNEhjU1NjNVZ2cW5RRnhaRkl0c25BM2NneE1MWkhGemNVelVCN0I5bFc5R21scHFoNU5JQUZyU2RsenItMjlQM3Z3T04tNVQ5T0NpRnJaMTV3eEQzaVQxN1BCUmVDMXRDY1FWQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQQjhuUzNPSU9wdFE3STJXQTlQUmhkYnB5dUNOWXViaEVpbldhVWxmZjVJXzdkbG9GMG1Tdy1IRE1LdkkxNUZ5eU16RlMyQng0cHhJYjVxY0xxQW5venl1aFhhUkVabXB4anFHOHdQXzI0a2JtNFRFaFpZVGEtemtZUDBkSDVuNUdZdWVtdlRnM3ZJUWMyUUltNGNfeUN5YTJVZElwTHRrbmVHRDhGWHhTckY5UElsVGZ3cFhFLTFKWFJVM3dBRjBRU3lkbEhmNGh0YkRmNzJKMEJCejR2OG8tZC1SZ0FFQ1ZkdFR4Q0xqTHJNRGZFOEtjNUJyLUlVRWd3UHMtakRESUtxdE9VMFNiZzVjeXdnTjJfeTRYTTd1TjMwOWMzQmVub0x0QnBoRm1KT2pzb0ZLVU5BMDNlMlJhTEpTb2twX3FPWlNEYW9QczlBeTVXT1FDS0g4bzZmT0dzVlE1ZnVaR3Z2dThMSVNta2VkbTdLdmVNd0xZQnlXdEhnZ0owQlpENXI5TU83MlRUTnJ5WWpNdEpuaG41b2ExS2h1cjJ1c184dGVjWG1mSUlPQQ?oc=5"
     },
     {
-      "title": "美股周一起啟動23小時、每周5天交易模式",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNkdJTzFDX1o5VzlfbkJyRXY4b19WNDFBX192ZDFaeDZDVFpPNVIzR24tenV5cVQtbXZiVno3Vl9qWmJMbnFXNjY5cUc2RXJDNWZCbS16V2hDYmJBNUUwbEEyeFZ4NUJhSE9tMW1EQkV4TjgyZnY2RW5jVG1wdDgya1JkbDBER01DdU53Z0hoWGlTeExoZFlGN3plSVk2bW5YZkNybmtrdko4NjJYYkxEUkFJUGpBWXo5Q1NZYUF3V05DekY5UzJJNlhxU1J2bXFmTEZUWmMwY2Q5TFhRcnZqenBEM3g2TEVIbllpT21vakVueS1LT2xXNmhnZVJ0YnRvUHJIeWh4Ym9nWl9GdW5LSl9LR3JUdC16SXhwNkNHMVM?oc=5"
+      "title": "納斯達克12月7日起開啓23小時交易",
+      "source": "觀點網",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PZFVQakxjMklGd1RGUlNJTzdzbWZNekdURjRJLWlsLWp5c3I1VVpQWjFGZExmejBCSGluamszS0wwc0Z4N1g0QUliX2lVVUVRYy1Da2hyS2V4bFVtbVFxdUhGT3o?oc=5"
     },
     {
-      "title": "法拉第未來收到納斯達克退市決定",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnbDNlV3hEUVlsLTgyNUNBYzJMT0Y0X2Z2Rm45OFJwZkdHMV85d0IxYTdQTGtoUy0wLXVfdG1QWEdHX3JJUjBFYlhtdzg4cDZHc1ZOZlNnU2Z1NVllZUJaZ2VNdTVvczBrMlE?oc=5"
-    },
-    {
-      "title": "英偉達延交季報拖累美股 市場聚焦議息與通脹",
-      "source": "力報",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RbllvS0pEUmQyaUxoSm90TllIRFhVT2RhLUk2TVhsS1o1ZHBYNkwzTUdSLVI1UU5ablRWblRpRVQ2aGYzRHJiS1NKM0tXbDJtMWQ4?oc=5"
+      "title": "【外圍一周前瞻】聚焦聯儲局本周議息 周四公布11月通脹數據 美股每日交易時長增至23小時",
+      "source": "香港經濟日報HKET",
+      "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxObVB4YlNybzVQN2F6NkliY1Q3WFppS3paWHRDNTh0TDBubk9TTVlYWlhaY0s0TzhZQkVITjBQSDdnZzlWQWc2MXJaS3hTLXJYOVFmc2F3cFhsU1hILVdMU3VnaWk4bHUwZUZRajc4TlFfNmtfUDZyeVpXRXVaZlk0VDFhMDJDUVdTMHVKT3FET1pWSzh2REFGYk1va296dXVUQ2lWdEhiSUd3S1hCWmZRczVjVEFjbjFPeUpJYTh4dlRlX2g0SEZwRlRJS2lSS2xWYmlYd050M1pzM2swWlNXVzRLU25DbkpDZmRGdE9ZYnhReG1uNzRYd1VkUmNPQk5PS3QybFItU2xGLXE3NVdobHRUbGl6cHNwVWxFQUI0MXZEZ3llc2JZbWdJaGd0UW9UREgzOUhENU5OcndNVjZCUVh5Zm1wbXR0bDZ3MnZES1FxQ0ZieXhQSXVMWjNGQ2lNTnI1WGVyX2Juc2w0RXhicnNTZWN3QktvUlNFMHhpaWhSUUZBbHRxc1ZaN05mUWJXaDdmbzJCdWs2Q2lDNHRsMWI0N1B2a21SVmlGVWJ1d2RBazhFVnhMSFUxblBHRU1SS25ySXlYSFZONzI2RlhvemhRM0JqbVNUSGQ2MmFxbXFrY2U1MlZlSFVKbFZfcUhHQWlJUlZqbnBUczM1cHViWDAtRVNYRVBTNXFrR3JnRWtvUlNNTEpLMndSSzlKclVnSVI3akM1RDRjV0N3ajY0M0FBTlUyZw?oc=5"
     }
   ],
   "events": {
