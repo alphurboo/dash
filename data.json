@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-05 16:15:22",
+  "updated_at": "2026-12-05 21:57:13",
   "gas": {
     "current_label": "12月5日 (現行油價)",
-    "current_price": "151.9",
+    "current_price": "148.9",
     "predict_label": "12月6日 (明日預測)",
     "predict_price": "148.9",
-    "trend": "↓ 明日預測跌 3.0 ¢",
-    "trend_class": "gas-down"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
+    {
+      "title": "美國胡德堡軍事基地槍擊案兇手伏法 (09:01) - 20261206 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOUzdwZjFBTUhfR3paUVlod0dINC0wSzRXTl9tSzBmdzZKcy1Jck4zVmhkcTd6NFFQb1dCZFZxVGxjVnV2cG9xaV9wbVFERXNkRklNY2hXakxVdVkza2s4c3NyNzhiYS16eDdvRm1YelFQZ3BXems3aklJS3pKcE54bC1QWjJYQVB4QVVGVFd0LUZvUnlmS3EtREp5SEY3SDBrOEFFU09jZi12M21PQmtTZktNanlPX195am5EWHVDTm5oX1lodXd1dWNVNDdURmxrSTNxYTh6OTduZTZ2aDFBWV9Na3ZpRFpXNXF0V1VzSHFMYjR3NzdyZUw5R1FXckpEM0RTTmJGWURiMkNHM3FKbGdlNmIzUzI3NzB6RXFxdDNrVWdIcVIxems4b1FscGNndzZOX2w3dTZCV0pnNUNXbmJkTW1wdG5VQzdaU1BFRQ?oc=5"
+    },
+    {
+      "title": "特朗普稱企業若不在美國設廠將面臨最高300%關稅",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hUVBUSWFxLVJtOVhzYVpXT2ZlN3g0SmRkOEN1ZDAzUV93RE9VSU9YeG0xa0M0X3ZwMU9aVm1ybGZwLXYxamozMnpLY0VSaXNMUU9PUEdKc0RpaDBjUWJTVElSY2VMem9iQnFjempKaw?oc=5"
+    },
+    {
+      "title": "全球大型養老金開始減持美國資產，資金轉向歐洲和新興市場美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3hROFZGZGRMMkpTT2RQYzNDeHJOQ2VaSFphRWhJbHhXQzZhMEVFRXZDbUs3ZldMZWo0aGVpdGpVZExTc3M3MXJhdmd0ai15SmYzZTFYUC1Bcy1iVFh6UXA1RHVDbGdBUzdjbTU3S3p6WG1Dai1ZR3FzNWVxckxrYUNSR2lfNmkwWEE?oc=5"
+    },
+    {
+      "title": "當亞洲競爭對手面對更高的美國關稅時，巴基斯坦能否打造紡織出口繁榮？",
+      "source": "pathofdemocracy.hk",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOMll5eUtJejlKanJlLVBwd2xuSGpkeFJpWVpQYUY2SmZ4VkJTVThpb2VNSkJMSmdyRWtLdXZ0NE04aDNZX3BVN1R3dTZMN2RHbVh4aTZfclJ1T2JZOVhRQnNnVnhJeUdQeUtvZFVsQ0xZV2RhR1JaQUYwaXhqWm9qczVyWkFRNjRtUktMa3ZfTEo1QlA5X0JweC1FRDN1R1hZck5sOThPd3VjSUJrYk1NNUk5MWJLVXJhbE5rZGJvR0ZhUDFOaFNvVjNBcUFCUmVKc3czcldLdkJCZFE4d1FsbnVNX1FzN2VWTlJibHBKb1Z2SXdwNGhFdWpGY3VxanFxR0RkSVhlcGh1a0ZLU3h3R2RCWUNaNVpXckZrRldyZFR2dTg2NVhSVlhzcGFXR0VSZXBIR3FtU2NzdVg5N0NjWWlKaEctT1lXT0E?oc=5"
+    },
+    {
+      "title": "織密織牢巴中人文交流網絡（國際論壇） --新聞報道-中國共產黨新聞網",
+      "source": "中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zLUJ0bER5N012cC1zZ2F6NzAyY0xZbzJnNTZCYkVLQzNEblB0dXVjX2pLcHkwSDU4dWN3aXRCTXlOQk5wNmdrLVVRbW5OLUFVUVpzZHNPbU1Pdmk4ZXN4NDdLYUZfVDN1S3cyUEpPTFM?oc=5"
+    },
     {
       "title": "川普称普丁或不出席佛州G20峰會——俄方宣佈由拉夫羅夫率團赴會，俄烏停火談判前景黯淡",
       "source": "DW.com",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNHRCMFFDMFUtWmxjNUZlazFjal9aNXIxZ0lobFg2T0Z5VkVKUWhsbVJtVXRXU1ZQQUhzaU5aUjFJYlNrZi14VE5OMlF5UExmQ25ESmlPY2FmSDJHV1MyNUFMdU15dkk4cDY5Wm9rczhHUGtLek1nUDJFRGNQZ3V1czBOT0ZMdUM4WGN6b2x3VlpsdEJORWZObngtdWQtS2hscnNKLWh1bUh4R1Nsb1NTMVZKdE1xMDhfWGdlcFFybjdnODVlZThFTFNBZTYxX0hBcFhCc2lycjRNQjIzTVM2TmYxLXYwRzFUOGI3TVNIanM1MXJuLWc5T2NPMXlJbzBmektreWoycUnSAYgCQVVfeXFMTTR0QjBRQzBVLVpsYzVGZWsxY2pfWjVyMWdJaGxYNk9GeVZFSlFobG1SbVV0V1NWUEFIc2lOWlIxSWJTa2YteFROTjJReVBMZkNuREppT2NhZkgyR1dTMjVBTHVNeXZJOHA2OVpva3M4R1BrS3pNZ1AyRURjUGd1dXMwTk9GTHVDOFhjem9sd1ZabHRCTkVmTm54LXVkLUtobHJzSi1odW1IeEdTbG9TUzFWSnRNcTA4X1hnZXBRcm43Zzg1ZWU4RUxTQWU2MV9IQXBYQnNpcnI0TUIyM01TNk5mMS12MEcxVDhiN01TSGpzNTFybi1nOU9jTzF5SW8wZnpLa3lqMnFJ?oc=5"
     },
     {
-      "title": "小型飛機古巴空投「獨立宣言」傳單 - 20261206 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdGtoM0d3Mnh4SVJvQnJzTHo4cEQwWmJOYWpRRXdKN1QwQWRzNEF2NXhndjV3b2lmSkx6ZzRidTl0aXZnTFNmTzJRcG43aV9NdHkyaG1lMUVPOVlERnJYbnkzNzJLZVB0b1Fqb3BJemVjb0p4NE9HWTR4Q0JiQXlHZ3VxN0VzMEVXLS1pTTI0a0plTDNJWDROMVRRQ29LUWdzbDFWdThZRmtPVGhUeWZIWGxYQWRPNGRBOWU3UUxMcTNnTHJycWZja0VicnVOd1RkTmk3TE9nQ2lrMHlGT0I1QTFaLWt1WHZoSjBvRDRHaE1zeVNGMUJqZkNVU1VfLWdrWU9sQmM5aEtVZ25IZ0MtYno0Z29paF9XVnhjLS1FSXA4TC1Dbi1faWFtall3R2ZMV213SVYtWUFIcXVkRE5PQUJNZ3RmdlhIZFM0WnMtTQ?oc=5"
-    },
-    {
-      "title": "中國國際航空航天博覽會即將開幕",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQM3ZyWHNCU2hSLXNXbmVOV3FaYkhkU2JKWE5KRzZ3VVA3QTBlLUFEeFJmRDlNTWpvSDFFNXBCdXo0SGZpR2w2dFJNWWptX0htQnprOFl0UzdlZXhORGU4cFp0R2wyckptU1g5VkY5NVNZNGYyWVRVLTZlQnk5TnJjZW13WmtsTDdhOUtSbEJ4dXVpUjFCMVRDUWJ4LU4yOWtQbndsSV9WcEJDeTJ4SzBLeGdZWTZZLWdJSkNCcHVuMW9lWU14cEdZendfV2QxSldGU2o0MVVFM3hvOTlXVDRIamRhN1NLbUh1OFF1ajZDdHdIR3pTeGxybnVrYWtrMmdGV2VoQkc1bzVxTEZNNVRKRTZfWQ?oc=5"
-    },
-    {
-      "title": "伊朗外長：不接受「非戰非和」局面持續",
-      "source": "metrohk.com.hk",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRTk2aGVYSDdsaW1STTJiQnhfVnV6eUxjY3BYSGJ6b1RfMDBCd0l0emNPbDdtT2F3VjhxMEJLYkJ3YVVhVklWQTY1OXhYS2QtNDNwdFFUandIT0tjZERuOVZXbjByaUd4a01yVjFwMHhuc2Z3YVRpVm5xN0JUcnBwLXRYODBFMTVYSmgyUElya3RBaGg0RGpLVzlOeHFXdmxGNlJWeHRCRTluMFBNTDlRTW8tRWNUY1hpSi1BX3ZnYnZPQ2staEw2dUdndktEYTlKeXppSm1LVVRrQjVFRFVYOUJDSGF0ZlpNS1RkS0txMFA3cFR5cmJqR2xZOGUwR2p2U0kzcDRraHM3cmtxY0tfMjFGZ09WUQ?oc=5"
-    },
-    {
-      "title": "美國最高法院保守派對禁止突擊步槍的禁令表示懷疑",
-      "source": "pathofdemocracy.hk",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPdkphTHBXWlpUSzFUdlZoOWJUam4yQWdTV1FzNGRKa3pBQmJRSHExei1WYlg4N1VORTN5Z3hLc2lHUUJ0cTJzRHhibHdiNzlWbVpVdFRheEM1T2M3YlFBRG5rTWxqeVFzRkJ1M2dEVWNYTzZ3R0ZnZEk5cTNYZWFLVXBtYmpFTTZ4dll0MWcxV1puTUR4cHBxd0lZblZzZzc2T0VWbzJCMFhoMFFTTmVPTE9aRXNZcVJiYmQ0MTIxeE90aW9ueWFnZ3BiODhmRkxPVEJXN3VFdTJUaFRvMEI0VDBVd0RWOV9oMDliTHNteDd1WHl2YTFkWURrUkkyRVpoM2ltbWFtbElSX1F4MmxnN2s5ekZrNUZLRFdWNWpSaHVhellSMzFNazdIbkxfanRwLURrY0tOR0V1REFnam5LRjJ3TXRWMjdOWHc?oc=5"
-    },
-    {
-      "title": "應家柏網誌 - 行政架構 - 馬會知多少",
-      "source": "HKJC CEO Blog",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mXzh1MDFNRUwwTmtXZU9qX3hza0xmOG5jSXM1Q1RUbXEyUjE0Q1l5bFE3YUJMZlloUGlmeFBPSmE1R1lSdFBQZw?oc=5"
-    },
-    {
-      "title": "美駐聯合國大使華爾茲 獲任命為白宮發言人",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNWWYxaW9taUhTbTA5ZDRSc3VsNVVBSkZPWk04RmE0bjVMX3c3anppbWE3MERWOE5Jd0hSX1B4a2YzUHZDNzFxWWlhM3huWFBFTF9LaDc1MFR3T0U1Vmp4OE9fYUJVZVF3Z1MxaGVCeW1tS0t0MGVRU0Y1NndJQ3B6M29YTUllT0Fsdzk0OUJac25pSkxXY1pub3NLaWZfcmh3aFZmRzJadWR2Zkc1NUkyZV9xbzVMUjh1X2JPaExrNVd6alFPalFxSE50THhrZEthTmdha0NZUXc4UThteGgyckFmRGdYSHd6dVRQdTNZUmVHN2ctbURxWUJfblRfVHd1bHdEeDRweUpYa2NLTEtvXzhVSFhyN0Zqcm5kSDh4NmRGOHBfcURPdVR3UjRIc1g5Mm0talBPTVRnSFZHbC13ZHQ0Y3ZNQmtJWUE?oc=5"
+      "title": "特斯拉美國兩款車型漲價",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcm5RUXNqU1Zka3dqYV94MS1SOGphbTBaam9aeUxhdC1oN0xCOEFZbjd0LVBjVUFmM1lYQ0pJZzhXSHFoVk1XVG10eGFqWGhVZEVoSThuZUY3NXVYZ21TSVJEd2Y1RjhWSDJhc2RpaVEwWTVvWlZBNVJYV2JGOW4yT0w4aE9jSl9YWUtjd08xMVppN0R4RmN2NTJELWp2RDd4?oc=5"
     }
   ],
   "news_stock": [
+    {
+      "title": "美股將擴展至每天23小時交易，北京時間12月7日正式啟動美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTlSRXp4M1M1Z3Vab3hxajdNVDNMcFBaQXNRWTd4NmRIVUN5bnRoTXpHU2JjTFpoSHMxN3RtSmlqVFF0SnJMUEF6SUNnR0ZhVGFQYkNsY0c1RnlDck9MZFBKZktTZzNZV2NGWFVwZnBUemdVYV9uUmdZUnlKMTYtV0YxYTlfa2tCNmc?oc=5"
+    },
+    {
+      "title": "美股下週迎2考驗 分析師：恐震盪3至6個月",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMk5IRlJzejNxMFU3RXJfQ1lVSnc4RFBZSGNJQk1wZThXeWMwa3AtV3I0NGZoMVpfQVJVcldiRWdpcG5uSVEtSkRqR1dDcE1LYklfbDlrQUNod2U2SFNPTWMxcEhSYVFoaXU3dm1Bb3YxVXFrM3d6bjhIcVRQdHZiTW9feS1sbzJNMVZPOXdqTlFIWjdPR0tlNjV5OVozbDAwdjhlbnFMLS1HR052Z2RDWE8tQUFpUWRfbmh2MnF4ZlVKNWxMcEhhNnpxSkROSDJZQmVGdTlhWFJGdVpXUG5pMEZRQXctZ2NGa0t6d1JYdmJlUHVmbFZVR1BoY0d4bEptWm9qdWFwYmUtNlNDNUJOTDUxaFJzZzhHZVE?oc=5"
+    },
+    {
+      "title": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易",
+      "source": "自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RenRkcEpldFVyMzFmT0JnNS1FczJHVUpIM25jbE4xTDNFeFVGb09BYTYyd1ItY0puUnFkeENBSUNXUzZ0MUZBTU1xYUtVeUdIbTlISzN1eDZrTUo3elpn0gFkQVVfeXFMTUJNQjU2T3B0enF5VmJhLURaZXBfX2JLZm1ZUHVLRFRZZGZhTFkwY3hXb2xydXJrRmg4azVpeFhuZ0I1TG9oSW1uMk1TWFZtNXZmSTJBaXJtakVkc0t0R3BmUzlEXw?oc=5"
+    },
+    {
+      "title": "中國頂尖基金經理在科技股大跌後加速多元化佈局 作者 Investing.com - Investing.com 香港",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcFMwLWN6cmtLblMxWGlnc1FWVU5UeGtTc0p6V2JWUmswY1FDaU84ei1abjAxS2J3TjZhR0RzMmR0TEU5UEQtZ3h5bzY4WlZ5U2VEbmdVQVJtT3NfVnl6MElsWG9wbjV3UkNoYjVNUEw?oc=5"
+    },
     {
       "title": "科技股慘被夾擊納指挫近600點",
       "source": "星島頭條",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNVk1QXl4WENRQXRCV2c3eXZ0OGtLcV83WmxMRHhFeWNPbmluMGRSdUZGQ0VMbTMxUFh5TUxsQjk2QmxHX3oxb0J0TUdzOUpoWkVTNTFKaE9uZlFpbFNPY3dHU2NZX2twSE5nMFM0cjZQRWVscDFJVmloMDBFSHNMN1FkZ0VaY1R6YVc5Q2dMT2VmRnlSRFFVdGJQdk5yZEtWUmlhOTFfeXJBUUdVQ09WbWdISlV4Nk1mVjRZempsQnNmd3ZBY3FyendEeWZXVk85bjRJeGxQTi1DVU9FSjJBV1hnampoVHRzSFc2X0NSMTdzZw?oc=5"
     },
     {
-      "title": "亞洲投資人上班可以買！美股23小時交易催動商機| 全球財經| 全球",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BS0FHVWQxbXFlOFlMdnFxZXBMVy1nV0h5bWtESkNSVGdsVkhqTWFYaTNGS3U5Vm5rOUdkNUl0MWZNTFJ3RHh1S2VQajU5Y0RM?oc=5"
-    },
-    {
-      "title": "Anthropic月底加入納斯達克100指數",
-      "source": "metrohk.com.hk",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYkw0S0xUblpScFVRWWVZekdBTXZSNGw4eE1WS2xZRENTMFZXeUZVZWxhTGdEakRQLTJRZGhZbWZ0cGpmUk9Ha3FTcHJHODNOb1BwaTJkMEM5T3pSb0t3eWZpUm1CM2NCblJFalFwOXNONXppX2g1Y05ib2xoQmhjMnFtc3hqVHE3MzRpVEJoUlJXUGtjTkUyWm1WNUwwNGp5YWNuZEVVUzlGMldPX1J2Nmt0MkVwbEZIZFRjZmR6ZTk4bVAwdGZzRm9BQmhyR3hVazFnM2puSWhvR0tiVndINXk0blVTZw?oc=5"
-    },
-    {
-      "title": "慧榮科技（納斯達克代碼：SIMO）爲何引起投資者關注",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTU8yNk1zSjFXMmdMd3lYYzBuWENwc0tOX0M1WjU1U2J1TzdtZnlaRTJmN1BUWXlwUTE2bzZQUkJCS20yQm9pRldCc0lTVUF2cnBucnJIMkFrOVVicjc0b2dhZlBEQ0lGUWduTm9iMER1bTVsaWxWb0RRckFhUnB2NG5TbDJsQ3hWTHRzMDJxNE4yNFZ6cS1BS2RCZmNHdjdCaG9iSGd1a3lPNHV1?oc=5"
-    },
-    {
-      "title": "美股公用事業逆風翻紅、全球能源版圖震盪：選舉、AI泡沫與伊朗戰火正改寫電力市場",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVJZbTZ1dFA4NkZOMFJCd3NDUWRCVk1GZW5sV1pzS1ZKTlRMaW1RMm5NYXR5QkFaSlNaZnRrc2tyQ3phVF9CVDlxRXlsQWd2eFZKOVQxRW8zWUNtcnNVRk1GN2xPLU9VbC1EZHBabXVNczhoaENfc3FRUGVVM2J5dVRLMmE2RExSYnVpT2FB?oc=5"
-    },
-    {
-      "title": "美股震盪價值股逆勢突圍 專家倡跨國分散配置抗通膨",
-      "source": "商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOcU5SX3VqZlU2T29HNkFsdTRDV2RaVzJIVllIdlpZdmdSYzRpX0g1VDdqbjBMZHd2cndXdUFWVmg4SDVqN3A3SE5pN254OUtDTU9oangzUEZ6ei1SY09Jc0pyNlhvLW9tdmFFQ1U1cjJJY3ljVjR5S2xHY05kemdTMmdYVnppOFNVMUpxMDRPYi1yczJGNzYwYlE1RFBmeWtOamEzWWtIR24yRGluNEQweDJMTUkxb0Zqby1vR3JSQm9BOTBfMWo5ZkFham9pZnlTNDdXb19SVXpmNUdmWG9sMlIzU0pDWlRSWXN3M1oya3hHclk4Tm12VzNrSGpiWmZDWmY1M0gxX2ZXQWdRZDkyeFhjS09telhnWkotQlBrM1gwVkxnWlpCZjBJVEExckpXcDVQTzE2WXE1LTJoZ2J1M3RXVzZKNkNtVmplS0NnVzhRLWo2V1l0b2tYbDFIMlNfb0gxOGZtS0lydThxbmp5MjNCV1dvb1U?oc=5"
+      "title": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券",
+      "source": "中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTUZadms4MmduOG84cVFYS2xyQWgzQzM5MFJtR1BaZXJOXzkyNjl4d2xfc0NTRHpYWFJWeUtGWUNScnVVSjRIMk00WGFqZVF1eHVEaEs0T3c4Nm43SUE?oc=5"
     }
   ],
   "events": {
