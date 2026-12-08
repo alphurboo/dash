@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-08 07:15:37",
+  "updated_at": "2026-12-08 16:15:24",
   "gas": {
     "current_label": "12月8日 (現行油價)",
     "current_price": "148.9",
     "predict_label": "12月9日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "147.9",
+    "trend": "↓ 明日預測跌 1.0 ¢",
+    "trend_class": "gas-down"
   },
   "news_world": [
+    {
+      "title": "候任白宮發言人曾轟特朗普逃兵役 - 20261209 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNUTlHNklUV2RhNWRfSGcxQVZWdWRsYmh0Ykg2X0pLZEJNSk0xNGloanMwdFYtN0d4NFdKM0ZyMm9DakVYYjl2NXVmSGN4MFVwMnhQMzYzUmNYdXhnOU1CLWwxVGFZZW9tRGUyR2NaUFZCRUZBeC10ZjhwQ2I5SGJtWFlLVEUzel90VHpUZkZkUDUxcFVDTmxwOFVBM2lUbWFVc0kxbDBLSVlGVzIzNU9aSWRIV25CX0JpQUhIVFoxd3gyTVpBVGJKa1NGbmswek1OTEpjcHBJeWduVm1TdUZpdnBhQ2Y1amYwajZNUkkyQ3l0Zzh5ZTY5ZUFkTUt5UmIzMUxiSWhLUGQzWlNJd1F4RTc5RlpXMkl6U2lDRHJmRE4yRjNORUk2a043YlF2OWxXU2lyNFdVOS1aNjNTSHVzX3VNUQ?oc=5"
+    },
+    {
+      "title": "12月8日美國重要經濟數據每日摘要",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GYVlKOGxIUjZhX1RINm9sbFV4cklMN2VrUlEwb3lFRVBidkNzaHJCREd1RXhMU2tnd19MendBanZsM3pjdHF3SkJiVkw4elcwWFVhSUFjZXNtZFVqSTh3MmxsNk55RWxYd0xEZjV2N28?oc=5"
+    },
+    {
+      "title": "發酵政治議題 左右翼同惹質疑 - 20261209 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZnZZUHNFa0RKLWs4bGNuMFEzZWNDdlYzYkVtRmF0LWtSMm9VYjVKeFF1Y3NGd0ZDa09hOWlyVTFLd3R3RmtEU0phUkhTeFBXcXY1czdUX3BubUVORDAzdnU1VmpreHNPTnNGazRLcGZxcHVxTjV6VGJJbWhSV2pmdDVEeE9jVEt1ZGtlRVpvckMyeXFya0ZaM0xzNXpGYVhzVGp5TldJanp5eFRYYmU4ZXQzVDRqc2EyaVQzWnpQa2xuaEljcWhLY01oRlJfZkZwcmV3SExBQUE0SHk4RVJhZUdPcmlxMUxPX3pzVjIwbmthTElWQnhCazROX0YwRUp4NHNTV3RiZmh2c1RjemR4VXZXSWhReUJjaGhUMXE4VjVtY1h6dm5Ta2o3NGY?oc=5"
+    },
     {
       "title": "首屆國際調解院論壇在港開幕 鄭若驊：國際調解院簽署國及加入國增至51個",
       "source": "国务院港澳事务办公室",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdlpWaWM0WVdRS1hwMlVnS0xIZ2VzN25oTTZGVnhVU1QxYmVhWm9TaWN0N29YVXNYNGxsZFhsY3VpZlZYRy15TFZZU2ppV0VKTlFGX29YMWhLZmdzbjU0NEZfODV6bHdZSUF3OGxCSlVILXZjNzhYaGd3?oc=5"
     },
     {
-      "title": "雷根研究所民調：74%美國人視中國為敵，七成重視保台，但派兵直接參戰支持度跌至44%",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX1hXQ05HSTB0NUhMUDdKeW1SVGpQR1lQOWRMVXJTRkNTdTlhekNnTXdGcTk3RVRNdXFnRWhZTjlxaXYtd3BEM0J0N2VMUHYxckVhSGRJc2s1WEhHakJwRmQ0akw2ZklEZHNzdUR1YWJnZGJCYlI1a0N4NEptSjRXTXJ4bTd4cUVJd1Vma0t3OXpRVVRNcm40RGdhTTNLR0VfdFdIaDdZR3ItaDVZa0NwdGJhMlhRRHVoRFREdkpkZGhjTUh4emdCNzZkVjRfLWhzc2RGYU1JWUdLczNkbWRqUm5kbVhaT0tlZ3N6YWRlOHZUMmg0bDFNNzEydGRCZDgyQlVWS3RwS3lqY3U1VkZTQ3Rn0gGSAkFVX3lxTE43S081cHpYVU10WUZ1Um5LRHlMLXZYLTkxa3VZVDlTZWI2aTZjVkhJa0tIRlJhckh1UVhsREpENi13Ymk1b2U5UFl1TVVEdld0MUlCRHZuMmZMQlpoYTRYM0FsZzNsejVRcm1qbVVuTlZ2VFhSUzNFUGV5UnJRX0F5LUpCVVhQSEhUY3pDdlZaTzVTX2VUbkhXRTV2eUdDRWpsdkNKb1FTTGd2NGFQQ0RJYU5MUDVldC1FWnc3d2hQbk1SWGZad0Vlb3AwbjRnNDUwR2NkVzhwSWlaRVpIalUyWmdtU3czTGFHTEdOcTVuYnhSbUVQSlpBQ0NYWTl1ZjVya2s2c0d2YUhWX2RBN1I2RlE?oc=5"
+      "title": "德極右當選州長 衝擊戰後政治防火牆 - 20261209 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNTE1Ybk0zZHJOOEtWbVlGa3UtWlhqYWE2bU9uU0JNLXdLOGUxNzBiSjZScHI3bEMzakdRclZFamRDdFpwdzR6UVVhUUJ3VFhaUy0yTm9YOFh4ckZONmZ3TUQyWl9haUNxajJFNm92d2VHT2wtOWgxSEJNQktKYmVMYXJwbUJkb1RNejBGci1nczFKVzI3TUs5dkREeExOdWxXTmI2R2hERkdqSlFhNXl6SXpUcWJmZ0E4NHFYMVZFTDRYWkVUc0RXQkpVTkdOQkplc3lyZGMzVHBDb3ZIZzFjZDZGbk1YLXBhS095ZXNYaDBjbWpfcjVSdWhwSW5aaGRWZlZUSm5rUFN1Z0t4VE9RMWkyTnM0Q1hicV9SX05jSW9ZakFiaTVPQkpvcWdzd18tRUFxcGJ2SkcxbERPVDBMczIzWGw0T0lSZldOZ2hIak8?oc=5"
     },
     {
-      "title": "NFIB美國11月小型企業樂觀指數連跌第四個月",
+      "title": "首屆國際調解院論壇在港舉行 與會人士：調解正成為趨勢",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93V2JUbGtkQkxuNFYxODBKcGJKXzczYnFtckRsbVRwbzRJYlAtREVuNFRnYmVxc1RnZnBpYU9naFZKTEZyeUZkcXMxVFVOMllNcno3X1FvaWo2YjNGay1mbXYyU0h3WnQtdi1maTJSVQ?oc=5"
+    },
+    {
+      "title": "美國11月成屋銷售料進一步下跌",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UNTEwT0hMM2pNVHZ6YS1Sbjl5NkpKb0doenYwd0kxcnhTa2xpeFZ3Mkl4blpIcnR0NndxQklOM19Yd1Vld2VVeGJOWDl4THNLVHQzVkZZTDF5ZTEwSmxOcmNQb0dhRWVzOHF3aExnaG0?oc=5"
-    },
-    {
-      "title": "國際聲援｜華人廚師命案捐款破半億 科技界富豪紛解囊 馬斯克、甄子丹公開聲援",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNQ3JWRHBKSUFJem5lYXdXTnp3czBfSmY4M0dLRTNGdGx0MWZXc0lacGdfdElaNHk2UG8tTVZVOVZKd0htWlNvUXRCYXlRUW1lMGEzbXlNT09nallFcHJiU3pCcEtWTkZic2xlMkktbkdMZ2I0TnRPcE1URUJhbDVvZEtqekxQLWZrbHI0VGRTTlFETVRRc1Q2ZVdpMEZlVFJqZVpfWFM0TUtoNEpOd3VKNERTczVhMUJSRVRRNEI0SWloM2d4X095TzZYaVRzVXVhX0xwa19MS0tfdG1oOEpEUDJXUV9nTXR2dUdpNmVESzBTMlhrS3RKUEVRZVBNVXZhekJoM0VRMUlQUHhzU09TTFU2SWExRVd1UEtGcDlJSWcwSm1BOFlVd1R2V01HTkZDOUtmZ25QUXhPUVlGVlN2dm04RWtUbTJkekxuWHdUTW1FS2wtbEN5VmZYVTdhaWV1b0xJMDdKNW5IckJsZU5jd3JvVDNkcEJZZzFnWXdLYmF0Z3pZdngtRy14UXdLeFJBWEM3aEQ4YUxvdjZlYy1JMC13RUh5ZGtWV3B0RGwyUjJmcGhKcTAyd0h5SGJ5Zw?oc=5"
-    },
-    {
-      "title": "法國報紙摘要 - 歐盟將實施混動汽車進口配額措施 中國品牌加快在歐洲布局",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPYk9tXzhLU0EzTWNVMlBYdTJqN2Z2b0tVM1N6S0puN2IzUW9xbVRQbW5KeDNuRmF1Z0hDU201U0VFemNzNDIzUFFiM3A4NHlaTmFWcFpEZUJnOXdXakV2Y3VKXzRNLWtRRlB4OXktSS1Da0gteElxZ1plUXdhSm9sb1NySzRHS1BfTlk5ZThwVkx6aXdtY0w5VFJEMnJqbkIzUUk5azVrMVlSbkcyWDRRVDJmOTBXbXVQTmdjR0Y4bDFrVmstTnI5bkNMcko5M1ZjU0FtNUJEVWZBR2ZRNjg4anpwX3ByY1VRZElFc0dXakctRVFtX3FPQ3dnZjVaS2ZSOW1pRElfUjVDRC1DY3RVblJ5ODV1bml6TE9YRlFKSzEyNlM1dndoRE9wZmd6NHZEMmdjT0FvbUJuQ3BSeUhNTHB3WUtqWF9uNGo5UWl5VmNmNzQ3REpXT1JpR0h2Vk9KcXhPRlNKNkFwX3FBWnVPQVk3UTJoYzlWLXBzUnF3R1J5LUM2dm92QVV5M0NzTTNRSUtpa3FNZlQzY094NklMM0FQSFlIakVXcllteUhOWUFkQ0lzOHV6SVhkckNQSWNMaTROR0RzZmZ5X3ZkT3Q2TGhuVmR5WkRjV2JVdFFNbThnWnFVTmFYQXBZa1MwVmZYQTFieDY3Q28wdw?oc=5"
-    },
-    {
-      "title": "李家超：國際調解院已取得鼓舞成績 論壇助進一步推展其使命",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSWxiNF9LVS1MRE1Yazd3dXduSXctTlkyYm5LSXB4WWViYjN0QjRCbjhTbUJDcjhDajBjbzZVRUZNdnBOdlVGUWhYSF9kSlExU2lOWG9rRFIzRnlZaFp2MC15M2RsSlFJOUpINnp2cWt5X1FVV1FTaXFzX2JtQUhubHByaTZfZzlURk05UjZpQzNzUHpZakp0aWhWQVMwVFlBNjlac3IzS2w2cDFHbm9qRko1eW1DZElSN0hPTEktV1ZSRkJRaXJuVXJKM1RwR0xXeTNDTms3VExBMEVWQkt3MHZuREhvOVRsSlhkeUdDXy1hUzJxRmF0S09xdXZpY1h2cnR6RmVzSDhsTXc3UDVTcGNzX0g3ajhiOW1HMVFGcTVjTHluRnh5Nm1KOEtXX05qUXhNNkZGclhhNm1GMWhEWGNMQTEtVzJXNXdZSmVDTlhEMzR3SnNKdnA0U0pJc1JvNklDaDBIallUT1JoV2g2YkMyUHZNMXRKT3JNZzVuR3podXpVN1IyTnMyVTcxR1Bm?oc=5"
-    },
-    {
-      "title": "全球首間分店！日本傳奇薄餅店BBBond進駐中環 北海道小麥製作Pizza/特色雞尾酒",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNWDZDVUJWOG1kM2c2a3FvWlVsVHFNT0tSQWdzSzdVbjJkY2t1QUZkOG91TFpNVUNqM1hqTFdPVmtkUm83Q2h3WktkMU1fR3M1RllxbWtjd0phc0NKYjl5NGdXVVF1S1lpeXUwcU05UVFHZUJ1UkEzbWtNM3dSVGFqM29MVFpVcHhjTkwySnl2c3l3b05IN0Fvc29NcmhjejlnaHdCTk5mTDA1QkVVaFZNLVZ4NU1aRzNyeFZzbEJUaE9OVTYtZzRQem1SSGM2RXBHSW5RT3NMdFh5VFRVYzNvUzljSktGMnNKQ09ZV0pxYWphRkZPUlA0eGxjTHRzMTU3QWhwTFprblNOMHFfa1ZibmdWMVktUzI3amM4U3hJX184djhtYkxtY2Y5RFZOdlA3c1lmQ0JSVk5uZU1HR3I3cnNPVWpTMldKeFpZMHhRTHdNNmJzaGkwcklGa1RteENZbU56dGtSSkYyTmFNaVVNZ3J2X0NTbWh5TTh3X2RlNW52VksySG8tNHZIcG8wTEttNkYyTGlZamFlWUUzeE9qeENoams2cDBWRS1SR3pCY0NyZGJEU0RrTE95OVBZQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fa2h3Nmgxc3VuSEZLd1NzSDBDZjB1U3l2TGJabDJsbDJMSU9oc0g2TU16VjBsLVNHNWI1VTdOX1VmN0tZQUdXYy1FNEo5dmpTbk1LZ2Jvd203cVdIUDJEZktETURyTjVzaHBKXzd6bGY?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股前瞻 | 三大股指期貨齊漲 科技股盤前多數走高 英偉達擬週三提交10-Q文件",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0xEUjZXSDcxcEVRY0EwTE1RWnp0VnQySkU0aXI2dl9Uc3ZVOUxQclVQRWQ5elB5MzhWcTh0bllTQzBCaEhmZlRiZmRTM09zZEU1V2tHZ2hvUDUzZGtRV0ZSZFhwam9TZklHSlZ0WDMxTi1HNDhhZWVRYWVmWVRuTVRMZ0hrZmk5OTQ3aw?oc=5"
+      "title": "美股初段上升",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yVVZPTzVQeFlFYXJhUkdwZWFJdUN5UWV6UXM4cUQ1Rk5aMU5CdUJQNkZrU01adFZCQVJpdENmbFNoNHIxOTVNenhNSXlac2JVTGc5OXFuampYT1Q2U0FWeGhhTmhpYkxXX3NUNVBHcw?oc=5"
     },
     {
-      "title": "美股延長交易時間初見成效 亞洲投資者反應熱烈",
+      "title": "美股｜觀望聯儲局議息 道指早段升逾百點 納指最新漲1%",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQZVlSUHFEY1RfMEd1bW9meTd3ZXp0ZHNETHJUNVZ2WVRyYUlDUENDcHpyQkdud1EzQjh6eDd1LURzdFdXUVBBVEhYRjUyT21RdXV0VHgzaW55aEdRNnlOcXlHNDZaT1NXbENQOEtJcVpQYzJfYXR2LWUzaWF5T19RUmdCMHp2ZFBMcmw1aUtTTkVvcXdtUGpvZjFvaFV0RE90WldLS1dZcFViUTRnRHM3b1I3b25wSDRmUWJOM29WcmRLMW9rd0lIQTVJRzluZ1RsQjBQMy1IalkzX0s3NTJvTkJvWHNfWEdnRHg0ZUlJdXg5R1dIYnF2SXBTV180TFQ0QzNsQVlyZVdqdWJCc2hsMEI1SGJVejMzRkhocjBrSzJ6aVQ1Qk1ack5Qcnl2Q215QTB2Z3JVVXp3R0xtcU81Y1dwM1ZYX3Q5ZWpqWmFLRWY0dWlqMjZvZEc4RGZ6RjRCb081MThGSzg3MXRMOTdlMVNXNWZlSlRJcERXMkY0WTFWdG8?oc=5"
+    },
+    {
+      "title": "更新：聯儲局展開政策會議美股盤中靠穩美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeFF1U01jaTBNWlVaVV9iY0txUXhaUnBEZG52NGIwR1RWNUdlakJIUy1XT0ZhbnlRVTlBNm1xbTRaU1BjNVFwWklEcDExb0h4M1pWT3JhOFFob3VzVkRaZmZfejBhQnZYSlFLTXlSMHFWcXN3QzgyN3VtZmhHZUlJTFRDMTZkU2FHMUE4?oc=5"
+    },
+    {
+      "title": "華爾街擔心市場重蹈2018年覆轍 但這次有個關鍵不同",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQcEpvMWVmSF96emNSMmRMclRscmVsNFdlT0xjRTNVbmJRNFdoQ2taYl85a29rbWRVMlVWTzlkdTM0WUhndURkMi03UEJwaWEzVjJPU2ktVlJIZERlYnM5eF8wU2J0MXBMTy1EWGFFdlhVNGJSREJPckk0cEFiOFVvREdhWjZVby1aREV0eHJYakVSVkNRckVEZGE4VWdRRERHLWFlQmEwYkI4R3I0WTBPMncxaWxyM0lSbjZ6UzJ2b3gweVh2YUhzQ1AxekdLWkFGM3Vtd2FDc2ZVOHBwU2hIaDZ1X0Y0ZDRwNFg3d2lyNHljQ0dtUkhyZVlQOWtpSUlTLW00eXdpTU1sTjMxeGVFNVJ4ZGpraWN6RmNkZS1nNFN4STczb1NtTE1pMVVkQjJucjg3S3FxbHJkTFM2bmtGeGJjcVVIbmhWMjBsMEZMaDZ1eWVOT1NQVmxYWQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNRzdwNGdicjQ5MGdvd05pNmJJRDlaVjIzZUxKajRob2RiYjRpQ0xfcnplSkRkUWJxUWdXdDRwLXdZMWFsclNtb2pDN1dneG9QdzhuSWNlWUV6YW52V01TRHRsZkRzY0pueFZVY0JteE9HQVU1Q0Y3OGRQU1pZZWlBbnJSS0Q3NlE4S1dhdmFSNklDMUM4bnVadTBFakV0RzNSQ1ltRFF6WDl3Y0xZQ1VCWm1YeXFyMjhONlp6c080WlAxbGFyTl9Ec0RVUzZZRUZtV2FGWENLMXJHNlVDOUV1NTlTSkJaUGFFNVNiS3RjWm11N2NUZ3J2VWo3S3A5YXppWVFyUS1vSU9aUURQc054a2pMTWpaWmFtaDdibmJBZ1hYSllwLVZDNEpOTUVScEdlVW1ENkhPUVpuZzlYUVVqSHMySnZqVzN2U09HUUtPcmlVVDNFblVqdmhtRndxNkZH?oc=5"
     },
     {
-      "title": "美股“通宵營業”背後：一場瞄準亞洲錢包的暗戰",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOaTR4Y0FCYW5mTHlpODRKZGJRV3J2aW9tWDBBTVdHZGNBXzRBYWVtSVprN0haN0t4THJaS01rSDBRU0hIRzEyQUprNDA0SGpFY2Q1b1hiNmxaU29WeU5XNHVvMExtV2xPUENMV1JIMA?oc=5"
+      "title": "美股夜盤 12/6 上路，台灣上午 10 時開盤！對應時段與下單前必懂的 5 條規則",
+      "source": "經理人",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jYVFNc2pHbnY2VjFWWEpNV3RYd1dFakJnaTJzMVhVemV3bF8wckhYVmRZWmpuWlE3dmFLV2Z4SnhLaVRvbE1HZm44clltSTVEdjJ4SnBtN1hSOUY2eElFUw?oc=5"
     },
     {
-      "title": "標普降快手(01024.HK)評級展望至負面",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXhuUzF3THpJYkw2TlVraW52TnROYmgxTkgyVUYydEpwT21BbllTNlJJRE1oc0JJWkQwLXdZa2dWTmZrUllqbEdhMVRQTU5fTS0zMmpKZV95cngwU2lpakUwQlY5NjhkODIyeDMweTRoVnJDU0Q0cmhFS0Jpem8xOHZuc0w?oc=5"
-    },
-    {
-      "title": "迎戰量子運算與AI威脅新時代 華爾街多頭上調六大資安股目標價",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQUUhpdkhMX3UxclVMRlZyYUJLRDFTaDZ0NUV2TzRBTWtsbEY1TzdjOEVOX3pDQWE1OU5xVmVZd3lEUkNNRHp0VnVVb1dzalJWZXBINllLajBtZmRDYXA1SVJmM0cwTDRDYXBQcGdjUkJDWFY0dHlXelQxanB4ckdnaFJXVVFBcElFRmlQWjJlVFFRWThEMHQzU21wcHFrSDZnZU5tOG9PUFdmOWpRRTNHUEs5OWg0djdzN0RCMzZudHdXOFhKdDNFM0d4cHRRX1BUOHFVT29oQUFSRzVURktmZFNWYy01NzFvTVl6Qmt1dmdmS3ZvVUREbVRQVmd1ZHlSWEpnX1JnNHRkbjdtSGxDR3RmUTdmdERKQXlfSHZkb0lhVERlb2R1ZWc4NG1fTTJGU3dyNWJ2NG9GdmZaVDRrcjhua1RTMDYzWjFjc29lQ3lrMG5rUWxQOHRqbXNnTFNwakt0SG11NmtQQmlvaHc4RWJDcl9VdW5vbXpyVTBvYkVXa2QzLXlzeDc0ZEsweU1lM09MazJfeE1BMnc1Q2k4dmtjVVJzZw?oc=5"
-    },
-    {
-      "title": "標普確認阿里(09988.HK)「A+」評級 展望穩定",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UVkVVWEg3Z195N21WUG1FZms2UVdiclEwWm1nN0xoTlNqWVNRYzBsYzVYbmgxMkRzdXluMl8xb3pCQjRuSWVzXzdrT3Y4MXV5S0F5ODNEa3BaeVpFRkdxd2VYRHo0S1h0YjEzN2RBSlE?oc=5"
+      "title": "摩根資管：聯儲局本周加息1/4厘 明年投資債券好時機 - 20261209 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOQUt1czd4MHJkU2xfYVduRmVON3lQd2hacUZleDRZTHdVNjlJTGh6aWwwNjlYZHhFZ0Z5SENkb3puREs0RUtxY3JhTk1wbERIa1pCeWREam95STRXLTViLXZPYU14OVJ3SlJMRWtNSmI2VjhKZnZNWGxPV0thS3J5alVtN2FtQlFiMHVZbk1rMVhjcF9laXRENTVOWGRkTzVTY1l3ZU56c2ZzemNvdWpER2dpME1MdmRzZ3pzazhhS1ZfT1F2b1gtMFMxQkdRNjBzUU1xLWJBaDJHMS1HTkdDLU5YNUxvbUt6MVJsNzI2VDNBb05wN3BFUGFFVjdsR21lYUNsSGRjWWQwX2VFRFZhNDhheTZqb2xtQTA3WGhROXhKRXVuRXNhMzV2U2ppRjNYZ1l3YlNQYWFfV1RhRmZIUXJVU1ZlSjJhM0NjTjZlcHRMUDNMS0Q1R0pycGx2dlpPQlpuRi1pYzdJeDlvX3lNMms1RDZ2bUk5UVVmckpFNVlSTlZ3MXcyeEI4SmozWHR2aWc?oc=5"
     }
   ],
   "events": {
