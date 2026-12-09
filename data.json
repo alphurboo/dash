@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 07:15:26",
+  "updated_at": "2026-12-09 16:15:25",
   "gas": {
     "current_label": "12月9日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "12月10日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "149.9",
+    "trend": "↑ 明日預測升 2.0 ¢",
+    "trend_class": "gas-up"
   },
   "news_world": [
     {
@@ -15,66 +15,66 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwdHAzcDJMXy16VFhmd0tWeHRwVUxQNkh4TGxhTWR2QW9BU1hYMFBhR3RpU25Cd2tIWGROdlZmaG5CNmhEQy00M1dtaXVvcHpDOF9udUJJSG1ndEExY2w5cjlSY3lUWknSAWxBVV95cUxPS1ZvcVc1cW43aTZKYXdzS1h4MGR2ZkhoXzhrX09RcEx5bnA4cWZ0ang3VGlXY1FLbU5ka1I0VlhXMVpGZUE5dlpCY3dNS0RSdkY0eDUxWm5XVXl2NnM4em90RmVpdjVra2xwbEQ?oc=5"
     },
     {
-      "title": "澤連斯基明確認為美國不會希望烏克蘭擊退俄羅斯",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xUmJNUDB0THZ3dkIwQmdyd0FhZjlfRjJIR252WDhqZjctcUNqWUdCZGJFV0M5bkxqRFZUdkdETlFhVkdEb3lBRllidUFJSF9tZWU4Y19hbnR5aGx5ZVJ3a2NGdm9RZFdYaTM5dDdENA?oc=5"
+      "title": "歐盟領袖擬G20晤習近平 (00:17) - 20261210 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQnZfTmRTTXhmbkZpYVB2eUo0dnRNeHRuNm0wWTlyaVktOFNhaHpsdXNsMGU0Y2E4WklaYm8welJ3RHNKbWdEQV9TRDN5R2VFTVB2SzM1b3lPUlRCNGVZdUdDRU9fWlVHejBZVnJ5YnJsME9xWHpoaEE5STVveGNhTnFwc21zV19FZVl5RDhSR0F1Rkg0cy1kNzZsbzltU2QwajQ1N1FET2NUNV9UazFiTUtja1N0WVRYd2o0V3A3SUUtN2tyOC1NVkVDVENsR3F5Z3RvNGw2MzI4R3JuV19vZk1iR1VLM3dPVW5uWnNmejNjVFdOT2tPWEFiOWJjMFU?oc=5"
     },
     {
-      "title": "2026 PUBG MOBILE Global Championship全球總決賽 翡翠台明珠台直播",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVUtGVV8wUmpoQnhOWlVQOTRsZW5sUF94aVd4X1kweHRoZ3JsN0d2X3MxYktFQVhrS3NLazg0UVZEMHNyeFZEQ1BpM1FPcExCRElCVXZTY3UyNjFwbW5oY2Jyd2NESTRDZ1M3SHJUdEE5MTZXWGNtY3NkMjlUTHZiUVBXODljWjU4ckIzaVVzay05eWZDQ1djT0FzODlaLUUtaWpFVG9YQ0hrREl4TnktRm5oNjFLNnZCOXlsV2Q0NG81RVlKeHgxRWY3eGctZGVRYlpfQ0VNTXJxM2lVdGpUSG5PVkFEOEl0NkF2dy1wcTlqUW9QT0RFeU11M0h5UFVwYkRjUzZBY1l1YTFtbjJHTzlMUE1FVGcyVXY4bG9pbk5Xdw?oc=5"
-    },
-    {
-      "title": "據報馬來西亞同意美國參與大馬旗艦AI項目",
+      "title": "NAR稱美國二手樓銷售創2010年7月以來最低 受按揭利率高企影響",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wN1ByY052ZGdKYVhndDhqOTljU1ZiUjZ6dEpFSE8zb2NEalBaeGVabFZjeFd4MG9SNzhJV1Q4ckxmN1I5bEtqbGFQZDM5NEVGa0UteldpRWpaempUd2VwT3JxZkxDMnJqOFhQVnN2SEY?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lMkViS19QSnlLRmRrX09TUWZ3Ny1OTlhJZnlmTnBJZUFjejEySERfZ2lUUmpvbWZwTzRsSlNjNW9ySXdrQkhkeFp5X0Q3bllsYnU3Y1ZWVERudC14TWxVSlBXOExnaUlDUDdOc3FHM0w?oc=5"
     },
     {
-      "title": "中大領導國際研究證實免疫抑制劑可紓緩遺傳性足細胞病蛋白尿症狀 長遠減少腎衰竭風險逾九成",
-      "source": "CUHK Communications and Public Relations Office",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPeDg0NGotaFYyaUt2SmlqRWoyYk1KVnN6ZExxTVVGWm1fZWxZTFhfSnZGbWlacmJBNkcwaFN1bC1XbVFQbGxfbTZDbnllV1RGcE5mcU51cVBrZEN4UjM1U1RqNWxMWTdlRHBETUJEX3BoUGpEN252TDgtbkxhYi1tM0xDVWxwTnZwMEI3NDg5TTd4c2FVQXFVd3ZHUTROYXh4amFhc1FyVDNLbjk2QTRpMWZtajNyMWNYVmxKZGpfeksxNFRCOEVFbFVBNWlwcnZTR045V0x4S1BOUjU3LXE1MEJTS2RaTkMyUDBDRlNOZGk1LTZ0NkdkM0t3a1dUbzBqR2VxdnY5U05BVXM3NC1uRHptcC03WUhOQnhmeQ?oc=5"
+      "title": "歐盟推出強有力的貿易防禦新措施 應對來自中美的壓力",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUHlUcktHY2tnWTRIZE5SQk4wSWMzVnFJRnFNcy1CcHVYbE0zeUtxRFNWLUozY09LV2poWXV5Q1RIYmVranUwTGIxWGI4UVlKMGVxWGsyS1RLdF9sQkczb3VTbFRZdjJxVUdZVzByQXpOZmd5dk9NQnZHdFBkOGhNV0ktNWNDdUZ5NHBZc2VEcUtET1ZjUUR0cnRuYWJCQlJDcVViUUE5QW1wZlkwcW5pSXRrYUZDZElMM194Z1hkYU1LdVNHZ1EtWFJ5QWFtVDJUZkZHUEhHRXVtSXJNSktQUHU3S2YxdmpURk1KSTJOOEJiNDJCaG53WFhiLU1BczNqMGZyNnJPQ20xMnlXZ0xpXzdsZGp0eVlVTjJYMWxicnM4TWhFV3pVMFpGZkVVVzBUOS11bkRocDJuSURhdjJYNndrNDhzSFprQWpodmNESGlFZGFMZUhMQ0RiSVI2Y0hqT2NucW9RT2xKZ2ZkVVUzaGhRUkNSZ2RyNWdDSU4xTQ?oc=5"
     },
     {
-      "title": "國際調解院《東道國協議》簽署儀式舉行",
-      "source": "hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kcW53NFVYUy0wTEd3ZWxtMnI4N3gydXh0Wk9oRkctci1fdkNtM2JON29NQ0ZhamUtekd6WXU1VDQzMjBqY1piTGZlVWZCbDBiRF9feTJ4MWw5T1VQY3hmNHUtSTMxT3FLRnhZVDRGRQ?oc=5"
+      "title": "白宮通訊主任張振熙將離職 華裔「戰狼」轉投私企 - 20261210 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPd09KSlUwMG1hXzdCSTRkRDlweTNoODhUV21sNUF6NUotSzBpSFJYLUlmNi03R1FiTTB5YVVJQmtHUXhnTzNudUV1QVREMmlhOG91RGZtOUY2dzhuaTI3SjVBTXByd3JkWTBTRGs3dE51cS1UR0tFUldfYnFEak92QXlnSUh5d05TTm5OMllnQnF3QXVmQXd0aFI4NERYUmVSamg0QzRVeTltUlZ5MXdRMHpWTVBJcUVXV3owSkwydU1OMUxLTHlnZkMzMVF6ZXdjQldyNXFPQlVITzdBT1J2b1RCckFHVVkwU00yWU1OaDJKQ1hBNHhMOXdNV2hkbU5XS25DaHZxSEJqV3EwMmVHQTBIbTMtVVU3dlJFbTZYQnBvS1dVa3BrNDZaZ3RpYW01OXlJLThBb1dVa29aOHdxQld3dU1tMGN1eEpRelA0SlBxdGRwWEZHa2dDU2NSMmVZcGVfQWdTUlBvb1FLb19wLWxhT0RfNk81MHhXV2xKeVZVZXRBNlRUclN6UHJNMDg4Vk9ucEI4VWE?oc=5"
     },
     {
-      "title": "據報馬來西亞同意美國參與大馬旗艦AI項目財經新聞Financial News",
+      "title": "德國設計大獎走向國際 理大參戰 - 20261210 - 副刊",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPb3ZoblJoaXNqVnp5ZlVpWURnZ1EtWEFWMEdjYTZXdDUtZEhWTENONEVtZ242TlI5M3ZJVFdSVWNwV0VCeVpmS0wzYlpGMS16ZktWYjBIZDZLdWFHT1pDeE5ZSmlUMXRWQzNJZjBWczRqRmQzbVZrRGJaX2FuLTJzN3EtaDFndGpja3dFb21HREl4elhLSXBmblVYeF9KWlZLWENDSkVTQ1puX2tRMlV0RnVsVUdXSVRNem5JNVRidmZWcUNsTjlJOEhhUVJhUTFCNFVLQV93UTdoaU4zSjdVRWZubTgzTTNTZ2pMRlJJSC1saGt3QzJMOUZfOXdyQjg0Z2pjSWlUU1B4R3V4NWdyWkpGM0NiWFlEVm0zcGlVOGk0OFN3cjJEZ1ZVcG5VZTNzSjVlLXViRnM?oc=5"
+    },
+    {
+      "title": "美國2026年利率決定為4.25%，高於前值的4%。預測值為4.25%。",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1hWTkxWbVBKWVFYZG45ajJZNWRGYWpMV3VQN0RfMHBfa05tZTBfUUtoT3p0RktKVVhKaVZoWUtla1V3RlJzcEotSkVLV0hOdzVrckxfQWRUaGNlcGt5UFFldnlZQktCLUphR3dGRjlZWlBPZFNhYVVTMDZZYkZIdlBzV2lzUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JMmw2aXk0amljYUdvYlBEaUVFS1FGSjlRa1RGMXNaS2E0RGtPd01iQVpJNUxqNjNUbUNKOHJsZndzMkU5ZElCNEttTGJ4QUFDb1NPeVJNQ0VUWTJZNFBONEp5NUtUVmhCb2kxU2xvT0g?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股前瞻 | 三大股指期貨齊跌 美聯儲利率決議今夜重磅來襲 博通盤後公佈財報",
+      "title": "聯儲局加息0.25厘 點陣圖顯示明年至少加息0.5厘",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJSVpHV3l3Q0VVak9tc3ZtQUJxaVQ1a0M3VVFtR2pDOFVXR2hZYWJVc0xJR1lpRGJlNnZySWhIcmljWU1YVy1vc2VEai1jcHdPMXZ6c2JoTm54dTEzVUszQUs4cS1YLTFjX19VV3oxNA?oc=5"
+    },
+    {
+      "title": "聯儲局主席Warsh稱儘管就業增長放緩通脹仍是主要關注美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1d5N2lqWExncU9YY2xPR1JWOTYweW9iMEFITUZQb3Q0djZIbzlGdHZqeFdrMkFtM0o1bWM2Z0pzX3FodHNudm9rUG9hTzRKQ2k0OXUta3JFeUVfOU1nWTB3WF9lT2lXal9UelZxOTR5VzFEdFNROVQ5VngzeEU4UEtFclQyaDF2REFuMw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1hNc01qZ0hoRzNzTXptdXE5dmVmcXEwTldVQTVheVpCTUUta1JuT2FrY1Z2YlFRaGxvb0liRUpFbXNJUmMwYjFIc1pMUlJZWHBmOE9IUTZFZXRaaEcxVlZHYk9pTTlwbEthdjdPSzFka1p1Q2trVk9pZDd1SXNMbU5rdWRwVnY2OWYw?oc=5"
     },
     {
-      "title": "美股夜盤 12/6 上路，台灣上午 10 時開盤！對應時段與下單前必懂的 5 條規則",
-      "source": "經理人",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jYVFNc2pHbnY2VjFWWEpNV3RYd1dFakJnaTJzMVhVemV3bF8wckhYVmRZWmpuWlE3dmFLV2Z4SnhLaVRvbE1HZm44clltSTVEdjJ4SnBtN1hSOUY2eElFUw?oc=5"
+      "title": "歐洲股市上漲 周期性板塊走強 科技股拖累減弱",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYldkcDh1ZHJBaVZLM1E5UXJRZm5BQWU4RU9yNXhHZWFaemsyVHpFTFBWSXA5R0RCRE85UVd4NVFQUVFhSUdBbnNEa0FvSkFZeG13eTN6YlNIUzlhbzkwUTA5UFNRd25Jc01YX0p1OVBfSEQ1OXdBT01kN2RORWJLUzZrUFp0VXVTekI1RXRvWF9oZlhpRzJUdUlEV1FoOFVSdENBOEJkdTlua2RVZHJmQlhTRFNWZ3NyMlQxWjZhcFpadURSWmFLZDdxV21CV1RrQVd1NWxBd25DVDZQTFJKZ3ZBTzVnQlNfd0Q1dWUySURKSXltNkdMX3MwOWdIQUh4YUExM25NWENLWWxHTXpTbF95bm80SzZsc1ZuMWhiWGpKWnAzSHBiVWZoOEg1bklYWFFLZDNyMVdwcDhPOXcyd1ZTVi1RUl8yTHVmVzVBTWU?oc=5"
     },
     {
-      "title": "戴德梁行：若聯儲局加息半厘 港銀P或跟隨上調 港樓價恐挫3%",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNY0JtVzR4T2c2OEZKZGdiYVRNYlFqYk1FcWY0VUhFSHp3U29MRU12c05LLTAzYm1LYWdOOHZ3ZG5Hd0JubVkwTTd3eXBHaldWdkdyRk9MSDRFUWM3ZE1oWEdlTXVVcUVEczg4eGdjMG1kMHVEYXZ2U2x6bzVkbzhVNUdvUDNlblZScTdIalg1dkFuZW5VMzBteTY2MWg2R2xwSUpURmZkUFlPZkU2dTVZdUdUMVBaTGNRdWpsZnQycjZJdVJyOVZNZWNnZWUwNVN0OWY1V2ZWb3hyZmt3NFB4eTJGLUxDYUxXUUNBUll6TDhDVHdoV3FCWVpJYk16RjZLalhYMEFTVXNfbHE5OXNjbWp5cmw0X0ZmMFhpc0dQMmlEejQ5ckF5QnpwTmZyVVRXY1FfbVh1UXRBcmJPbGJrUU1HWE9kZ2U2Tlh4MlR3elp3TVZfYVBMaUdEdU1yR0thc2pPeEhEM29MOXpGV05iX29rR2QyTnJ1UEtJWE1DZnc5UldpWWRqRlhCUEk5c0RLVUtVTld0SVJGejFB?oc=5"
+      "title": "聯儲局明年底轉軚 比特幣展新升浪",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMXl1aEFBQ3NjRE1Tb3dIY1BENWw3QkVSaUs5SkFzX0dna000VDFtZ2dha3prcngyUFZZZjNScklGRVE1VDg3Nk5Bb1RjMFdtMzl2RjV6N0ZFY0QteGZQaFFYaGlGNEVXbHI0Z01hSHVnSGF4NkJjenhOVTg3WkNWN09iUlFmMFEwVGpwbWtHTGdRMExkTjJxMEUtbEpFYjVCVVdJOURCYlNWaEVuZkdYWE9ZelNwWGVHSTZ6cmwzOVZCSTlZSXl3TEFENWRxZW9IQ0RlQmkxSXBGaGpINXotYi1URDh1dzh5LUFzSVR2cWVVSVZsWE81VzZaTFNfc01Gb3h6MnJrMl81NzJRT2VVeS13N0JJUVhFa1ZmWjZiRQ?oc=5"
     },
     {
-      "title": "美債多頭要來了？ 華爾街大空頭「1理由」示警：明年恐被迫降息",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQOGhrOGQtU1F5cjZmcDUySHZ3TzZzZTRpS3NEU0p4UVNIVnd0VEFNWVF1OVotOVhsWDRvblBUbXhIUi1CZEtIelpHN01JWVM2M205TkZ3N25yRlZWc1hjeW5BSVFpTDRzeXRLVFJDQXM3dkdDZkpJbHZpTldtWmhDSmQtWGlYODNjSVgwVWNqWEhlcWNFOVF4SEUxRXB3VW0xdVdmc1FvODJVWlcxTElYajdaZ1NSZU5SU1RkVmtKX3RfdGNTeUxlT3o1WFJkVzRmcXFfR0JVaEx5RVVTZkhuVHNGenNWTDZBMmhhWWV0TkNSN0RBVFk3S0k1a3hqUGNRa3k3dmh4aGhpUTJ2ci1mWEtmVWdkeUhtNHFublVibGhReTRkVGJMTWFsNkhsWGgzV2xuRENhMmlsTXdISDh1V1hEY3ZMNjBna2lkWVdKSUhPMjQwTkZyenpSNUwtOUhuRDJ4cVZKd3lJRmFIMm5pcWw0NGFOQTQwZE5rQ2tadHplUQ?oc=5"
+      "title": "聯儲局加息25點子 明年料再加兩次 2028年始減息",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPc0xmOThQQ1YxNFVWaDZqWmNIWTJvOEJaRGRtYVFWd05mMDRDYzU5dmpvdTVob0ZZTzBoWXZCOG5DTzMzRnRxX29fUHczYW1TSjVTdFlVcjRMLW1McU5iV1lZbml5SmtjR1dickY4R2ZmMzkzcmpBanpjUzBMZDhaVE5jOENoTXhJS0dqZ2wwbDVPckhjclR3RGtIc1Awd2NGNzY1TWtvODJYT3VkZDRmZnNScmhnV1B1dG4zZGc2RzhUUGJwUlNxcTdYa1FMdmhxZXl5aU9PaEZvdjdNWmFBZ2Nqd0FxOUhPSmtzUTRNWkR2bHBlRVVoQWZYMFdJMFdsRUhGRXZhY1RrOUN2V29VaTFTMnVXdDlpRlk2WnhtYlY1T3ZkR1BCc2N4TWFpWE1qWDJ6M3Yxbk54ZWdMbUlHdDRR?oc=5"
     },
     {
-      "title": "美股期貨在反彈後小幅回落；市場關注美聯儲動向",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aQTNDR0lCOTNkV2tmU0hHM2xnTURwVk9HWTRhUjhSVlRSSnpCdkFWWTBCR3o5bEUyNUNRNG5VWGRZRkk3N3J6UUg4ZTFLaVpiSTlRbDRtRGRZTFpfRGRDMWJGNnhMeUZJSVh4MVBJb0VHaUF2YUdj?oc=5"
-    },
-    {
-      "title": "財經HOY視野｜美國議息結果公布前 美股指數期貨向下",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQQWVTRHZHWlRvOEt5UkdmUXk4RDZIbFo2Y01iVUNtTG8xQjY0M285NGs4ZDJQVlBvQ1Z3SC10dmo0WmZYejhFQjdpRWFrSEpnTUpXV090VFN3djQ2YmxtNF90Snp1NGNvNlo5aHNMeFRmbGtvaEVsOXRKUUh5dkdRdnZ4eGJ3SDBXdnNDZ2RHQ2lfR0hPWkx3S1NENjZlUktPSkhrV0xJSmw5MkpEbXI3U0ZmVHkxRmxYX3F4QUs0cTZCbkpBbkFjRlhFV0NSU1lSZmVxV1F6MVQ4N0QzT0ZvaXI1elM1dmNVVnpEOG1GQjl6NGNkREVSY1lnNUdxTmIyQkVidHc3VFYtZk84RHU4aXZ3cUFqYnlMQ2h0RTRhWGtZNDVWU20wYmkzNEMyTTVPQ1JDQTB3N1IwX2tOdFd3TkltbmtyMzF0ZkJ0X1NvbXpPTFlqMExzeTRnN1M0NHE4RUE?oc=5"
+      "title": "聯儲局稍為上調明年通脹率預測 料2029年降至2%目標",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxWGk4NERITERKTFRhdXZveXlYV2g5akFWa0pDQVlxT0xlZHhFSTZadzRIbUE4aW1ORkpLUDRXWjE3QnlaSDRDbGpMTF9CaE13WkhBOUJ2dTZGOTVSV1dHeGhTSzNTMUp2Mm5fT0plTQ?oc=5"
     }
   ],
   "events": {
