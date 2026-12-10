@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-09 16:15:25",
+  "updated_at": "2026-12-10 05:08:26",
   "gas": {
-    "current_label": "12月9日 (現行油價)",
-    "current_price": "147.9",
-    "predict_label": "12月10日 (明日預測)",
-    "predict_price": "149.9",
-    "trend": "↑ 明日預測升 2.0 ¢",
-    "trend_class": "gas-up"
+    "current_label": "12月10日 (現行油價)",
+    "current_price": "149.9",
+    "predict_label": "12月11日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "紐約梁傑財命案：為何兩名被控謀殺的美國青少年，可能面臨截然不同的命運？",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwdHAzcDJMXy16VFhmd0tWeHRwVUxQNkh4TGxhTWR2QW9BU1hYMFBhR3RpU25Cd2tIWGROdlZmaG5CNmhEQy00M1dtaXVvcHpDOF9udUJJSG1ndEExY2w5cjlSY3lUWknSAWxBVV95cUxPS1ZvcVc1cW43aTZKYXdzS1h4MGR2ZkhoXzhrX09RcEx5bnA4cWZ0ang3VGlXY1FLbU5ka1I0VlhXMVpGZUE5dlpCY3dNS0RSdkY0eDUxWm5XVXl2NnM4em90RmVpdjVra2xwbEQ?oc=5"
+      "title": "台風眼：兩份民調戳破美國“出兵保台”敘事",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNEhmai1wdWNOUEl0NWxJSmtHazFGcVE5NjJNdnN6RVp3ck0wVk5XN2pZRVdsbnp1LW90emh3Y193a3BJd091LTlxclZKQ29fWUIwYmN3VXY2OERGNUR5bWxQbkhsOGNhTWpqWnR4Yw?oc=5"
     },
     {
-      "title": "歐盟領袖擬G20晤習近平 (00:17) - 20261210 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQnZfTmRTTXhmbkZpYVB2eUo0dnRNeHRuNm0wWTlyaVktOFNhaHpsdXNsMGU0Y2E4WklaYm8welJ3RHNKbWdEQV9TRDN5R2VFTVB2SzM1b3lPUlRCNGVZdUdDRU9fWlVHejBZVnJ5YnJsME9xWHpoaEE5STVveGNhTnFwc21zV19FZVl5RDhSR0F1Rkg0cy1kNzZsbzltU2QwajQ1N1FET2NUNV9UazFiTUtja1N0WVRYd2o0V3A3SUUtN2tyOC1NVkVDVENsR3F5Z3RvNGw2MzI4R3JuV19vZk1iR1VLM3dPVW5uWnNmejNjVFdOT2tPWEFiOWJjMFU?oc=5"
-    },
-    {
-      "title": "NAR稱美國二手樓銷售創2010年7月以來最低 受按揭利率高企影響",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lMkViS19QSnlLRmRrX09TUWZ3Ny1OTlhJZnlmTnBJZUFjejEySERfZ2lUUmpvbWZwTzRsSlNjNW9ySXdrQkhkeFp5X0Q3bllsYnU3Y1ZWVERudC14TWxVSlBXOExnaUlDUDdOc3FHM0w?oc=5"
-    },
-    {
-      "title": "歐盟推出強有力的貿易防禦新措施 應對來自中美的壓力",
+      "title": "美國政壇｜特朗普任內交易逾2.8萬筆 超越兩院議員總和引關注 眾議院通過禁政壇要員炒股",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUHlUcktHY2tnWTRIZE5SQk4wSWMzVnFJRnFNcy1CcHVYbE0zeUtxRFNWLUozY09LV2poWXV5Q1RIYmVranUwTGIxWGI4UVlKMGVxWGsyS1RLdF9sQkczb3VTbFRZdjJxVUdZVzByQXpOZmd5dk9NQnZHdFBkOGhNV0ktNWNDdUZ5NHBZc2VEcUtET1ZjUUR0cnRuYWJCQlJDcVViUUE5QW1wZlkwcW5pSXRrYUZDZElMM194Z1hkYU1LdVNHZ1EtWFJ5QWFtVDJUZkZHUEhHRXVtSXJNSktQUHU3S2YxdmpURk1KSTJOOEJiNDJCaG53WFhiLU1BczNqMGZyNnJPQ20xMnlXZ0xpXzdsZGp0eVlVTjJYMWxicnM4TWhFV3pVMFpGZkVVVzBUOS11bkRocDJuSURhdjJYNndrNDhzSFprQWpodmNESGlFZGFMZUhMQ0RiSVI2Y0hqT2NucW9RT2xKZ2ZkVVUzaGhRUkNSZ2RyNWdDSU4xTQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOUDhRVGNJcWVVcmJCUC1HakZyaVJXd0RiWE8xeFUtUmZyNWhyNy0yMXRkM0w0b3B6YTdlTmdsSl9QSlJ6MVhZTUtMb0pPUFFnUXhEVnh1LTBaMzd1MU0zVkotXzd6ZnBlWGtSdTFtbEpZdTFLUUxuRmdzWHpNN2N4NGNEdlNHZFdOX0FfdkNoWlNveGZlZ29UenVXdXVfQXhMb2JNYkRuX1BIQ2VnX2NOYTlGdnZUejdNVlJwcFJrTk0xNVBQVTRwb1BXZktIYTFrWXIxcEYtNWw2TWpKX1QtZGtIaE9ZTXNiT2xwSF9ldXdrYTJfLTVFSG5CRG9RTkxGS1BVaXdTdVJjZjV5aUgtS1RlT0I2bDBZaGt4cHZRSVRCenZrWktaa3EwdGg4SlMwMnRoR2ZwU3dRMGtURzhacy04RTZkb0NFQW9GLU5obmN5b1Jyczl0VWZiWFhsVUtMRXFUalU0bkM0UHVPcEx3MGZzazFuRVVxVVdUOERoS2U1ZDZtXzMtUmF0UXhZTzFtQVFrQ2gzVldsbGFYaHBPZTh5S1NnU1dfZjJtQk1KUWVYa19uQ05GaUV5WWpwWEQ3VUVBTG95TUZaSXVrSjExc1o3OUxJRVVqUHQyc2NyblctUnB2WlZlOWhWX1VNWXpaRFdDX203VUpvZVF5NXgxcHpNZktENHVmem45RGxhVmhRTXpRTjJEOTk1Q25IcGwyR3c?oc=5"
     },
     {
-      "title": "白宮通訊主任張振熙將離職 華裔「戰狼」轉投私企 - 20261210 - 國際",
+      "title": "美國加息丨大摩巴克萊上調聯儲局明年加息預測",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQdHZERDZKQ0FPM2pzOGh0WDduYnhtNzN1cWFQTUU4bEZxM0paUUp3enBhT2VoWDlEbzVjcTNabnlfUUVlUXJMYmdTOEFQTnhjZEFiMDBJVk5nc3k1d2N0dEpFeksxUTd4TlRmYzVpQzFkTUctb0pKbEdkN0xEVkthNHF3X0NGMXVYWkVjWXRZTHo2NkpJZlNLa2xRQjlyZ2tFby1EM2hrWURhTDhOaWNXcnJPUEdOcHlOZlB1X3E3OU9zMUNmT1owZXBmY1NpUXNaeE1GanFsSFlfcC10amw1OUlNQ1JCaU56QmphS3lDY292a2RwVWx5WThjZ3NiUGNCVkY4UTg0cXFHSW1hUzlVZ0plTF9kNGl0bU9CM2dKVzRQb0o1T3hEX0lPVTB2bEFhcURKeFBISnFLajVSOVBjUzVqeDB6eDNsbUp6QW5GdGx5eDFDeE81SFZCdlFEdEIta0lGV1RBcWstT2NP?oc=5"
+    },
+    {
+      "title": "美國Z世代正捨棄屏幕 彈珠機等復古遊戲重受追捧 (13:18) - 20261210 - 熱點",
       "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPd09KSlUwMG1hXzdCSTRkRDlweTNoODhUV21sNUF6NUotSzBpSFJYLUlmNi03R1FiTTB5YVVJQmtHUXhnTzNudUV1QVREMmlhOG91RGZtOUY2dzhuaTI3SjVBTXByd3JkWTBTRGs3dE51cS1UR0tFUldfYnFEak92QXlnSUh5d05TTm5OMllnQnF3QXVmQXd0aFI4NERYUmVSamg0QzRVeTltUlZ5MXdRMHpWTVBJcUVXV3owSkwydU1OMUxLTHlnZkMzMVF6ZXdjQldyNXFPQlVITzdBT1J2b1RCckFHVVkwU00yWU1OaDJKQ1hBNHhMOXdNV2hkbU5XS25DaHZxSEJqV3EwMmVHQTBIbTMtVVU3dlJFbTZYQnBvS1dVa3BrNDZaZ3RpYW01OXlJLThBb1dVa29aOHdxQld3dU1tMGN1eEpRelA0SlBxdGRwWEZHa2dDU2NSMmVZcGVfQWdTUlBvb1FLb19wLWxhT0RfNk81MHhXV2xKeVZVZXRBNlRUclN6UHJNMDg4Vk9ucEI4VWE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOelUwa1V2Tzg0ZmYtV040d3UycEVwMkxzZnFaOFl1ME4yTzhKOHVzN19mZXQxWHFKak5YeHhFRDhTc2xHY2ZkYUNnTk1mWWU0emtscV90cF8zMWM1TnRTNHJkNWt1VDJtQURBRkxmQlFvQmZWQ3dNbTQ3RjZrQmw3ckpSdWpKMDZHZ052N3ppMTlYZ2h6U2d0VGVsMVVvUXljUzFIYUFyTUZlQXB2Q0JhSWVaM2UyS2pDX3ZOVkMtdkphd05yempZZlR1OUl6SkpIb1ZQUHV5eTV6aGxpeFNqWG1GT2lFTG9WckFqNU45QW4xT19xMGJEc1hlRnhYUk1ybWRBRnZJZjRpeWl1TURiT3BzNHRRNlVYMGZJNEsxRnUtak9YUng2anVfSmsxZjF4eVNfNUp1Mk9POEdnTS0zVlMxVFdRZS1meVpLOERZcFBBcVZtdzFVSkZVcmtCWFUyN0tRVTNodHNMcS16U3dsMmdhdnNJbFdzMFA2VW5IOUFZc0laVF8zWjA4aW03dw?oc=5"
     },
     {
-      "title": "德國設計大獎走向國際 理大參戰 - 20261210 - 副刊",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPb3ZoblJoaXNqVnp5ZlVpWURnZ1EtWEFWMEdjYTZXdDUtZEhWTENONEVtZ242TlI5M3ZJVFdSVWNwV0VCeVpmS0wzYlpGMS16ZktWYjBIZDZLdWFHT1pDeE5ZSmlUMXRWQzNJZjBWczRqRmQzbVZrRGJaX2FuLTJzN3EtaDFndGpja3dFb21HREl4elhLSXBmblVYeF9KWlZLWENDSkVTQ1puX2tRMlV0RnVsVUdXSVRNem5JNVRidmZWcUNsTjlJOEhhUVJhUTFCNFVLQV93UTdoaU4zSjdVRWZubTgzTTNTZ2pMRlJJSC1saGt3QzJMOUZfOXdyQjg0Z2pjSWlUU1B4R3V4NWdyWkpGM0NiWFlEVm0zcGlVOGk0OFN3cjJEZ1ZVcG5VZTNzSjVlLXViRnM?oc=5"
+      "title": "全面封殺｜美國眾議院一致通過 未來15年全面封殺中國汽車 連在美生產也不行！",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQTmcxemx5T2ZtVm56SUJkVE5ubF9Jb0laY1cxVW52ZUFtODg4M201X3dyUE1MUE1oekhZNDBiRDVzY0ppMGhNaTlETmxpbk5qeFE1cGswVE1odGswcWJaY3BWZkwwTFk0VWVMQVBxcU1iOHpENEdJMWRrVi13WmlJZS14VlRDS2RUZzRtbkhEYnQwSktFeV9maUN6VlZPTjhoNG5memt1RDVleml3amRObmxZZjQwbHZhUmNHeWM3Z0J3cEtYMW55d0tkRmo3a1hQZEtWMXFVeHl3WEx3Y1BZT0RDZzZZaEp5QlE4UHQ0LTRQVC13bjhMN2hrbGtKRmxyS2RpSnNHcEpteGJxOUs1VlNuM1FNTVVab2lwZWUzM1ZQV0pqZkMxZzF1RXJ3VXZ5TTF4dy0yNlI2MFFOTFZnd1B2eU1obHUyU2hzY1F6T1dkTllQQ1hCbUJ4MER5UDFMZUp5NTAwUWszWmRfOVlFZmN2OU9DcWIzUVR5SXl0SHBKU0hocUdpWndmR3VRVGc5bGFEaERISThid0hnQVN4TXhwZi1kNndna3JMcFN2S0ZldDdOM3R0bUtOd184clNvbm5qc2pNLUNVWWc0NFdPc29tUHN5ZFd0cXc?oc=5"
     },
     {
-      "title": "美國2026年利率決定為4.25%，高於前值的4%。預測值為4.25%。",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JMmw2aXk0amljYUdvYlBEaUVFS1FGSjlRa1RGMXNaS2E0RGtPd01iQVpJNUxqNjNUbUNKOHJsZndzMkU5ZElCNEttTGJ4QUFDb1NPeVJNQ0VUWTJZNFBONEp5NUtUVmhCb2kxU2xvT0g?oc=5"
+      "title": "特朗普稱美聯儲加息“扼殺”美國經濟",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PbGdfQzlXQ3laX2dtT040M1B2ckhqNmI4YlplUW9lNVRwdDAtTVBCbURpc1hoWlRoZGhKcF9JcV9tRVVJQUxjSk5KV0VoVXRvR2d0UXBYM080MXFYNW4tQVNwdnVnRG0wSlJCanEyaw?oc=5"
+    },
+    {
+      "title": "特朗普稱美國不能將部隊帶回國 因伊朗絕不能擁有核武",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOQU9Mc29oYlhuSVdVTjdtcDhyOFZHUkRMeVpvYlM1N01reDFPRDFtdlJEY1VOV3p6YmJhYVN6bnlMUTludE83MTlOc0FlQ0hfNDN5Z0I3akZ1aHo3X3RFOFplMmxzNjllOV9wb00wdFBWT1pqZWRPN01hODRvdW9KUGxVeWlrckVrU2FCRFBFQ0hzcVZOZ1prbktUYmZ4Skk4c3FFM0ZzWnhLYTFZT1J2OUZPY09RQXV3cW1pbWVaVG5sT0RjZ1BGb3RreHd3bzdNQmxoWFItc2U2UkVQQmhsOGZvM0xNUGxDRUZWMTdTNjMxdkJuVXRUWkctYXFPOHdLNHdrUjg0X2Z2WDBnTkxuYXFGejZOdGV4eDZnNnUzSHBkSDYtbWw4cEN0RloxRWhLQ3JSX181cE9XRmdNb09kTW5QYmpEMTBzTEpXb3J4TXliSF9zdnFlYTRFTmQtZTBkQnJ5b2dBeS1WU251UDNubkxwRVAtTGFMWDVvY2Z1OA?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "聯儲局加息0.25厘 點陣圖顯示明年至少加息0.5厘",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJSVpHV3l3Q0VVak9tc3ZtQUJxaVQ1a0M3VVFtR2pDOFVXR2hZYWJVc0xJR1lpRGJlNnZySWhIcmljWU1YVy1vc2VEai1jcHdPMXZ6c2JoTm54dTEzVUszQUs4cS1YLTFjX19VV3oxNA?oc=5"
+      "title": "美國利率與經濟目前情況如何？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByaUJJc0EwTEVzemFQd2t2QTAxZnFYYXFKbTBYVTRrWnlRNVphVU9tRDlOVTlic2ctR3pHZFJxR0Rlc3NVLVZOeWVCOEcxb01sRHl6NTZUVkVlVnZNOTE4a0J5NVNNeFXSAWxBVV95cUxPalFQR3E3c2gzQWhfeTlpSC1GLWJFX0ZfcnFfLVMyWk9OM055V0Q0Vy1zY2R4ZjFuZFpqaUxZZ3k2SExncjRrN0Y4WjFLV2N4N2U4UWxFRERrb2JUeWhYRDlKYmN1Qm45S2p0NDA?oc=5"
     },
     {
-      "title": "聯儲局主席Warsh稱儘管就業增長放緩通脹仍是主要關注美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美股異動｜法拉第未來盤前大跌超17%，退市警報再次拉響美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1hNc01qZ0hoRzNzTXptdXE5dmVmcXEwTldVQTVheVpCTUUta1JuT2FrY1Z2YlFRaGxvb0liRUpFbXNJUmMwYjFIc1pMUlJZWHBmOE9IUTZFZXRaaEcxVlZHYk9pTTlwbEthdjdPSzFka1p1Q2trVk9pZDd1SXNMbU5rdWRwVnY2OWYw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0pVVG04V2pVaVhoMG9TdUlCYVhMdXdwNW55MXdKbXllQWZmSGx3cTZQSEN6YjFoU2lOVm1PcVdwSHJLbEZjUTQ5VHN6elVKT0lwQy1pTG9vNUhITmlCeUhNQnFwRzB6ZTFnSkhncmw4REVyZ01CTEFNU0FsV0xLeWRGQUJ0MF9UdXc?oc=5"
     },
     {
-      "title": "歐洲股市上漲 周期性板塊走強 科技股拖累減弱",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYldkcDh1ZHJBaVZLM1E5UXJRZm5BQWU4RU9yNXhHZWFaemsyVHpFTFBWSXA5R0RCRE85UVd4NVFQUVFhSUdBbnNEa0FvSkFZeG13eTN6YlNIUzlhbzkwUTA5UFNRd25Jc01YX0p1OVBfSEQ1OXdBT01kN2RORWJLUzZrUFp0VXVTekI1RXRvWF9oZlhpRzJUdUlEV1FoOFVSdENBOEJkdTlua2RVZHJmQlhTRFNWZ3NyMlQxWjZhcFpadURSWmFLZDdxV21CV1RrQVd1NWxBd25DVDZQTFJKZ3ZBTzVnQlNfd0Q1dWUySURKSXltNkdMX3MwOWdIQUh4YUExM25NWENLWWxHTXpTbF95bm80SzZsc1ZuMWhiWGpKWnAzSHBiVWZoOEg1bklYWFFLZDNyMVdwcDhPOXcyd1ZTVi1RUl8yTHVmVzVBTWU?oc=5"
+      "title": "【美股收市】沃什：儲局警惕AI可能衝擊金融體系美股急挫後喘穩英偉達彈2% 美光急漲11% 金價升債息跌",
+      "source": "香港經濟日報HKET",
+      "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPejN5dk5DZUxrRWxrZElQaDdVa211d3lnUnM0WjRsOUhqdjJJSUg0NDk1QnlRVUtPRUxCaEpDMFplbHYyU1dNNWt5T3hHejFPdDFWb1FCdndxdU91Z3RCMnBvQ0lJRGdXX3NLTTZxQW1qM0Q4U1J0YVlnZHBoRnlMYWJMSnpGalJwaGh3WHFadldRODlEeWtRa25mMm80blhuMXBZdngySWhpOEJSM0ozWWo0MjlxajZmbHNvcmZKM3NISklHckp2aFZpUm1NamI4SXk3UUxkU01UMFJXUWFpNS00dXJjcE45SldSYmtBWFQxYWtLZHNsUE5XZ2YxUklMamNmTkRtSXZodGZ0dHdNR2o1VFBOMVN4ck9EMHJrc1phV2RHM0RKWU9qNkI2UUJVaVF5REJTcWpMUDNEM2RDaGZiNjdhWUJSMDN1WE1RMUdveWVRc3RLek9XVHFWaHZMNkR4eVRPYlJBTi1pV3BxUTA1WHBMVHBYWnFtNGtiWEtTeV9qeWRYcXdLNDh6ZE9WTHNGbHJqNndOQnlKdTdGWGs1bnZaTjNFZktoWS1vc3VmSng4bkRXeWRTaGZlN3BLb0ZaUXN0VDlqRjV0aUVuaVQzY3ViSnlkU1VDdDdlYlJldVZWVGtjLWUwdFpDSnA3UXNlenBsMWM1WFpsZzdLbExUc01RQ1J4aTAtemFoRXduVTQxVW01UjZXSDR3TkpXLS1nT25oZEJjQ21pT1plOEQyOERScm9MejR5R0wzMGJsUnFDdVJLSTRpbHEwckVNd1dvM2t0TVVZdTRqRXotTDRkQ0FpZw?oc=5"
     },
     {
-      "title": "聯儲局明年底轉軚 比特幣展新升浪",
+      "title": "美國加息丨大摩巴克萊上調聯儲局明年加息預測",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMXl1aEFBQ3NjRE1Tb3dIY1BENWw3QkVSaUs5SkFzX0dna000VDFtZ2dha3prcngyUFZZZjNScklGRVE1VDg3Nk5Bb1RjMFdtMzl2RjV6N0ZFY0QteGZQaFFYaGlGNEVXbHI0Z01hSHVnSGF4NkJjenhOVTg3WkNWN09iUlFmMFEwVGpwbWtHTGdRMExkTjJxMEUtbEpFYjVCVVdJOURCYlNWaEVuZkdYWE9ZelNwWGVHSTZ6cmwzOVZCSTlZSXl3TEFENWRxZW9IQ0RlQmkxSXBGaGpINXotYi1URDh1dzh5LUFzSVR2cWVVSVZsWE81VzZaTFNfc01Gb3h6MnJrMl81NzJRT2VVeS13N0JJUVhFa1ZmWjZiRQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQdHZERDZKQ0FPM2pzOGh0WDduYnhtNzN1cWFQTUU4bEZxM0paUUp3enBhT2VoWDlEbzVjcTNabnlfUUVlUXJMYmdTOEFQTnhjZEFiMDBJVk5nc3k1d2N0dEpFeksxUTd4TlRmYzVpQzFkTUctb0pKbEdkN0xEVkthNHF3X0NGMXVYWkVjWXRZTHo2NkpJZlNLa2xRQjlyZ2tFby1EM2hrWURhTDhOaWNXcnJPUEdOcHlOZlB1X3E3OU9zMUNmT1owZXBmY1NpUXNaeE1GanFsSFlfcC10amw1OUlNQ1JCaU56QmphS3lDY292a2RwVWx5WThjZ3NiUGNCVkY4UTg0cXFHSW1hUzlVZ0plTF9kNGl0bU9CM2dKVzRQb0o1T3hEX0lPVTB2bEFhcURKeFBISnFLajVSOVBjUzVqeDB6eDNsbUp6QW5GdGx5eDFDeE81SFZCdlFEdEIta0lGV1RBcWstT2NP?oc=5"
     },
     {
-      "title": "聯儲局加息25點子 明年料再加兩次 2028年始減息",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPc0xmOThQQ1YxNFVWaDZqWmNIWTJvOEJaRGRtYVFWd05mMDRDYzU5dmpvdTVob0ZZTzBoWXZCOG5DTzMzRnRxX29fUHczYW1TSjVTdFlVcjRMLW1McU5iV1lZbml5SmtjR1dickY4R2ZmMzkzcmpBanpjUzBMZDhaVE5jOENoTXhJS0dqZ2wwbDVPckhjclR3RGtIc1Awd2NGNzY1TWtvODJYT3VkZDRmZnNScmhnV1B1dG4zZGc2RzhUUGJwUlNxcTdYa1FMdmhxZXl5aU9PaEZvdjdNWmFBZ2Nqd0FxOUhPSmtzUTRNWkR2bHBlRVVoQWZYMFdJMFdsRUhGRXZhY1RrOUN2V29VaTFTMnVXdDlpRlk2WnhtYlY1T3ZkR1BCc2N4TWFpWE1qWDJ6M3Yxbk54ZWdMbUlHdDRR?oc=5"
+      "title": "Fed示警明年繼續升息 為何美股尾盤仍逆轉收紅？",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOaDlidng5aFkzbWozRGs4d2hRSW1qZmJxNzBqdk1aUnlHTHdmeUxFX19JZDlDUjBJTmI0S3YzVUtSSDZwN3JycFZlZkhHNHhoUXVSNm0tekdCMHctWTJmaWFUUmtBa3VnOG5PQ0JFQUNnNUpncEhTN1BrQXBCM1h2dE5tV3BfOExrNWFiUGw3STVvUm1QTEU0enpvRlZ5OGMzclFXeWZIVkFyY0o2VUJOYlJHeGt2RHlpRGU4dVg0U0xFaGJYaHJwdFNvdDlVRGJfX1Y0dzcwdUFXS18yZVBXY1JDajREN3Q5dmFLeDNtN1dyX1Q4akhGckV0Q2JhNmdCRDlhSUlkRlQtVjJhNFY5SElKcjM4QTBFQXBDYzBYYThYSVRWSDNSVm1pYlF3VmRvakV3S3FPT3FsWVhwYW5ENnZKTkN6d1k?oc=5"
     },
     {
-      "title": "聯儲局稍為上調明年通脹率預測 料2029年降至2%目標",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxWGk4NERITERKTFRhdXZveXlYV2g5akFWa0pDQVlxT0xlZHhFSTZadzRIbUE4aW1ORkpLUDRXWjE3QnlaSDRDbGpMTF9CaE13WkhBOUJ2dTZGOTVSV1dHeGhTSzNTMUp2Mm5fT0plTQ?oc=5"
+      "title": "嘉信理財：聯儲局未來仍有進一步收緊貨幣政策空間 (13:53) - 20261210 - 即時財經新聞",
+      "source": "明報財經網",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxORm9PeFljcnVtSG40MGZpSEVQdGpwcFZIQzhsRDhNcWlzeTFGTVhBN2JULVRJX2l0LXJ1eXRzUW96Mk9RUVV5aHp4TVdtRDUwQlJKMzBJYVVfUWdzMDVzUnVlUlFIeFo2Qk5iaUFUdGhJeDBBZ0ZvdVpMNm1CZC1pdXBKdWo5dmVZWFM2M3lQcFhuVnBpU3V5cEdVMWZOMXlITlE0bERMZDFwakdwUm1pMUo5WW1OVkRUTnA5d0FCcXdGV0VZWU9uS25JVkpka1R3N0lmU1lISjBMN0hOdnlmX3o5c0FJWUpVMGlQUmJZcDd4ODNoZzFGcHhHS0t6akNUM2w2TUpnT0JkUlpDSVZGVVBpNnVnQmRoVER4ZlBhSU16XzNZOGR1cU1uWHMzNmJXSWpOMGVEU0dJMmZoWVhPcmFqN19NUXNMX0pjbnd4N09pbU1acmJkdExHaGI5Z3JNNHRtS3pLSHRfM3dkS0ZhdDE5c1piSHZmcWJz?oc=5"
     }
   ],
   "events": {
