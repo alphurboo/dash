@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 06:22:24",
+  "updated_at": "2026-12-11 07:15:24",
   "gas": {
     "current_label": "12月11日 (現行油價)",
     "current_price": "149.9",
@@ -10,9 +10,24 @@
   },
   "news_world": [
     {
+      "title": "伊朗戰爭開打9個月 穆迪估美國每戶家庭多支出2337美元",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQVzZ3Y0lIUjB4ZF9fMXA1UzI2UWxLdUF6OEdJSFNVM0xkR0F6dXBwS3lObjBEUXVSelUtZWVNSDlyUXJBZ2R2TFNRVU5OWkc3OUlOVm9wR1hfdjdoY2d2N0oycW5WX2VnSi1FWWpfdW9SU0Z5ZDZLcVVUSU51X1BoV2gyUHlfalh0QVRHWGRZcTBydjZpNXI3bEFmeHNUQkdqR2dTb1FFbnR1LXRBQVAwVWprYWlCMEIzM3g3bF8xbE81MkxCQ1E1ZEJqazNOX1VWWktTS0NSVlFqZko5T25SRUVYd1FycGl1d0xaV1E1V050SmZ5Umh2UFpCaGRQRHViY09jeEhiLUYyb2E0QVlMZnRzQVlFdE0yYTF3QUQyNXJ2Zm1MSHBoVlpYS1FnVktNcUZGc1JZR0VvdzUzRjNNZjFKejQ1RUtvV2hjR0xJV2xjZ3dNcnlvOTB2blc2WXJ3Z1k3cmgyYmRMeWNsSkE?oc=5"
+    },
+    {
+      "title": "IEA大幅下調明年石油過剩預期 全球供應或比預想更緊張",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWUmVRUmlIQ0dGN0U2X0dlVUtiUmFFNFRjaXQtQVhaSTZhYmFnR3hTRXdfMEVrYVZqQnFwZGhFZUlZUHpIalRRd3p2VlpuczhMNjZMR2ZLRXB5ZVNPdVNCeFVsanhWSEU1OFR5VjFRQQ?oc=5"
+    },
+    {
       "title": "國際初中科學奧林匹克 港生奪一金三銀兩銅",
       "source": "星島頭條",
       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVW9qTW16aXViSngxcjFLUjE4eGJzaTNxSGV0LXFwZnYwZVdDdWpfTzZCZ0QyV29PamQ1RHpsdkhhcUdLeURyNkswb213N3Y0QnRYN1BvVEE4MVhqMW45ZWowMTVEVFBiY29tU1g3WmVROWpLOG42cjVNSnFSVUtWa3l4am41cVpOOTc3Uy1vdnNweDVzZUtXSmhDQW5scFdLeXFrWm93NDluYzJ6OG8xRVBVaGNXbW5VSGctV0tDUF9JQ2xuZk5SNS1MQ0ZreHN4RHFUNTNKLVpwT3oxUDRpVVVpaXJLY1QtTWxVa2JXZ3ZtVWs4SFdEU0t3NkkxUmx0a2pFdG5oUHlURTlpbzlpamJTSExRbjFwM3RXQjA5bUtpbHlKRW5UNHRIb0dfeVlaa2FfVVFnR3pvUXEya05KalZ3?oc=5"
+    },
+    {
+      "title": "瑞郎從20個月低點反彈，因美國收益率下跌打壓美元",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXNmaEp1MUVqSFphZmtWc2JfU3RXLVF4SkJKdGFWTWZxTm5tWUFOMnFFdTRPQ3RxMWhvcFRkLVBUdXc0Z2dRcnpMempTbmtlR1poMTdaREVpTmN6RHRwUTBXRzVZNUQ2QUI5UTJZVjJOeWVvS1Rpd2hlR3h5YVN6bW0tTm1HYVZTNnFmMHBDWjFMZkJ4bEhjd2tiUV82cnZjS1I5cndRQm45bFh4LWN6akVNYkY2cUpVdHVaVUd5dw?oc=5"
     },
     {
       "title": "全球石油需求萎縮與供應緊張並存 柴油短缺壓力或延續至明年",
@@ -20,36 +35,21 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85Y01FcU5vUklIVWhweGZaUnkycEJSVlczV0hDSzRiQjh2WUZCY0dCeC1hcjFkQ29RVlhXNXNrZ0U0Q21hQ3FDNWo4cVI0ZkU5Y0FnSF80QzZJNHRmcFY1dEVWSlJMVnktaUh0QTJWTQ?oc=5"
     },
     {
-      "title": "復星國際榮獲TVB頒發的環境、社會及管治大獎之特別嘉許獎",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNWnlabUVMR3hpclZKa2tua256UHpHUldGN2o0SFd3UUVsb0NsREs1anAtTHV0MHpRdnNqVDdyRVFsNXg5Z2lVM1o3N0dLaVJrN1k2OEJUUTc0WG0tR1h6cm9wakJ0RVh4T3FmZnJndDNRekdSNm1fN2tZdDBFYVFuR2dfamRIc1l0UXdHVWZrZXNoYTZxNWZYcDJFd0dub0p5WXktdTNpNG1CQmJtcU04NUcyYWNYdVJLOHNBTDFyUFVLTnpPb0lMYktOa3o4dHBoa1kxUThoSm5KcmVzeFJMa21LXzltenIwSGpDV3RSazlsS2RfOFZqbEpNTTNuMlBqWXIyNEtNcnh3MFRITEpIeTNrZVlBTjBTNGR4Z2pZN3RxV1B3MnBFblR6b3kzVzhYVXJ6R3FGYWRoSXhwcEpjYlBXbEY4SVdkcXdQbklYUUVLYnZiZy1aR2NNU1dCMDhuOVRNaUszczF0U3IyTjE0RlZSRjVDSDBkYjRYbzNGQlk2b1E?oc=5"
+      "title": "美股前瞻 | 三大股指期貨齊漲 國際油價跳水 美聯儲官員講話密集來襲",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkhYTnZxX1JQcElLYjZXSEhZaUFab1lvN3RMYWQ5a0V3SkhHRHNSZVl6QkxRd2ViWWtXZmJDUkFxM0JVcVRnS29XZEs4VzNPX1BPc19LZ19LQVJTYkpFdTJ5UVItWGdGQUEtSWYtZUoxX3E3WTVQV01Kd1gtd2x4RHNGNnNzcDFqNHlhVg?oc=5"
     },
     {
       "title": "俄烏戰爭將近5年仍未見終局 普京年終記者會拒提停戰時間表",
       "source": "堅料網",
       "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPYzJHZmZBVWdlRzhLWVBESDdmcHBVbFdkZFNDN0FhM1dtQ0ZnckZXWUpVRmFiVW5VQXNGS2tQaDZGYlgyOTlhSi1lTzczTU5QbWlWdm90ZWlJdnZ1QzQ1R3FfWExhR1g1Y2pSaHVTNF9ERkVfUDhPZUJJX3llSGJobWJFSnJVTGdJUmFoT1JmLU5DZ0Z3THR2cjY4bkc4Tzc3N2Rqa3FiMnpPSzhTSGFjdjd1MGhCaHgxbU04dkhSTlpNMGNtNFdvVlVZTUJtUmstWVNmU1hHY1dXdDBJX1puYkM2X2JzU1BhLVFjN25sQWt0cnA3QTlJSlVFdkphWWVTem1hY1J4Z1ZDemdFUnRDRFdkMkdxbVl2eWNNbVpJY2owaThIZTRpRVVpWTlkeF9abEs1a0R6NWx5aUlkckVVOFBtek85dUdUQ0VtMTdtbkNJMVlYYXpGQzRrSngzcXM1aFREOW9IY2F1c0JjUDlNVEpabGY5NmY0ZDR5eU9YUEhBS3U3TkwxZlBqWHlKTVA1Rzgwb2NLRFp6OGNud0hPWjhaT1pjazU2TnZfSUtLVnFUd1FpUnZNZThjTHgwTndfZlRDLS1ORnJpd3hhVDBzb1JIMHF2d0hSZ081Y2dCTVp3dV9yeWc?oc=5"
-    },
-    {
-      "title": "H&H國際控股(01112.HK)宣派每股44仙特別息",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82VWJncTljNnh2TE5HWmstLXFMX1p5cmRaZmdrVGxNRjB1cGMtdVdYRW53X1hCSG80cjlPMlVYSm9kNC1neVJIXzNIYVZpSDJPeFJqOFBWQlIzSWdSUzF5MHl2Wnc3ZkUxS2Y3THpzcHA?oc=5"
-    },
-    {
-      "title": "港黃金清算及結算系統引入國際標準",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OZ2ZzWjhTSjc0RWNtLVZxdDdFZllEX256cm4tY1lfRWU2TmFzMWhEckthU0JvNDBMT1ZRRVFnSFRsSjM4VHVPSGZzaW85OXJQRUxPa3d5LThULWQyZFB1clhxNkxmdUtnWk9FUEM0THU?oc=5"
-    },
-    {
-      "title": "英偉達醜聞攪動國際局勢，歐洲重新調整與中美關係- 紐約時報中文網",
-      "source": "纽约时报中文网",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiMVk1aE5hOGZqVWlKcF9jRHdqNnQ2bmZVcUFsNVNpcUNpUlJBTnhtYjR0Y0toZHlNR3FGRmd5eHZQUmFmNWRQamFXX2VDM2lXaWJKcktCMm52UElmUlpVdWE0U18xbnZUY3V4T1pCMTNiMGxSTWp5ZTdBRQ?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "富途擬明年初推美股24/7交易服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美銀：等到美聯儲恐慌性轉向降息才是買入風險資產的時機美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWlvYllDMkRKOFZuUFpXNGJzX2kwWjF2aEtWMTYzSERTMFVJemhzYVhLN0FzUk1EZWtYanViNjBWTGVRdDdwb1lHaTJPSXllWU8wM3FoTHZHU25KMm5WczNobjhyRmFORzF6aTlvUjlRUkc3ZkRUVm53SWloT0taTVBaZG9FVEVMbFE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEo0cTJXb1FIQm1IejF0d2NybUJ5cVJ0NzY2N1FTdjQ2TTRHOE45aFBBcExETTA0S3puaVN4eE9QNFBvWEZlQzZNeXk5VWd0aS11SWNDLUlyRHpwcWVfMkZkeEE5Q0xBLXJLMlZFR2xEUzl4SU1tSG0yZEIyQXgzZS0zQlNnNXZidEE?oc=5"
     },
     {
       "title": "美股開盤慘跌！3大指數走低 道瓊下挫逾424點",
@@ -62,19 +62,19 @@
       "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPODZfamYwbjA1UXpYRFZvSVo2WUlNTXdzTkRxV09hTXdZdFl0dHBaUDQzTlJ4LXhvVS1oc1dsLWRCZkF0TXNWa2tqdjg3bElfeGZ4M1lNb29nTjZFbGFGaS1wdnVzSVI3cXZwSUNIMzYtMzMtTTZYU3ZTU0wtTi1raXJhN2hhV1lOVV9WZkpvLXFIWVVfYUxIVmNxelRzaFZnMWh5UEJiWGVtSElUa3plRW5jT0F5YnN2bHpkeDNPSUsxQ1pidFlXZjZyTEdBcXdzS1RoZExJNVE5WmtVd2V6VW1fYTBfREVGaEZxSDY1V2x2V0NzajdkLTUtZVNTZW1icHAzVFpzQ3hpbmNPYmc0akI4dHYtT1lTWFNrd2dYbmpGM0Z3eEZaR3N0dVVtWlYwR0RVU0Z5SUNYMGU4SUwwVXdvcmVSeFpTdExYR042d2tRU29xZEllQ2xOcHd3Q0ZuMEptTUFWZw?oc=5"
     },
     {
-      "title": "週末不休市！富途即將率先邁入美股交易 7×24 時代",
-      "source": "富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU0dLX3dyNDVvcC11RmduSDJBMUhNeWhIRFZ2Y1NpM1A2LVpPeVVTQ1RaNl9raEFzNVBxV3hlSGVCQ0hUTm9xVTFmNmRhWmM4NjJDNTNReDRSbmMwbTd6R1hlWmNnOUdrYWVHN3J6SUh4a1RFbGNpVjlsQ1ktel9NTG9B?oc=5"
-    },
-    {
-      "title": "從算力建設受阻到經濟硬着陸憂慮美股面臨多重風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美股前瞻 | 三大股指期貨齊漲 國際油價跳水 美聯儲官員講話密集來襲",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWc5WXd0a2xwcE8yZ1EwWXh6SGZCRzN3SUJBa0lic3BFQW9rMkhtekV0Yk0tZ3Z3S3pFU0pES0pBLTZoRXhmZWtxZi1NeVY0Ym10cENVckFmRHF4SHBJZ2JKTm5WOXotQlNBOGFjUHdnYzRQOTh5ZlQ2RlZ1eUpYOWtycVVBQnJoamc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkhYTnZxX1JQcElLYjZXSEhZaUFab1lvN3RMYWQ5a0V3SkhHRHNSZVl6QkxRd2ViWWtXZmJDUkFxM0JVcVRnS29XZEs4VzNPX1BPc19LZ19LQVJTYkpFdTJ5UVItWGdGQUEtSWYtZUoxX3E3WTVQV01Kd1gtd2x4RHNGNnNzcDFqNHlhVg?oc=5"
     },
     {
-      "title": "國際｜特朗普斥聯儲局利率政策瘋狂 道指急瀉逾1500點",
+      "title": "美股「這次跌得不一樣」 華爾街怕聯準會親手終結4年牛市",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNbFU4ejFLcUdpTFZpM2g0V3VXRUtKYWpHYkpDWEpNWjFLM1EzNHlkZklmNTBqWXdJSElfMkQzOFFacHB5MEZ3SGluU3BZdEM2Rm9oTWtRUERZZGlSaW5aa09GMVpneXpiYW1sNi1vM2ZRRHZBUWxQMW9iQ2U0SlFyY2xHODZfdVJOaUFRZ29CTG5fNDZrNUpjNV95T1B3MjFaQzlhRGdHYXVJX196cGRMTTRQQkhmVnkyWmhVSG1HTWVsQnYtYUNqdFdudWdmUzB0ekd6ZTktS3NZRXJrYVNveVFqc29Ec0VCRDd6aHhtTXVoS0g5c3ZjMjY4MEwyeFptdkVBR1FQenBSTGZrM2F4a19iVDhOOV9XNU8wQmRldWpscFhZQzBqUXpzR1hrVmt4Y1VMYWFhMXpiZjl4V3NkVEg1R3dNQWw5Yl9QQmF6QXl3b1k5bW93OHRjTlo3QkFITGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQbUM3T0Jrd3NhM2VZZDI2THdpVXAzbHVtYjg4M00zVmZ3al9lU0dNMm02YkgzZzFROThQcmN1VjJvXzRKNDRWX2VicTdxYlZTUFFzRDVPYm5PQy0wU1Q4V21zR2ZJRVNyRFllbUc5c01ZYjN4c2pQM3hZdFU4aWwwQjV0UTRDZHpiaGFWaGUxeHFCUG1aTFU5dmhZX1VrSl9PNFB3Zm9nNGVXU21qcDgtUFdMRXpXQXF2V3d6anhEeTNHdm1pTDZ0Z3JpLVBnZEZINzkycmthWG5ySDFjeEhQaXE2eTlLcXp6RXJfbmZBMHlSOW5kU1llS2hBX296ZFFlbC1PSGFmTV9aRDhtdjZFbnBJWlZCQVk5Y01fcU40bFprU3daaFZBWlFuc3A1cTloRko2a2FsZzIxLWE0VEdsTjBZaFo3clBFSnlDX0ZoWThKbER5OVdYd0o2R3BQQTEyX2tGLWNZUjcyM3M?oc=5"
+    },
+    {
+      "title": "富途擬明年初推美股24/7交易服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWlvYllDMkRKOFZuUFpXNGJzX2kwWjF2aEtWMTYzSERTMFVJemhzYVhLN0FzUk1EZWtYanViNjBWTGVRdDdwb1lHaTJPSXllWU8wM3FoTHZHU25KMm5WczNobjhyRmFORzF6aTlvUjlRUkc3ZkRUVm53SWloT0taTVBaZG9FVEVMbFE?oc=5"
     }
   ],
   "events": {
