@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-12 16:15:25",
+  "updated_at": "2026-12-13 04:25:23",
   "gas": {
-    "current_label": "12月12日 (現行油價)",
-    "current_price": "149.9",
-    "predict_label": "12月13日 (明日預測)",
-    "predict_price": "144.9",
-    "trend": "↓ 明日預測跌 5.0 ¢",
-    "trend_class": "gas-down"
+    "current_label": "12月13日 (現行油價)",
+    "current_price": "144.9",
+    "predict_label": "12月14日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "在華被押美國學者之妻：所有希望都寄託在川普身上",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQNnZkeTJVOExicnJJc3BIVHNOWTV3UDBxWnltWFVGdEpVY29PbGl6bVRzRDRjYnAwMklvWWJHYmFVZHRvQkJHTm1DTDYwNlh2aWxFbVNUOTNUa2hOWF8yRXJyTHNGNklXR3hDdmVBWmw4UkZuMHRZenRuQVRlaktBNFJEdGNlVWRPSG96V2NmbGJZSnJkU2FkVkdzMkRUdDIxQi1SblJMWHZrWDNWRGQ3bTNHUkpadEE4TmtCajNFQWQ0QUlZaTVrbUx1OTNTSEJEVWxLWXlTMFhKTkF1STV1ZmduVjJvTU5rWUM0NWxvU1ZyY05xRWhFWGdHTmdGUnhBOGp0MFhqUjF2SXJFN05NM1hTXzFkb3FTc1h3Wlk1a09IRzljYjhQUNIBqAJBVV95cUxOUWx5SWxLdVV0ZHk3dmZkZ2JyR2dNTjhobGc0aHJrTjB3MW1STUJkOEdaQU5ySG1laVVpS3JDRVNwUkpLTDFRS1h5SzdSZG5QaUpnYVp1cXNUcm1MdTN1NFZUbnpyajJ0MnREMWlsb0VOMmx3STJzdmxKWXN2YUxtM3J0dzN3YTBLU1YwNE1FY3VrSGZoUHg2b1ZVUEJRZ3ZubmVKZ19FckNiaDN3dkNieHF6aEVOY1NJejZrOEhFU2pseTdCeS1YNUs2ZjNYQTNuM3lOeDdROWc2TjB5bl9YZUNtdlVhZGJqYnZISjBORlJQUm9ncnlNSGFzUFdkNWZybXpCTDZfdE9DY2w0ajBTSHNoMjBzQ2FBa0pCNEFSRnRma3JPb1JiMw?oc=5"
+      "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11dzZqb1BuRXUwMnliSGVxdlFHNmFSNm8wYUthRU5MMVdnbE5UcTgyODNabTdCdy1wcmo5T3RRNXhXVUpzdUE2aFdLcndLMkZnc0R0WVpwanQxQmtBalp1T3JWdHZnVU3SAWxBVV95cUxOekswSGVKWXYwZjM4bGRnVjYyRmtnQTg5SkhOaExNTzJBc3IxRWxBZDZISEJuVW84cXVwMGVyTldySUF0V2hSTS1vZ2xmVWFzYnB6bERMMTR4azdjMXRyOWJvZVhLZHhQS05vbno?oc=5"
     },
     {
-      "title": "白宮官員：特朗普將於周二與習近平共進晚餐",
+      "title": "俄烏戰爭｜兩國節慶停火九天 確定交換3404名戰俘",
+      "source": "am730",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZ0FBZ0xUczNQYVlPaTB4YVFkTW1sRG5XbXZlcWZ0cjBFOU5LWW1vRGVvTXp3WEZPY2FiRGliUzBFeDNrb1RoX0xXdU82ckRORUIzYzFLVGxWQS1lTEdHemREV2E4eEdYSHVrekI5V3lYOFlILV9Jcm9XNkJ4cjhJanBIT2djdnRyT3NQYUFZQ3M2TXEtOFM5anZ2dXRUZDFYVjV4c1lYWDNkZTRxNWNTcE5VV0VtRDYySF8xSXNsT2VrTFA1WnY2TS14TWxDS1hRa3dkX0R4ZG1NSEduVWRwWUs4a2V0QWg3XzhCVUNmRlcyUXVaZVNDVkwya1Y2bVdhcXZiaWVuQTVTYkRIZ0M0VVRwbXBCTG5xaGQ5Q2Roa2VBVm5nM0s0Q245cmVfZlZUa3Rxa2QwY2lnTFVON2plTEZHNWdkT3plc0prZWVn?oc=5"
+    },
+    {
+      "title": "歐盟強化對俄制裁涉金融、軍事、運動法擴大軍援挺烏| 國際焦點| 全球",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5UlVMLThTaWFUd1MxMXBDbzRZdTRncHh6eXdXaGlsX3E3RzA2N09CWVJEeV9KbmpGZHVlN2xUWHpPU29JZTNCQzROS2FETkJT?oc=5"
+    },
+    {
+      "title": "特朗普：普京將線上參加G20峰會，澤連斯基對未受邀表達不滿",
       "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOUlAwUmpLZnlBMTJObEVnUlkwdE1QNUZJMERYYnk2R0xmWGJ1S1lFcTZjdEc0YUNucU1nZjd6R0cyZVlNdVlOTjF0Z3hlRXcyUXFPYmN3aE10UHdmOFBleHVSWEE1UmxSM1pNNzdNdHdqelFxblFIQ0tOdFlYMjlGbUppdXRUcld2V1VBSU9sLS1NUDZ5ZE5oSWFlVzdyNWpyUVZIanNCOXNhUExFUUlYcDZVNTV2TWlxV3U0NmhBVkwyT0VGWnNyTmNia2RldS0yeVlzNmJzUVBaQ3htbDhheWJtMWRVVVI4SXc0MmFVbklISzdPVU9JcEx3eE1YVE5pLWJ1SEpVSkNLeEVpanZrZXZVcE9TaG9BTWRhVEpEZkY5X0JmWWp3dGFnT0I4OHRaX1JHY1ZRcmJVQnF2ektjSG1Qa04?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPMDJDUjNLY3liS2ljb2pkREpUTzhET1VTN3pWb0R6OHNHMENHeGNBWjd0UDYyWUZwNmc3QkRvVkIxdmxQN2NGa2d0WkE4eG1iR0NRdzVpd3hrMm82X1VOcjhwaG1tT2dMTEplOS1qX1RFTWpBUVU5OFN0bWEwWmNUNFVRd3J5aEVNdkhqSV9rZ2MwY3diUV9wOEt3NmxyN2s5eEp0QXRwYVU1am1Well1RkVpcEhJRDlNQVl0SFdhaE03dE85VzFNeUpwMFVHTWVKbEFMb0NmdzRtOXRSZnJMNC0zMkxCYUozYVJQbXVsOVB5S0pzQjVlZFQzaUhRN044YUtpZ2JoUFd4MjA5LXU1cU5BdGkwX01saERVNWlfaGs0YXIyTWd3U0JsWmtScG1iNk92cTZUMDBFZVpIQkV1MXRmZHliZjBGMG9udnJpbldBLThkNVpUMmhrRnV2TUkyZTUzVmhtdTd4Ym9NdmNFQU02NmRUekprMlZ6YVVhYnNhUVB4NDlYT1lpeXl6OHVS?oc=5"
     },
     {
-      "title": "俄烏戰爭｜烏克蘭多地遇襲至少30死包括軍官 特朗普：俄烏雙方正考慮節日停火",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNZDlsQzZtZF9QSEotQThDZWYtRGo2MGxwZzM2cU5tYUpEYkRFSnM0LWhlRlFSNHEwUFJKVzdnM3VLVG9Yb3AweXZIVFE1N0pyTFkxSHZUUlZyeDkyNXBBWlJLX2k4N0lEMUwzTENaY0NkZmlseDZQRThwLUUxdExUSFktc2VwMmMwc1ZWbmsydFJid2dHaUpLN01UTjBMcS1wR3pOTm03TFl4MjZ2eWdCZGM0ZnJtdTFwem9NR0l3MG5BQlZRQmhRQnFoOVlXWDh6LXRrOTh0XzdoS2xROEhRdjRtWUExTDY2eE9kNVh3bkZjXzNaUEIyaWZkajRBTzJPYi1yVFJ1eHhvbkpwbWdZRk9HcFpoRXpQbXRUZVZwVmxKQ0JXbmNqbHViZkFSYm01a3p2dVU5M25YaEdnZnNFZ2dUX1ZkSjlvR1VwOVZhYWV2VU5sb2p2VEg0SGgxZlRHX1E?oc=5"
-    },
-    {
-      "title": "劉思慕哽咽銘記梁傑財 多名國際巨星齊悼念為仗義執言",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPVDJhZF8weTgwMXZWNDh1WHR3aUpUQTJKSTY2SHQxdDBHMXVJdE9CalpKVndlZHdPUWpGTTdLV1AyOVljTmhVQnZ0d0tJcTVpQ3J4SnFCUlM1Nm9SMGZEMXN6dzZwVW9senFUaGtZUWIwOU9kVE1HeTFBYmIwLUxPaWZYaU9BbWxFZVE2NF9nYTFLd2FyMXhYSjBVRlgzNDJGeXVRUFF3VmNMNXNnb2daZ1JhRjlUQjdaZDEwck1tbUNmWWh0MlJUV3VGbmdCXzc0c0FGOUxsSjY0anZsR0k0bkxmbURIcXFGb0hRNU5TbFM5V3BuaHpvdmJqNE5kSHFENHJPQTBuUGJIT2MyRl8yTngtNWk1bjZNaGNYVmIxVFU3NEhQd3gzcDA1ZFNpS0t6dlREZ1I4a3JfQlc0VTk0c1pUR2hjMkZocHZIYmdXcVMzeEdqMXUxWDVtenViMlUwRERjazFsNnBZcWdISXU0RGgzMGZRY1ZfNTR3?oc=5"
-    },
-    {
-      "title": "國際｜貝爾格萊德炸藥廠爆炸 最少7人喪生逾1600人受傷",
+      "title": "國際｜特朗普簽署臨時撥款法案 美政府避過假期停擺 伊朗軍費爭議未解",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPSHY0VDFYYml1XzdFSklnaW5adUJCSk9uOVRXd2RoZFNGeU1NdkpPcEZscUZOU2dxb1NJYWk0dFk5WmJxclFIZXJRQVFjbmxiX09mNjAxWUFJYlVPV0xQYlJVdTlfT1hyWkFwdUItYVJkOWFjTHcxeWNRQUhyM0FCUFFoMHBRNkFlTmRqeXNtZUlpc25JNW5sSHloVmVjYjd3bWdtQm1UQkpWSWd3MDFDZUlqSnhXalQyMjlYZEVJZ0ZIUmE3cFVCNEJHaXAzekY3TFU3U3lVb0k3bFpGb281aUxFeTRUdHo2VkJVYU1IcnZGMEdwTXpucTFaLThtdTlQbEtDTEU0U05GdzJoUHZ5RHdTai1qb3NvdU9EckY1NllZd1pXaFlSN1d2M0RaZmJmRnJaOWRxWlRuSXFHZXlXellTbEpaMkp4TzZqakdOalJ5a2FTWklGMWpDWkZ1N3NJaC13?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPQldFaFN0blMzSWJIUkpTSnc5MzhNNV8yVjRGMElHMVFZWmh5QV90YzA5d29GbDFrUVB0YmZwZTZSNmNYZU51VHBWaGRXZnZJZHQ5T3ZTS1hwMWJPSWdRYjZkNnZmRjhUN1pScEVQZEJ0REQwT0JkcVBDeDRvb0NKb3VGU1dWRnN1Z3FFSlNNSVN4UXhOUFl5SWRxSi00YVRzbjc0XzI4TnI4ZnJ5X0VuYVNLYnkxclFZLVJkVmxpbXI1VXE5RElqcEJRZkRFZEJYakU1b0ZmaE5kc0JrZ1NqT0NsWkZKUnpNWnJ0Z2dUWjZsNE1HSDc4VUk5UmJrbktWUTlLR204V194bVFQZ3ZOQmhsWGhLT2t3NjJXa1lCV0NVVFY0VWdtVWJzU2lDY254YWJ3LWNxQXFIemFobnZpdkxoRTd2ZU90d2NHb3RXd1Q0a3JIX212eXFMc2Jkcm5RdElEWlZ6VXdjc1JqbXJPemNJdG8wNFdLU2Y0VlJTdWoxRFpJWldySmZKdkRwT1Uyb2pqOU9sLXFRc0VudkpReV93bkFmTTZMdkdIZWt2SGluaWNKTzVQX3V2ZEV4ZVRPMXVhY2kyNXlvQQ?oc=5"
     },
     {
-      "title": "俄烏表態同意 新年假期停火",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRS1wWnZWWERvcGxjYjd1YkQzcDQ2TXhtb2IwUmJqQmhFbTZ6MUwydTR1UWo5anlQV2JSQXBJWk9HLXl5VzRoSjdXZ1FNV0h5YmV3TC02aHhUaFREdG1iTGxXWS1VZzc5SGxpODZrN0FXVzYxNEtDcFZub3lueUJWTlhUbFVXME1CVzVVdV9CZ3dpTWZKdmV6LVFHVVhVRW13eWkwb2VoTXN1T1RtTmlwb0U1SDlTVkpZaldvN0VIU2RaYzlKTTRRamxtZEpyci1CYUJJZ3hLZEF3eTFnZlJRRjI2aHNLQTVlR2lhdE85TENjY1Q4bU1z?oc=5"
+      "title": "梁傑財案｜美國多地遊行集會悼念梁傑財討公義 眾籌金額逾1200萬美元 (12:43) - 20261213 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQak1YUWpYQmxfaE1GM0wxbENPdm9NcGZHbjRNTGhNTEl5V1RzazJRYzk3Qjl4Tjd5Sk9zNXVIdW9OTy1XYnVWM0VYMEs1bWVzQmhLN3FZMkxqVUxGbjdOMC16ajhWbjRqN09zMVVWR2Z2a1UtTTdRZjA0Y2pIeGRsZ0hMVHZOQ0FaTkNHYVVnQ1RDU0ZUTEM1WlpHWWR6TnpDSFVsLVRTRDlOcjBiOXVvTEVIVkZXclRGaTJHZ19QSTdXbGo4NTFNOU1FOURJMWlTcU1rdW9oM0phMFdJUUN2bGN1aU5ON0NVYUpfQnZmU2YyYnFmcjFELUgtUGRET3R1MnVHU1p6OU0tVWtqM21MNzNoZnRDbk5YV0R0QkVMekoza2JGSWRJS0dEajZXUWxad2ZDSGd6Zl9sZ1JZY0NYUUJOY1FOampkSGJsRThUazBob0xUMEdYcDUzUlU2cHZTY0ExQVNCTlA4eG9zWDllZVBCODVGblJXM0RKaGFXUENpOWtuUzc1YTBUWmlvNkhJNzYtT2NrYzlsTjFVRHRFQkxWb0NiMzJFbWZ1NzhxOEZIZlExTHNodmN3bHpnaU5IbWJQVjNjellTVnY4N01Zc29EODVLNUxvRlZtXzZmc1dBNlZzRGlF?oc=5"
     },
     {
-      "title": "國際｜塞爾維亞炸藥廠猛烈爆炸 最少7死逾1300人受傷",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOX2U3eXA4WDVhbVpxejBmSU1laG1lMm90X29sMlhSX3o5ckJ6ak1iTjhpQ3dCNHo3akxMWlBzWlRlNnN4WmdjcUxJbDdPRlA3ekRDS0c1M2tfTGJlQUJ1UGpqR21HQ00wdnItbE1FWlVRV0p6bVVYSExIbjNqeWRMYThBbDlweWFqUnZucHc5VmNSbkdZbzBoQldpNjBSSXExcEFlaHFRZzdtdWR0cTBUcGxQWlh2a3RMWEtFZkgzVjJjR1BENXg4NGtMc2pfc0tyVU5Mc2xxR1FIVVBLVkw3YzV5U1FBcFBmNVEwYUVUcjBQcDYyT0ZGM3RNQ1hyckhuSXFsc2RNNEhMNXVUeTJlS01RbXVHbklfM1JHMTJsaGRBQnBwN1lxRG13ZEQySWZTMW5TTjd1eDFBOWphdFo5eHU4b0RyazFabVlIQXFZbkNLMEFIMnlR?oc=5"
+      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBla281WXlGYm16aXRTMEdPMmZ3cHE5RHQtb3JCNGtubVgxeFhjaEt2cndyMnJGZ2JmQ3BZQklZT3lRMllMZHJEY2w4R1FuVnJXU1dWQzJIREJ0SUJnS0h1N3ZXWEFXbVXSAWxBVV95cUxPY3d2SjFSSXNJalZBLWJZZWxrOFJkMDgzalE3QlIyekYtVGxtS2R6bjlxRTlHdEVUeTl0QkdSdTFBdUdrWjE5QnVYYmcwUGJFa1FHMXZCcVNyWkJ0cDg5NlpicDFSazZJRng4XzE?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "機構：美股銀行股跌入熊市，市場和經濟面臨新的風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "AI交易退潮資金重返“舊經濟”，美股價值股創2000年以來最大領先優勢",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczZnY21kSmtXRTRHXzk0dS1pVzFBUWg3RHhnempLZ2hXQW0zeF9fVHdXWHNQanRtcGdRM2w1SW1kSHE3aFYyYzdwOFFzWnVCM3AyQ3phaDh2eS1wMERPMm9lYjJVVmZ5Y0FJQ1FCb3o2SEptQWZJYW1zQlplM3p3d0lxN29uYWFDRFE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVNCVk44NXlqcXhDZm1uRWRjMlV3bng0R19oLUxpc3BJRHBQQlVtOG9XOVB5T1lJaFRLMXdyU2k1WGgtcDVhQzRYUHhIT3EtZlZ0cnRuQXFaT1Y5YjNpdFRBMHpGRDh6S3RWX05kWU5vZ0RzOUtBbEZJeDZJc0RhX1dfVjhnNThLUlE?oc=5"
     },
     {
-      "title": "英特爾公司 (INTC) 股價、新聞、報價和記錄",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xT0puNU9SSTNXTlhoRmZpX0tac25NU1hHeUs2ZEQybldFU2pMOWpLZVF0ZWl0T2UweDlvLWtVeDlYa2hYblZUbWhLS2R5TEZhNXc?oc=5"
+      "title": "$標普500指數 (.SPX.US)$",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb1gzX185cG5OWkJkbzVIZXBwZDdGOFRSZkM3TlJ1ZXVZb2JhekNYYWZUV2JYRWZLaVhCRGJYREVSVGI2OF9MWFhDMHU3VjFIUS1CNnc2NXdVQ3BlaFpnaG80bHFydzZVb192SnlTdUZCSE9iRmdYUDlpTzRVWEU2d1M2cG10QQ?oc=5"
     },
     {
-      "title": "費半反彈 台積電 ADR 漲2% 美股本周盯四數據",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sYk1fcUZBajhjblVCLXBaSWlaT1FfendYZTFqSkhxb0NLeU03TXRSQnlTNFVObGhjamlwRTlVTUhfZWhJSVZvOVRWcHpyTGVCVjNXYWNhZU4zaGM30gFiQVVfeXFMTTlUbF9YOVJNdVdOb0dqWWJYd1VKdmpYdE13UjZiSEZXVG5OR2FubWhyZm9NbDZfaVZ4cGNSTWZIb0F1cjVkWElENjdGUWpmTS1CX09ubDZKVFFRTlhYTmE0RFE?oc=5"
+      "title": "標普12月開局走弱 聖誕行情能否救市？",
+      "source": "澳門力報",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoekk0OEFINlk2SjNLTWhLN2lONktIdFhYaDcwVmhxS1NOeno0YUYtVHE4THVoelNQRE1DQTFGd0h0cklKb0V3d0ZYbzRCN1hrQ1Aw?oc=5"
     },
     {
-      "title": "Anthropic加入納斯達克100指數，CoreWeave遭剔除 作者 Investing.com - Investing.com 香港",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBueWNLZHlkSTlYR0xRUVg5aVNkS3YyLWFVZjAxMEgzVS1RU2gtMkh4a1BXUk5ybkVFZ3I2SEE5QWJ5ck9aRmZkMXhzNlUtQ0JZZl9wV2NLOFl5enF5Z3BMWG1hM3ZveUJKdWNlNW1xZlA?oc=5"
+      "title": "富邦證券美股夜盤12月14日正式開跑",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wWW1TVFo4dEg4b1ZJQ19ScmVLc2ppYVVrOHZWLXo0SG80eTFydGtiVkdxR2dkcXhBTVdXcGs5UldVOVdMM1VXRGZxRVNEN2M40gFWQVVfeXFMTnBzd21OY0dwY0FRcGF2d3hHaTBabDhvVm1vc29wVkJZdXBNTEk2YWZhZFVtdjRmQnJZa19lWUUwUE5fN1RySXJMU0NQLUtycFNSa1RheUE?oc=5"
     },
     {
-      "title": "美股進入“每日23小時交易” 時代",
-      "source": "國際日報",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTDZtNWtaN3RDd2s0N0J2U0VWMXNwOGtXWjRvc1hjZC1VMjJ2YlFMMlBhenQ4dnpUR0w3YTlRbE56ajZBcmw4cTBZOHpJYU80Tjhn?oc=5"
+      "title": "美股延長交易開跑 專家：加密貨幣跨市場配置將提升",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQWV9NejF4SE1NZGhIOFExT283RGNtc05ITHJDSlZ6ZG9TNXYxdk1ERDA5Vm1mNGltbGxGMnRkQmRNam1WY1NyVlVObWRqay1aRVFFWF9Qa0JiLVl0WWFtMjlfems4b29CcDhNWU1Wa1VsNjR6RDM0cHZOSlZaclZCZ0xFUjUxOFVtNjBtSUFGOVk5cENidUFwUDlicXNuMWVBcmV3akp5YXRxM21xZmEzVzBXLXpNV2ZDem1aVlNxQnlHOEdpODdlLUFMMFBBM0lVT3B1X01kVmJXNmx0UEhqaF93MzBtNGNIaUVMMzk1Y3ZZWDlNUFFzVmVXM1pmY3V2dUZJMHQ0Skd5R014MTZRYzJYMjRlRWMxc1YyakpyUkJlV2Y0cHJuOURhSnNtRXpWYkRscDRyZmxLa3pXRDYxVTFCX2lVVUs5NVdEaEREQ2k1MWkydHdFY3EwVjdydw?oc=5"
     },
     {
-      "title": "道指失守四萬九 石油股普遍受壓",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX0lQaUgwX1JHNy1RckZabW51WnhhamhpamVBaUloNGtPNVB2NlkySC1KZ0dCdzhlNlN5WVM2Z1RaVzRLRVJnZ1RGNDYtbXhLSjdjNGc5QnRmd3F4Mi1ESGxpSWZlT19PbEFtbWxVd3BHaXVmTHRFQl96bmx6b2xKUWdnRzFkMDk1STY1YWlQMU5kY2ZaNkczcWhxdW9nZmNscFdoMmxVT1gwejNSTW5JYkh3UU9zWThUY3F0TncwNWZOM2ljN2QyTjlLcy04NUN1NjBiTXRkSDY2dml2TWwyNU0yaVk0WHlBVUtYQWJiX3psbDFQWlBkTVBOdVllWERBNEJ3UHkycw?oc=5"
+      "title": "曜熊理財：AI融資斷裂 道指大瀉 資金回流美債美元",
+      "source": "on.cc東網",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3RRaVRyeDFSaWVYTzNNV0NIRXUyczZ6NEZkWkpTdktiTm9hbWNOZnhXQ2pGaU93clBheXZMak14dWxGbEFxN2hXbS1qSG11MDdFRHFfYWFPQkZEMjZGM1o0WlpZeG9SellldVh1ai13OW1vTUNvMjhKQmhEMC0xVlpaRDkydk9pTFpGQzc0UQ?oc=5"
     }
   ],
   "events": {
