@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-13 07:15:26",
+  "updated_at": "2026-12-13 16:15:22",
   "gas": {
     "current_label": "12月13日 (現行油價)",
     "current_price": "144.9",
     "predict_label": "12月14日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "144.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
+      "title": "美方稱越南對美工業品及農產品零關稅",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZUJLOG1UQk16NXVLX1NLemo3TGRsQ3dzNmc3ZUkxZVVtWUFpN0JxQW03VFFXNzF0UUZiRVNJb0xFWVY3N05ZQ3BMcE52dWdjMzJ5emtnbEw0c1RIS3pwblI5LUJNUkppdU9qSEdtR0tkU0QtVFpiT2VJTi1sU0NVWktKTVN3b3RNVkhkTTdoQUp2TkRRdS1kelZQckhPSUpYWFEzZFVtWHQ3ZVlvdWhBT1d0bVpRb2thS0dLbFYzZEk4YmF0OWFVdWRzbVV2RTUxY2kzNkFZNWY3WlpuMTBLSGNEeEF1QnZ3SWQxUUhRVXVzeERuMlJWX2JrU2NKUUQ1TG9OU2hTZmpLLTVMZVJPclZmREFqMXJuRWpFTGxWb2x1UHNwR0hrX0p1VFRoNHZRU3R2YXo0RUxjdEZn?oc=5"
+    },
+    {
+      "title": "6天辦曼哈頓集會 沒大台創奇蹟 - 20261214 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQb2V2ZnhXUnZQVHlYS3haVzlrV0J0dXMyMi0zeFA1ZHYwbC1GT2RKTzFzMWpVMkV5anNrQ3VJNFlEbVBwYXgtelEyQmlBampQeGJRbDYyeTNXZ0Ixb1RSR2hLb2NIYmZuM0FsRXVUWUFSWmoxVTJJVWhyejFmTkIwOVhXTGhlQjVhaktwMW9mSjRSeFdvVWZRSzJscDM4SEVENkFoWDQxd0dieWJQQVp4OXNKNU0taURuN2FWdE53YXpHVjluRlFuSUMxZkwwcHFlYUY2RUN4MVp2SC1vckc3cWx3V0plaThKVC1oMFoxMWx1QUx6bmNJVTQ3RWFEUnpYeGtiOXhQeHZYRFBMZjdIVWgwRWw3dXBUOHZ0YnJrOWhscEZSX3Z5SW1Ga0hydw?oc=5"
+    },
+    {
+      "title": "伊朗最高領袖拒宗教權威頭銜惹揣測 - 20261214 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQT0V4aURVQ2VoUG95djRsdk5URXZ4ZmtfR1R6eWluS21rX0l1cTBISDRITkNHRU1SQi1zLVVlYjlyRFQ2c2FiWnlacXg2NXM4T2tmbDFMYzFNMHQ5bW54NU1FdHVmWFdEc3BpQUR1UnkxMEVxMVAyR0ZtdThOMThBOXJycnE5UHRvU1hHTENzcGwxNUxPdnZqRkZkd1ZtX2tfQjljMHJNUG9BMjhuTVJXQ3Fqb2s1Y0lHajFmQVZFUGRDN2hMVVBla29jVXkzeWZzd2RyTmExanZ0RXVkaTRPMWt0TXJyazJpb2p6dUdWeVY2cnJKSFc5OFQ1TFptaWZudWxHM2w4dG5pS0N1cTFYZGoxd1RVRGYwYUpKNllCRVIxVlM3bEw1TWZvbjR0REItcUE1ZVhpZjExZVpWalVIQ250bkdPZHEyOHIzbWZFcw?oc=5"
+    },
+    {
+      "title": "慢性蕁麻疹國際新指引 / 鄭志文 - 20261214 - 作家專欄",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMHV1NzllWjdSaXVKT3I1bno2UG84QXFCdUVHdkFYdmx6THRSczZFbURpVnRaWFRrbHA5dEpjWW1aemc2azVLcnIxMGVCd0FhQWptQUlJa2NTWXhxTkNHa3NlX2wxLUhCWVlGV3A5QUN1dzRRcE5ndzhtM2N4N1NTN3VaMWVGaHJ6ZGFaWDhSUkdhXy16ZFRGOU50RWt3bERkU2hZMHdmNk1tNVZlVE5YYlNiMFg5LW15TWtSd2VWVEo0SUdoWHV6cHBLMkI5X19vbVk4NjVGdTV5c1lTcWFRSHZPRlR2S19tSnlBM0FwNHhkZnYtUGhvNlFSNmFwT3ZaTlllR1V2eTQxQ2xyYU8zdWZPM3E1WTJKSFFXWGhVVQ?oc=5"
+    },
+    {
+      "title": "IATA料全球空運放緩明年或升3.1% AI產品帶動增長仍面對貿策電商貨流改變挑戰- 20261214 - 報章內容",
+      "source": "明報財經網",
+      "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOYUxST2RtT1FHVDVkWWt5NU1zRGZkQVBBQk9tWGY2SWFYR1JYenVLZWlZUWozTExBYXp5ZXIxSnVBYnZqeHlHZGN0SHJWNXR2a0hmdkg3dWRaRGFWYWNrLTVhSktpY0JzeEJUS2NzOURRTmt1RTlXR0pPOEhjbGdHYmllN1BoYXdwcklwaEtocjl1dlJ4bm9lMG9KWmUxWkRNM1RYZzNwRFprNkowNlc3enkzdXVUVTcxdmdna0g5bzR6UWdqRzZoWVZ4Nzd6VU5XMHZFemZFSE94UW9pQ0xNQUUzNzBnOUlaMWpVZEk4NExabVRqdlFIN0NvZ3hOb1ctYVhyOFk3MUxGa1J5Tk1FVHVoUk9OdmNLV01MUGN4a0g3SlF1b2JGUi04TFIzNGs4eXdHU3dpV2RIMEo1M1JUdjFDa1I2UkNZenk1bXBjcE16ZHYyZzJBNEUwVnY2V2pKSWRac1d1TjJtaDUxT0RBYVJ3ZHJwX3lSejVFLWlXZ3RfVlQxdzViUEVVWlZjNVptZGtNclZtWmMzQXNfMHRXck5CNWFUcDU5dW51TC1DQWNEbVFCSFQyNGllTWVxMHpQWDVNMGdVbENSdEtNSjRLenpiWDBaV2Jncmp0ODdrQ09iV3NOcmc?oc=5"
+    },
+    {
+      "title": "國際｜Armani 15%股權或年底前易手 估值上看10億歐元",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQeE1yZlIzRHZFamtsX1lnTXBnX1RzTGg1bE8waHdacGlQS2ZTNXAtNEcybHhnSnhNd1NzQjhlQURTaGNEd28xVk40UnhqeW9yc2dxQ0tnX29vOFlodVFtc0txeWZhVno2NFFQcl85dUE5MXhYUEFaZzJ6UHM1V2FIZG5PZHVYdmdFRVlOU3Myc09RZjZya3Bfb19OczFGbGU0WXdQUnF5WVJwbU1lanNiX0ZYRGZwcVo1eGNhTHJIYVVLMkgzTEdocjRlYU1aTGpVT0Q3dmpCZWhrRmg2N1hBODJmX1NRTGNmWkpUOF9hSzN2LTlIcVljNnJxRWltWGZBYlA5ZWpTWnVaTHMxcTNHbE1mQU1YYjNPWFdmVXZHM1ppb2xMb2w1UEE0VUZqeVhUN2h2aURtWUlaSE5N?oc=5"
+    },
+    {
       "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11dzZqb1BuRXUwMnliSGVxdlFHNmFSNm8wYUthRU5MMVdnbE5UcTgyODNabTdCdy1wcmo5T3RRNXhXVUpzdUE2aFdLcndLMkZnc0R0WVpwanQxQmtBalp1T3JWdHZnVU3SAWxBVV95cUxOekswSGVKWXYwZjM4bGRnVjYyRmtnQTg5SkhOaExNTzJBc3IxRWxBZDZISEJuVW84cXVwMGVyTldySUF0V2hSTS1vZ2xmVWFzYnB6bERMMTR4azdjMXRyOWJvZVhLZHhQS05vbno?oc=5"
-    },
-    {
-      "title": "G20峰會：川普将設晚宴歡迎習近平來訪",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2w1YTZNREV6Z0RBSG9ld3cycVdrUHRwOEZqeWxoTGMyc3BESmhrV0V5c1ZxdGNxS25MZFlQWUs0eEtKT0hsN0l3Q29wUi1sVWU5V3A4NFdBcDhLTTI0TDB0R09HSEpFQkozM0x3VHNBTmJ2ZmJnSUlXa3ZPd2VhQXl5TG9GbDctQ3JvangwZzU3eVhzVE9qS211VS12MXlLRHJZMHlIZFIyazFFTWg1YUVFWUlrRUx5VlAyaWg5M1VtLWk0cWVGOHBEandqa1VsTTVCUmFsLVhSR0d5Yy1uRmlIa9IB4wFBVV95cUxPemQzOVZjdklIT0VVSUxaVzRXWXZpNEdxVnV5R3RXLVRpdVdQQ0QyeGlVVHZNRzBvVVRfOFZreHJDN0lhZ0RQTkI2NkdaN3kyVFlUb2huanVRcE1sOUtWMlJSU2lFX3ZtOS02QjJxZnRZeFM0ZjlCcXkzZ3ZoSFVIczJiRFpnQXhJdGE4S25ERG82emFpYk9MTHFoNzh4MHBFYjA2RElqekNVSlJOR0ZXTVZBaXB1RW1wQXpVNGNsdk5yS1picE1ZT2ZrUTBrZW5QNE1HdmNXc0tqX3Q3WWVzVzJfZw?oc=5"
-    },
-    {
-      "title": "中國約談通用汽車等美國車企 反對美國限制中國網聯汽車",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxQNGJDVXA1ai1tUnhqN0FqVF96T0FhVms2Q2FlVnBmNTNxWXlmN2s0Y2puMEVZa09pRWxhdG45LUxvdFpBR01Xdmp2VlB3Y3l2QndxUHlZN0ZpNlZzT001V3ZtWTlLTEM2NGlaNzF6cGpEbzBLSGRJU1R2Nk9JVzYyb3NXcXZHMHRCZVdjZ0N3N3p2UVZqWHNrcC1UWHl6OXI0LXp1MUZSSkR6LXZmTGt3ZTJKZFZaSE9OUzJuMjl5WW5ROE9WTXl5T2hCU0I5czJ5el9jdWVlTG9NR3B3N3pTNnlkTGxfRHUwY3FHWG90OUJVTHljVE16SEVOZW12dUJkUV9tRUdiSDI2Nks5LUtCS3hPaDdCRVpBdFd6bWI4ZFJwY0h5b2doMS1pN1JDZDZNNkdCMnE1cmlMRXlPWUNEVlZXQlpkbFh5cFVaZW1sZU1Ccl95YzFoaC1SNVh4UHdaSjY2cVpab2tzejNkVk9rYl81U1kyV1FKLWFUOVEzbGtoQnU2ZnVLYkROdUc?oc=5"
-    },
-    {
-      "title": "美國逾百城市遊行集會悼念梁傑財討公義 CNN：梁傑財兒子現身父遇襲地鐵站附近 (14:00) - 20261213 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOLXB3emtFVjFrNy1jVUYwdk1UWkk1T0NZbTdKWWpkZXVxZjkwSU5CblhfemNKeGNVMnM1UFJLVHFmMkJEcVJQYzY5VE5FTzZFTHhyNjhVd3gwREg0T18zQzZ6ZDBQQ2ltanZnU2p4YmhjQkwyVUg5Z29kNExsNHIxZTlwTjJxVnBTX1JmUVVOaV9JN3M4ckdmQmhPZTIyMS0zdHM3a2Y1SHdJZWZ6QWZ6YU94OWh4ckRnalZCVHo2UHlQVV90MTZ1VE1MZVZPeFYwNXBwNnpFVXZHNXgwYjZmclhMbkZkdW40ZURKN3ZFa0YwNUxKd3lfZ01QaENSbkgxSWd5YXN4QnFxeUdPakNmNHZhVHZSR1VucUJWY2VqcjFpdF8wT3VMdnhjX2V5M1V2YlV3REJfQkxkUEl0M25XMGRUajZMWlhDRHp4amZrUVc5WFZWUzk3TFhaMHhhWk9UaXJRVlpTNE5fTTQ3aW5UeHdTMVJsLU1hTHhMM2s5ZndKbndNUVlhQVNmQ0ZRZnh1OUsxWHZGOU9wVzZva0dLTWhzVHNMc3pXVnkzbmlJRXJsbUVrNVVJQndoZ09RbjVhQW5EdUhwOXNySmk3ZENMdGNyNXhpVXhkdmJSWEY3LWs1VVJydDF0ZnV4NTN3ZWtxSzBsUWRQcHhRR2dUOTFIQ3hrVHh0bm9nSTZWRVBZSXF5RnBQdVJjVk90RGJBUUZsNVE?oc=5"
-    },
-    {
-      "title": "前白宮AI沙皇炮轟Anthropic：已“俘獲”華盛頓，試圖通過監管打壓競爭對手及開源AI生態",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamNTcFNiQkJPM213U2NNd2pSV05yMWRlQ1NXZ1NFRlJiRGRxZ3VVZHBUYkdQdk9fdmxRR0xNQnF6U3hUOHZyc0hJN1Y2MllZLU1xMkxNY0tsM21KMkdGVGtlOHdWd2p3b2lHS2dVWHppU1V6dHc3UkhKUmVxQVh4ZVNPNWVQZ0Q0YkE?oc=5"
-    },
-    {
-      "title": "快訊：高市將與歐盟執委會主席等會談",
-      "source": "共同網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rd000MGJPb0dNMlN2VmtuMFJJTWd3eVZzR0VTVlZjVHN6RmtrSjdFWTEzMlBtNm9oeVVpRDZ5NTVkdW9BYjd0ZTQ2aTJBamN4TjZvcmU5YWo?oc=5"
-    },
-    {
-      "title": "美國德州政府「不信美元」5億掃金條 首以自身名義持實物",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOR1FMVUNnZDhGUENraHctbHhLYjM0a0t1T1NFTlA0QUtCZE9xbDZYU3pzaEdvT0pwZDBhWDdYemo1SHQxRVUwTFVLVDBleG9KUDE4Q1F4YXJxQWpTbU5PTmRkRDQ3RE1RaU1GeDZYU2xkT1VmeURkYnJpaXFfZWdvMEtMaWpoMkdfOVB0V1FUc2o1T3VQUDRONTBySkg0NEh5RHNyMWROV085cGZUZi05ZTZKcF9iRWZDemt2NkZ3WDk4dy1tcVVodlJTSkVEVEVOVWpFeXpXMXRVbHIxYk43QXNza01IdEZzNl9UZ3M3X0pmMENqTkViTi0zN2g5Qk9LdndNaVR3LVN4ZXJfNl9EREN6M29wek1BamhqT3VSS3NKelprdHNqajg0RzJqb3NVU2JpTGNxdEFmVkpMT29VYzBteTZ5eGM1bkJHYTBjckt1MkpvOHZfQ0V4OWNBS1U3M1RWbmNCUDJ3bktnZW9DQWhvT2JHQQ?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "Snowflake股價2026年有望大幅跑贏標普500 但2027年還值得買嗎？答案或出乎意料",
+      "title": "美股｜美股觀望11月PPI 甲骨文美光本周接力放榜",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPbzY0OGQtWVlkT2dqWGZjMjNWTGdxNU1wNnA2cU5iVXNzZGpfYTM3OTF5dzdNVTVuaXRjbGh3SlR4UlJybmlWbFJBOVo2Zm1JaVczR0VtSFA2VGdSbVhVNzVreHg4T1dXd3JmOVdyOExoV2VQTUotTHJudDhXVGRQb24tYllhVkx3MmlnMUs5cWRaX3c2cDVTMFRTc2tTci1zRW1qWElCMVc2MzNYeHN5ZlVYdVRWX201WEg0VFc1bG14VUY4VzNQajYyeWh6elBPNkplSU1TMzViQjhoUDkwUXkzQ1dyZU5rRUdpOV9sWGx0ZTNlMTdvVjdJemJkdENGcmVTOVZpMUFjSi1PdW03M2V4N3RxUkdOODV6M3BqZXBsTTFYYWR0bXlIMHFYTlhRa0hUalZVaE5SSTFGQlpNZHAyWUt5SWFUYnljQ3NyUmVlcmszNldMZlRLYy1HOHJjUGZ4ZXgxV1NJOVdwUFdvbW1ONVA1Z3dXNkY1MGdHRjlXX0tUOFFGZl8zdFhqSGxkdWtGMFJtVUdCLWN6WWdwOGdnRG11Mlk?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQb214MFRtbVV6VjVzSVA0YjI3ZU1sbFlpQm5ycTJiNUQ0Z0dQS3pIU29sOHVWQTBkWEdRWnlQU2t4aUxyVDdvajVkV2diMDVNeDlPUlJWbmFWTjJXV1FldUZYc294eWZjenhuaW9Bd1JkZWVxaUdJNFlVYnVUVXNUa3pmZ1FLeWxIdktrYl80MWNYRU9EeVdRcXI5cktCN2ZmdnU2MFRIeUxnZDIyS1k2U0I2eFpzMjBNWUROOXlNT1FtUGp0em8yM3Z5SVFsNUd3ZjZFYlBSY1dhWEd5dE5yVlZVVWhmZEdrZFhvSkVtaFZOU04tX0s1SGZpcHJtTko5ZFd2cDVRamtvdVlxTmJlVWxDNHZ3bW1jUWdNVnZuUFdVb3REVzFZTEpaUkF4QUs5Y2VZQWo1X1NKYmVCLU5B?oc=5"
     },
     {
-      "title": "【美股盤前1211】美股還會跌嗎？FOMC升息後該怎麼辦？｜豐雲學堂 2026 年 12 月",
-      "source": "永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOY2dpYUJscnM4TUJpQy03dnZWcjBjWFdrQlJkOFJrUHNfbG9rcDJEc0M0TXZPTEV5UE9LTnN1bWxCZVBtTGVNS25XZkpScXFja0REVkpVRjAycTlpTVdkUi1NVmpRR2dUMEZsQnpuZHJYbVM0SkRqUFpwX3ZMdWF4NDFlY0NPTFZ6cU9CenlQU3VBY3o2NFY4SGc4eFNDQmd2WVBQU2hpWjE4a0VfTlFNQ29ITDc4cnhJR19OZEhuZXdPQVU1RjRFT2FfMUhhNkZTUTl5QVVtb1ppTmFqLTVvbGpWOXVCQnhWM2x0UnVfVzlQZ2ZpZ1RvZk9hS2gwa2hNWnBrTDM4aGFlNXljNzhrc09reUVLdDdGcFNWZEhsTFpVRkI0WldHdXdob3BDTDA2N19HM2NnYklxaC03dFAwVm14VFRUSVo2UzFGUW0yUUZfWHJ5WkVKaXVJRk1mWjNT?oc=5"
+      "title": "美股三層恐慌 撈底時刻未至",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbUpKcHBURVZKS19RWjU3Nkthd0J5WV9CcEd1VHlJd0FOTnYwOHZEcG1qM2g2cUtoYmw5QXNWNU9TS21pblBFS0ZxbVpzUmtTUUxYUkNwSjZCOG45cFpyY3pGQTZXWWlvWHFPY05RUTFDVzZJYlR4MmgzVi03cWVFQnZBQVBhVDI5WW5XXzVkYmxtYlJsN2JEcEpZdjhQcDIzSVFvNW9BRDNQWGRoR3ZkcHdSUG83eFVYX0Z1TGx1MEEwc2Y1eFRXcHRoY3pHLXpVakdvbV94WVgxb3U5ZFR4T2wyRklhTlBOTUx2bHVOUERhLVJqekFzaENVbw?oc=5"
     },
     {
-      "title": "近兩年首次，美債2年期和5年期收益率曲線重新倒掛！",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2RvZjRwcENtTmdwTE14RXE4c3BwSFVCa2N2amMzdklYWnU0Z2h4NXhScnNZRWFyTHRXR2U0QXp2ZWx1bEtTS0cyaDJQSElOcTZoSXBTUHhQNGxxNkRjYk9xU3pQZDRLby1WNDhQSWhidEppbTRQbm5mT20welVKLVdmY0ZYRElGZUVWcVNtZjhmM0pIazYwRFgzMjVmOW5wcnlIUk16LUZnaEk?oc=5"
-    },
-    {
-      "title": "富國銀行料美股拋售未完 標指站上「這」水平才有望反彈",
-      "source": "on.cc東網",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUhxQXJoMDdHd3lvY2haS0pKOC1ZdUdXMENCM3hsS1pPSVNIV1BiWjBqU2h0MUJFQ1ctVUdBeU54WUhzZkpKUXVwVVJrcEdvTTNqSWR6OUN2anBtMGZCWFpUdk5DMnpvN3hrMWpzTFRRdWJJU0h2aFVzMW93azdIM1ZzLXNIYXN6MHp6ek1aNA?oc=5"
-    },
-    {
-      "title": "美股｜納指年度改組 通用汽車與Anthropic入圍 CoreWeave遭剔出",
-      "source": "Fortune Insight",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcFdvaldzckZPbGV3Z2ctMkUtZzVIWV80RmEwbjJOeV95eFBzWHZqeTJuRGh1VDZhLXRKNWRqYkJiM3ZSdUgxdTExYWRZcWRFNWJiOUl2TlhKU3VQYXA3V1JHX0tvRVVYOEl6QnEySUNiUl90TWRvRGNvUHBZOGZQdXdIelVHbm5qblBTUHE2SS05d3hGRHM5T0laVF9SdmdnSWZyVU1SMVBZejljZWNKTm5aYk5pSEVwYzUwNHhPVWxKZXpVeVNmQkJTVWhET2MtQWxyZmVOUjBWeGVMOFpnbFp2d3lsYUZXYlBFQTVDUURNcUtGenE1VEdNRTFzWFQ2cDg5NVl0ckVKM0E2bWV5V0xsdFVOcUU0d01YTHZTVXc0RFNEM3dpbEIzamlxMnBGZDFQblNkTWtzMVdhQ0xsR0plSWppb056Ql9YQlVBNWd3aGtnRTlPenJsOWJGMUFZZmc?oc=5"
-    },
-    {
-      "title": "美銀點名九大藍籌股：若美國經濟硬着陸將成最佳做空標的，目前遠未到抄底時刻",
+      "title": "美國開放401(k)投資比特幣！買盤何時到位？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3NnM2dhLTA3aGVtb3JtTVJVZElYRVhZNUtvTHZpODUyUzV0QmZGMWxqd2U4RUMxbGh4M1pqZHB5Tzk3bjVLaXh6WmY3MHg3NlNaazVGV3dUbmlCTERNSmJyUXFweXU0bTVEOUwyTGxqSjVudWloMHo4a2dCa2dFTUtWTUpYeUx2SVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXRCVk11a0VtZHlxcWNxb3hERDZEdW5TbHE5MDR0eXZxM0VjTmhKTGNNOHNMaDhOWEFlR0hrOExETDF5X29pdjdXLWlOd0hRT3AxbmFWSHdiazYySDYzbWdHSy1VcGw0YS1oQ2p4b0dZNEJfeG1IUUFaQm5rX0MyQXBJSmNFQVAx?oc=5"
+    },
+    {
+      "title": "歐英日料加息 美光業績考驗科技股",
+      "source": "東方日報",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPOGl0c2dLeDNEMmxWc1l1VlpSelFUUlZ3Vmg0bzFTTzRBVlFhTkVrVHNLMmVWYkkyUkI0aUpGaUlaWExXclh5Nkw3TnBwd0QyLVAxbXhJT0hybE42RUlsSWM3T2Z6YjJMQTV1ZUN5S3N3bVZXTktENXVaWS1HbTRnTHYyTDhoT2syMk1iQTFndDdoeXlWY3JmRFh5YlVvSUpwZzJPRjJRUDIxbDE0N01teEhsTTJBUXl3NUJzYmNDeEFaM2V6VnlpSkl2Z3NhZmwxeWNzZlZqTU94ZDJDX3M2WG1WWTRacE9EckRtRXowb1FnMkRvbEdDUk9xcWQzejROaDREMmEzc2RsZkwtN0xLMV9VM040di1NVG9hOTNyd29IU2g1TEo2SUxUakQ4MmtLMlNSRUMyWElNZVpNajg0NEJR?oc=5"
+    },
+    {
+      "title": "比特幣的安全隱患引發華爾街代幣化股票的疑問",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjNyUnpsWjZBcUJOUGFjN18xaVE4MVlFQm93amgwSUZNSlBLLTJ4elF1bnVzLUJSN21PZldPX1BtaXQ1c3JkR2xkMWhXVUs4WjhaVVAwTDhwY3BxOWVuNjhTZTZCekdZbGJLU193cG9NNXJZT29HWEtRaG9wRjhPc3N1QUx4dlVJaUVvM0M3OFl1OG9feXNuMHU3LTNLMGZTdDVRSHlRZTFfNFU?oc=5"
+    },
+    {
+      "title": "中國信託證美股交易 三亮點",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GemZ1dEVxNFFFbGpFaENDRXd5QXVqSGVybVRCU1lZVEdTamdWUUlhWThxTXc3QkgyYVJDTjJoQy1XeXl5QmF0dElDSF9LS3pfUXI2cXdR0gFWQVVfeXFMT0Z6ZnV0RXE0UUVsakVoQ0NFd3lBdWpIZXJtVEJTWVlUR1NqZ1ZRSWFZOHFNdzdCSDJhUkNOMmhDLVd5eXlCYXR0SUNIX0tLel9RcjZxd1E?oc=5"
     }
   ],
   "events": {
