@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-14 07:15:22",
+  "updated_at": "2026-12-14 16:15:29",
   "gas": {
     "current_label": "12月14日 (現行油價)",
     "current_price": "144.9",
     "predict_label": "12月15日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "144.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HZzFFV3k0WlBrS0hjUU42VEtFYzh1UnFfZmd5clVfaUE3ckF0NFdWeUcwSkNaRUNONEtBdTR3ano5RVpxdkpzcEtjd0o1LUFxTnhfR1VRTndNNHNWeVRuNU5DTF9tRU3SAWxBVV95cUxQR3NLTDI0aGZtc2kxVWRzWlJGQUw0WUpEeVdmZnQ2OTF1bmRIVG9iWlVWS2JCaFl1ZDRkTVZpLVpnRi1hd3MzNkFMUjhDZnhGMWFQTVZTOGVfZEw0T1FxR0puM1hDQkMwRjZvczk?oc=5"
-    },
-    {
-      "title": "歐洲呼籲中歐貿易平衡、德國希望結束俄烏戰爭、習近平告誡多元化不等於去中國化",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxOYWtVdUpZR3ZfLWhqN3dEQ2FUSWVQRUdvVndudlNHbWR2RUhQLXhPZWpNNXFCcGRnaFE4VTNLVmVxQW1UdUV0cVpCeFN5b1hWdXpETmlST05rZHhwTVRyWEJMSG9XbUEyS3VMNU5yc211NURfQ3lxZlY0S281dy1OY2tzeGMwcmhpWmEzR0kyWjlYRDVPaW9GWTVlTURMZEdVSGlzT3Bmbmd3amJOQ3FZdUxYLVRaVFpqbmVwRmZtVmUwVTNqeUlIS0duYVU0cVAxMWNmOFRzbVJmcFhjTkdxT3BYWkpxVWdHQmhFdHJfYU96RHhUY3VLdUdTTlNkVW1wREdYNkVUZXZUNm45SFdxdjBCWFdkd2FoNi12QV9NckVsTzVobFNBeVNvbElzbnBBdnN0X3JzZjliX2xZTkgtYTBnQkppdnRPQ0NEa1V4RFRycko2TFpJMVFzemM0Ry0tLVl3YUFiVkZ6THA1WHk4Y2ltQmNPd19TRmtTbmtoY1bSAYADQVVfeXFMTkFBaG1OZ196eGF1VFA0QWRqNU1VZTlNeFEySzhFSGlaaFdFOXU3OFBrdkJBS2JSQnY5a3Bram1Db3dGdFlVTFVuUmJtdG82c0IzNnJJOFZ0cUN4VzQtcWJzUUY4elM0RFVpOHI3Sm5PRDlNc0h3TDhtUmViSWltNTJ6WmhhTmpWTmRhM0NQU3VDNVplX0F1R01JcUxjNlRsd3hjdXRkMkdNZW5OX0VBR01rUmUyWElkOThYcFFTZWdQRkp6ZTdQU1BPcDhETFpYQTdseWNIMnVJckZMMER1a0RJUnc0UGlCaHBUdW90RXYyc3dzenA1YUlRbnJ6REFnbDItSy1UcDM4REZSaEFVdWdzUXRHS2JRcF9zMmlUODR0aWY3Nk93NS1FbE1RMlJzek1wZHJZT0V4ZWE2NkRsOHRISTl3cS14N3NrZmduWFpnZnhpT1oxUTdWLTBrSERqWFk2TmYxYS1DNVJQWXdsTUM0VmM5SXQtTkU5QUVpc2FT?oc=5"
-    },
-    {
-      "title": "Meta旗下應用程式與AI服務全球大當機 原因尚不清楚",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQR2lQNkVLeTRxWjhMbmp4aUtFYlZ0bW94dTl2Nkg4cnUydWdfVl9EZ0s0OFFXTHJaWWszT3NaT0lzNWY4c0RvNWJMRlcyaWV2aEczZ0FQTW5qZU03czEwRFRNRDUxOHhyQXVMSklESWZTbU5VVEVtREVpRktNOF9EdkxGWlpNU2psVktBclo1dTBUSVdEREFaLWVmT21OcnRRUVZnOGNwcDhXQUh5MldSdjdpa2dkUDdYNmxRcl92SzIxVF8tamxpaVNKUEZVWm1abndDelEzbzJaQVpZeWFzZWQ4NHBaM2JSRHlvUEVQR2tzQmtkd3hMdmJUUWNhNGlRVmhOZExiZU1JWkxmT1RYRmpTMk5QZjl0NmkwMl9VWlpSSHNJQU5veGpoMzByV1ZjcC1yWk9OVEZQOS1wQlVEZW9PVnJwa19YVTFpcXZ6ZUQzaW8tdzQ4?oc=5"
-    },
-    {
-      "title": "金管局及國際商會明簽雙邊協議 在港設全球貿易融資樞紐",
+      "title": "美國保護主義高漲 全球化暗渡陳倉",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPaDhxcXdybWltRzczVHlwX2NzaXY1cnJyNmJQU29Ld2FTNE96bVNGeEs3Z0tYYjFsTDZra1UwdC1mSmxWbmZONEN4UmFLWWlBeW9WdjV3a2ZRLUdkZE9XbExNS1l4RUY0SjRGc0EtVkpaMlBYQ1JGWWpTbzdFUXRzUTJLdVJNRGZfdldrZWZVNW5BTmh5cEZBaWItWHhJYjgwZHdPWG1VQkdUeVRHUFlXeE9wNU5hTGFMNVRkR3VvTnNpSkpDeEEybC1MTFlpV3dvVlNEUzgzbkdCb29kUUFjcE1JbzVTaU5mclVoY0staGpoVXdXRkk5TEg3a1NXTGxTQ19tZnFZWGZiRTdoYnZyZzdLY0FBdTI0SERTMlhyNEFtV1B1R1UzXzc2VS1KYWhXNG4zWEZZRjd0a1ZyUGVleUxmeWsyLWVUR1VjTnVLVkt6U2RxTWRzRW9xR0JsMmRsQjJ2eDBfaVo5ekROdnVrclF2TzFTVGlvc1U1YXRDX09fNVMzZEg5M05rVHNZOWJxd004ZXJlWQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQU19GVmhMQmd5bWhTa1hQX29ZT2tYSDhsUDRXbnFwMm43Ui13U29EajJTNXczVVZ4b3Zxd0p6OUpqOEFjUGxMbDV1OGs3dlZzQ1YxWDRyYmcybnlwX0l0VnNid003RG5Pb2RWOENtOEFBZlhTYmpNVUNfYnJ6dkVuSThrQmlDLTJ1NTJCUmc4RF9oNU1ETkEyd3hSRFZqUnBGcGpSMi04c3A5blhWZ3F6VVhJZ09kamFTZXpUWklMQnl2UWVrNEdIQXBQX3h1UGpXb1dGcXBqeTVjWDlHVlZqcndhOEdzV0tER1dNNFRjTjZObU1MODNmZzNhU3YyNzZBdENEWkJXT05wOW5DNlpfVmIzRGY0VVFLdlUweUVjSQ?oc=5"
     },
     {
-      "title": "川普憑什麼撤換Fed理事？白宮聽證前夕曝司法部目前未偵辦庫克房貸案",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNejJPcnJfb1cwVXZQLUtzcTJWX1NaNC13RHIzanVQeVRmRTRmN0R6SkpxR2RScGsxMXNqeWtPTDZkNTNRUU1TOTVld1B0Y29lUl9OV2Jud3BtcFBvMVFPOFhiQTc5SFoxT3JjYkpCVnpnaGVKcjZqQVM0cnJ0bDdYTFRjMmxnNWZ2?oc=5"
+      "title": "歐盟貿易委員指習近平提“貿易不平衡”是重要政治信號",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOem5XWHpyUnNTLWFBZzBGajc3NmR1cXU1MnB6ZFRsdGdPRUczaXN3QjdDRVB6RkxrQmpJVlZnOE00VHUwMmJIY0Nla1VaU2NmNUcxXzRicEFuU0FpbTJnNkpTcEpCdlNfczdVRFdIcXNXbVp1SnNpRnZjZ2p5UGlZWG5fV1V4b3lyZ1NQX3owNUNkcXRxblB2WUxoRThNNW90OW9mNnFmbnd6V1lZbk56dkd0YjYwNm5ISHNDLW9IbkpOcjhtUEE0UVliN3JVdzNFeDBvbFpaX3A4ekFrclJ2QnJ3N0xGQURuUVZlSFBZTjByMkhGRDNBTnZPSHVYR0NSVzhycXJrbVNvbXE5YjBzd3QtREoyU0Fka3N3WjlOdmdKYlRJM3VveHRRU0lsYmdtdXUwZEpPUmV2UkpVeW1Fd2REeWtMelBXWGhUY282RjVpX1p4bFBNUFRpZWRXSzVHNjVJWXN6N3gxdkVNSWMwcmZmMzlEUQ?oc=5"
     },
     {
-      "title": "港大副校長岑浩璋教授獲選為美國國家發明家科學院院士",
-      "source": "The University of Hong Kong (HKU)",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3pidHdQbkw4QXV0dXRSSDBBZmYwS3JIOXc2Nk8xd1RuSWdvd005QkRUZVU3dG1XVnFrTW1sd0RLWXVTX2NobGpzclkzbFJlUFE0U0N2TzR6cWZYekpHMDFUY3p3UlB0MkNJd3lfNm9OZ05pM19VVDJtUUU3TmNsR1JOZ05OSzBtNjM1NjJ4dFNQeEVmSTNiVUxpVzY3bVdpTFZzaU9oaTRLdF9xYjlvUHJKUjZ0YktqOTR4M1lQSGUyNG1CUHVfckpnZWZXTThLOTRR?oc=5"
+      "title": "法輪功團體神韻藝術團遭美國執法部門搜查 無人被捕",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13Qk1JbHFkemd0d3Z4eVFVdkVvcWxSSGgyblV4Yk8tbmZjZlJRUi0zMjlGc3NreV85bVVGSFRFcUEweHl5YlBJbGFTcFAtMVBoT2U3WnJWT0pMS0NvMDdkM3dObklaSHfSAWxBVV95cUxOZTFSc2hGaUphazFwa0E1NDd4S2JXc2RpeFZUX2FRV0F2bmdNU3k5eW83ODh2QUlMc0pHSFpJZWlsNngwaFhYNE9MNXZ6SkhpcWNyNWdkTmxYOHMySGxDbzZDMzFleEM3R0ZJbU8?oc=5"
     },
     {
-      "title": "AI泡沫破裂、台海戰爭、網路攻擊等：2027年全球經濟八大風險",
+      "title": "國際｜科技股領漲環球股市 三大央行本周議息成焦點",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQWGZqSGZ5TnN2QS1FamlyV2FFTlBUNlRoUTVMa3J1MlczOV9rdEt3NjU4Zzh4R0U1RjQxV1JlN01NdnNTME5YaUdzTThmakwwdTdmQ1FzS0o1RFZLVW1jdkd6YWhfYXZvOGxjei1Kbmw1S0hMTDJPRzEzb2hBRmd2RElsV3JKQlNpWHV1aTZCSDJwU0UyeGE2TFM1T0xmdlBNT0FGQldlZzFORFBobExoc0ZmeEdhbk9fT05fRm1EcWxnMjRTMEJKUm80b3ExQzJ1TU5YYVlUN0xPX3lFblFkWVR3STBFb3p3RE5HZTZpTWdvTzBKRWRiTzlsWkFXTy1iOGxLSFFEUDFwb3M0RWlkeVJxb1c3RHlFdDdFazFnSmxqN0R6eUxtOVdYTEdrcVZzd09fLXNyU2FQSUhtQXRRdGlRVjZ0ZkZvVWZVcElzSUZCQmJQNjdoM3lDa1RCOWVoWUdXTHhZTmU1dGlTdGE4TzJLR1RlLWl4Y0NSZ2l3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNY0h0dUFlTzZ4VWFISjEtbDJ2UkZTRDkzemFtOGNEVUhuYS00ekdxQVFEM0NhcVlsOVRaYjYwSGFJa19BU1hNRUtrNFYyWTJmT2hqUnFBTThoRWtyTE9hM0RyWXlJYnZKdVhrQjZuZ1BqX3JLaUYyd2J4T1Q1TlBUbVNPZS1jdXFyM3RSLXNrbktkdkNNRXMyajMycjFwOHNqdnhBblZVeGttOFNDV25KRThWRFRBRmFGQk5hNWpvdldCRklFZVZqMnJFdkd5SUp2ZWltY0NaVk55X08zck9FOHg1Q3JlN3IyQTFfTndEbWctRmVXS3hjbjBvNS1DYVVqYjJtNE5sTV83OUU5OUJSUjB1V0RWVGEtM0ZzN00xNWRaUkx3eW14NTBGTWF5Um9XVkx1MnVqbU1XVXZrYlVFYU9uOC1hSjRNMVVqV0ZmRTVfT0IwMV9QRlpWRDE5T2FwY0xNcF9UQ1M?oc=5"
+    },
+    {
+      "title": "法國世界報 - 美國：紐約地鐵兇殺案再次引發關於青少年司法制度辯論",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxOdkZ5RGYweG1jSExYVGZSZXdaZkVsdnVyZldMYWtKS0RHYzA5amlGV1BlSTVfNVlNU2VEX2luaEQtRU9KUUdSRDdrVGdmZml6U2JBSzIzUE14YVZRZ2JBWmFIYjU3RTRmckRoVDRwQ1l1OG5GM3c1UXNNR29pQ0xjME5UeU9aemxrLTAyZVpONTJLZG1TVkN3aXFyUFNuZ2Y5QlRLWGtpSnFKdFNSWXBQTDM3TzJTMUJwQlJPRTlRLWJ4WGFEbENEZlBlbnlERTZuMFYxR0ZrSE5CLWhKdFJoVzdPc1J0SDl0bWk0M0JBYmJycmRTSDBoLVU0RlhJUTk1QzZJTTFranRZTkV4RlptWmtPRG1MdVd3cmlPeEV5cDFEUnB1angyVDgxLVRUUXZYX25XYXBzN3ozVHdDQnhHYkdsNEtoT3JnU0Jnc2FfVU1GdmhmV2Itb0taTFZVcWQtRnU1V3hjSzdPNzU0Q2x2QzdMTnpWSmR1OEczTlM0NVY2eEg0SWdmbEpON3Nkc2lDdFdFbHltRUxraFVJMW52XzctdUZqVlRKTTZLdlFHajFtNmpzNzV6MEQ0TV84VnZJRHVESS13eFRJM3BVNEp5U2cta3FkQQ?oc=5"
+    },
+    {
+      "title": "彭博示警明年全球經濟8風險 當心AI泡沫破裂",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwYjJaRkEyTUM4SmhEUlNwbFFHNnVXNzk5eThEWHFFSW91b0JRcHBFeWZlZHllVklWZWJQTW02TmJYY2ExTVRhUVZ5TnpXVWhz0gFWQVVfeXFMTU5kWWlZMXhDUEZuem1ha3hYN0xFWE1PWXpmcVhsZ092Q2JzSktxVmFhSWVmajFMTFpXRjlXN3ZGMzRiX2t3RUZuY09PdzRncUI4ekN0Q0E?oc=5"
+    },
+    {
+      "title": "越南將把對美國工業品的關稅降至零 美國貿易代表稱",
+      "source": "pathofdemocracy.hk",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQTEFxMWV5NW1fMmtOQUJPazdfQ1JvZkJEZ1NfRHlodTUxLWhZTE4yMjBYVUFrWFkyYURuTUplTk44cFduQmV5S3dQWGhiOFpIVW93c2pNaWgteDgydmNnMENxekdlSDNwNXZvcWpidGc2SHU0blpCSVZTLUlCYXJ6S0RRSWF4dFdXNER3bGlTdG41bVRPZzQ3aVhQVlJBUHNZd3F2cFhtVExLVTFZWEFoRlpDMGdMMnJXT3lYU3VpSXROYi1xdnN6MVVGbHh1SnJTN0RvVkJpbGVpYS1iaDZ1MVV4c3EtbnhTRUs3b2xCUjBqUThVeHI1c19sdll6dHZNREQwNmtPMmtSQVIzODdSNUpaTzJpc095Y3E1WWtDOERWankwLTNnNkZKY0pLWGJBQ0JYMDR5bFUxdXZ6UDB0UEtQQk1Vb1ZpakZN?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股異動丨甲骨文盤前漲近3% 即將發佈財報美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "Wedbush稱美光科技面臨記憶體晶片價格下跌美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGh3bVcycmM2blRvRnZtUGhOY0ZSbWVKVGhjTklhaW8wV3FBbzJJUzFJb2JjenZHSDBGZlh3MHp3LVJoOFJHLUZQLTJtUTZkNXBmMUtJdHhUaUFKNVFfblNVT1dvMERlcnU5UjFxLUZOU3RNMnVtdDgyZ0hMZ0hjMk4zOU5pTmltLVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkR6MDFZTWRXT0E2cEhpYzRyOXA5Vnl2VFl4NWoyTk1TM2s1dXdfQVI0c0h0UkRrOTN6SEZzcG1nUkFUaC1abWVzei1URjRTXy1NSEVyN0hPSWlDZG16TFVNUnB6bUVna2tucVhxVEJITGNBbVhteVBlVGJobDg5S2Z4b0ZiRlpZcE0w?oc=5"
     },
     {
-      "title": "美股走勢丨大摩料未來數月迎來復甦 建議逢低承接",
+      "title": "美股2026年歷經跌宕起伏 哪些華爾街預測高手憑靈活應變脫穎而出",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOajdkdEpEc0t6dlZleHdMUU1mbWxHb2RiSVJCZVhMOVRkUjNudGxiSnRkS1NhZkNxT014YXhGNVF3aTF0cGpCdVFJR1g4S1dYUDl1eVFuOERpMWpPYldSZWdybnl6ZmZYdE5sdGdSS0pWUXhiR29OQ25qNjY5bnl6bDNZOVd2Ykw4TUVuZDVjTTJlUzdYTFM1Y2NYOWFiZXZUeGNwendtckdkZTlvQUR6WXNkUm12RHh4bHUxT2ktQ0NOMjRac1ZpOWViQk5GMWxCWWlnZVh3VFNlYUIwbEdnaktZOVRKaXY3bG93NUh6TTUySW5XTUx2RXlqcktSQ1VMN2ozbUVPcjJYQTh1bkJWdXpIUktfWlp3R09XSlJXRFI5TWRKeVRLZDRhM2U1QU5fSi1YbTFjdmphNk1sT0dTR21Fa2JTVzlqM0ZrVndzXzBqd1Vra0lySmttbURoS1BncW1Ea0tZZW9ud1liVnQyZ0NfN2ZnZGRqSlR3VWkwWVJYS0p5Z2xPUVk5TjNtMUFiLWtHR2Fhb3hXRmVhcDEtb1NGT01oTHhE?oc=5"
+    },
+    {
+      "title": "2027年第一季美股股市摘要",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOYTRyZzNud1hCQndzdE1IbG1ldXl2YU5hZ1NjaTR5eEtKckdVZTdPemdNSWU4Rm5sQ3hSWWd3Si1Hdk5nbEhPQzh0NE02TGtEVkp4UHp4ZXdFSDFOVGVmSUtDbFVPN2tVN0FwVk5idmt5blR5R3lqX1J1dHJ5anM5Nlk1LW5NWnNRb2RNcTRabWhQcTZJT19fRm9SRUxUUWZndGl3Z09iS3Awa01JLW4xbWJoQjl3OWxiQ1VvWFRESEtiN3M4OWlob1Q3OUxkSjJyU1hNdnNzYy1IRnZaOFdKMlBRMGJDUzYxNWZEN3U2c1p6VWdRUkFYaXFMS21JSzlWUjAyX0pkcVoxWmUwSC1CSUk2VklOcmNMTTR5VHUwSktGNTRaQkZwaEJEd1cyVFhIdm5UNnA3VkRHM2ljM2J5eXdRcU5MQW51Q21vczNacGVsa1FXcUFzVXdpYlZ6Z2dKTmlSQzVvNjJvVFg1ZGU5V0g3OG1XcWh4cFE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUklxY1c0QlVVM05QZTN2Y0FsUUhPdkdkUS1BMVpqdEpHM2JDSFl0OG1QLXZjVC12SnRxODQ0ZllJTFd0cW11NG1WZW0xa0Q4MkdiUldOSjRlSG04WFM5ZVhUWDhSa1NtcHFfcy0wY0s5MzNhU0gtN09TOW9DTkJyWHY3UVlXSU9udEN2aG5pNjQxYk1BSjdWYlNuRmNfMDNKWm5OaFkzel9XbEI0VDB2Vlc0ejM3ZHEteWdwSHp5WjRrbXdkSmVub3hONnAyT3pUUC1Z?oc=5"
     },
     {
-      "title": "華爾街擔憂美股要想真正反彈 還需經歷更多痛苦",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUUNWWDhyVVJISi15TXBFYkRTVlFrSi1CZWpkR0lVbU1aMWRIdU5HSTFuLXc3VDFkdTJvYmVsOU1ITi1qZDV0U1poN09udGtUdkdKSUozTEpaNmc1VUhLSHRhYnpQMWtUNng3WDBhMVZwYWNNM2NSN3R6SGEtczV2bVo2VUQzRXd1bmJlbElzUy04c1JJWmdBR2FpQWRQM3RwQWpNQXF1ME5fMHNkd0tZcVpaaTlkNTRTaS0wd1lBUEJ4dnhxdThONEZ5RE1xNlpsWkRXa292RmJSVTVESnJENlpqc3M3ZGlrcWtIcEFaRklLUUk0LTNuMlRkODJFbmk2ZTgtLXlsbEF3VTJjeDZCbmhoSW5BRzhkc1hvY1l6cndMSFBYWEtnZUNkc2RQOGdtU05SYnVEemJTcXZJN2xYOUFteHNaemJ3czNwUnU4VzA3ZGRaaHg2ZHNtRQ?oc=5"
+      "title": "美股｜道指早段靠穩 納指升逾1% Tesla飆半成",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZUFULUpmS2FNdENNWUQ4aHFkc2Jrei1nTGQ1cHBsNlJPMDJXLUtmWnA2VTBVUTYzd0pQa2JHdHNkWFo3X09iYWVzNE9NMjdUazgyNmdWZXVlX3lPd1g3enRMOVh6cjAwc1pSbzhUSmE4aUF2RFE3SGVlNlBOOHVfWmZ4ckJ2WFlqb2ViczdvdHhyT2ppUFdmR2VBSEViTHlJLXpweWhOQkh1Y19tdmRkeWxBemMwaVp1SGhkWk9iWDBVZlg4Z0E3dTN6RXAzT3Eyc3NVMlBpQjUydl9DbFJfbUpiekt1WDVuNGJIYVVXRWdWQXg5WEJFUnNubmF0YXYzeDFsYy1fQWNXSDAxQXliaHplSlFIWVlxYnY3Z2wzZE1ER2tra3ROb3ZlZ0EzcEdHZEE1ZkJR?oc=5"
     },
     {
-      "title": "美股異動丨通用汽車盤前漲2.5%，納入納斯達克100指數，小摩估算百億美金買盤支撐",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnlkRW51NXp5ME9zSjBrTmZMWXljVm15bi1kRGRxMnN4c2ZvanotZzBRUF9hZVBLMFpxbkdKR2p6SWNWQVRyZmhPZERoTThSNURaUTBVTUEtTmcxekZCaWZDX28zNlg4ZnFMdkpFb3g2aEw4emhmY3NLaTJrbXI2UGI3UEQ2NnVHUmc?oc=5"
+      "title": "聯儲局官員：當前美國經濟足夠強勁 未來或需進一步加息數次",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iUl81V1RBTFJBTDUtY3d2RThWRTBvY2cwT2lYam5sdFBSbGFBdnM5MVdxODRibTBHNUJHWnMzcUxkR0xOZVpfSmt4ejRwWDZFYkJPemdBb1FoMldDaU42SWVEX2FBQV9PcTFEMHM2OA?oc=5"
     },
     {
-      "title": "華爾街投銀唱多Anthropic聲音增強 研究限制解除後買入評級紛至沓來",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOVDVibDJRYXBuTzZZM2Z2S05iRlpTQ1pVOXRtMVcxd3dmUmJ6VlFMZFBWM2czUktpdlQ1TUtiSHVUVWpnVmE3QTJQaTJWdEp6TFR3eUdmZExFNHlqWnZ0YkpMZkUzdkRpb3BBVmlxVjZySkw5ZkhYakFwaEFXLVFoWnNxYm9jd0Njb0U1RVRyOElROUNZa0NLa1Mzc1pRWW41dGpSNVhhQ3JfSHdxZVdsVThsTEc1aWdLSGhqUlpEWTlxWFY2aktKZXg0TFpDckxoZnY4MVV2cXBJczZERG5xNWRHdlY0bE82U241TWdZZGhqZGFONExybkhKbC1iZjNXQ1VoWVZrOW8wT1VBOS1oTVhuRU1IX0g3RHdzX3JLX3NIZ1o1WC1mcUxlMkkxVHRidnZMdy05SEFwNG5KRnNGRUpJSEY1UGk2RGwwSmV6c2h4eE1lb05mRFZVZGlrRm1kY3g0eGJ4ZXJRTTNjMWZtNWktdkhNb09qTnV2QWtOT2NIV2RfMWJ5djFBRmN6OTI1UDJGYXVESjJPOUlBRWIydHlfYw?oc=5"
-    },
-    {
-      "title": "亞馬遜將擴大在新加坡的數據中心容量美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT2NoTDh3ZnpRTFBEbVVrTEVWcTFvWDFGbGE5aF8wQ0JRSjZjbDVVNnQwWmxBVXdHLVRTYWh0T2I5bnBzUUJFSlpEU0VwZTRIWXJqZTVFYTJZR1QwQ0tXWHlaQ0xVZDdPRWdaRkE1UEpxdExZU0pxWGxzMERfNEJhV0hMVkUxMndxd3c?oc=5"
+      "title": "Anthropic創新高 華爾街大合奏 花旗料明年燒錢640億美元",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSU5CSFJtd1NOMGZsYU1yVW5QS1lOZWJfOElCcG9fb1llV2V3RTVDck9wY1ctdjB2VllCeU5wQmlkbGpnS2c1Rkd4ekE1YkxiVURlcjdHQWN6RGUyaE5GNW9PSndsZ2d2dlpsTmNNN2VEaWg4WlU0X3RLRkZ4QmFrTHdMS3luMFpHbk9FYTJTZGplVHJPYW9kUExaTl9fbkVnVVNFc0R2RzFIZmVqNnRlcEwtUkp5MVF5N1U4elNiZ1h2eDNnSnlzMGdDLTNwNGJoclFqYldjRlNSVUhrYVlobFY4SU13TEJrVUs4elFLS0lxcVAzV2wtbnhVaVJmbTRybHJJTUJSZTdyX1hRMjNkVGF0UHd4YTBkOTFQd1VuLXVfRC1OdGNQRzd5N0FJM3k4aFBSbVI4LS13Q2NEaGJ4Wk5IdzA3aVNUMEtTMW5tdVVsRWM?oc=5"
     }
   ],
   "events": {
