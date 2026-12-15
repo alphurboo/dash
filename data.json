@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-15 07:15:25",
+  "updated_at": "2026-12-15 10:54:53",
   "gas": {
     "current_label": "12月15日 (現行油價)",
     "current_price": "144.9",
     "predict_label": "12月16日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "144.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
+    {
+      "title": "俄烏戰事近五年來雙方最大規模交換戰俘",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORjEwNHRfVGozLU0zdzdJS3ZFMWh3WWdUckRLSkRrb0JKdHY3cGwwNzhZWU5ob285X2d2eW1qZHJTR1Y0ejJETkFNREs2cE53bjVhb1dPSW1tQUlTSTZDTnJSY1oyZkRxOWtvbGlOUm12MDQ0WnJkTU53dm0yeDdvNXdia3Zpa01Yc3hEcDdRa1kxcU9uOHRsZGVhRUNkcGRRVlVQZndvR0pKa3hhbDlYUzlnWHN5YlRIeEExdnk2TGRyZmtOWWRiazlGRWpKVzY5S19hRnZZS0tvZll0bmxPRkVWdzBrOVRJYnBXRmhqMkZ2c0drcEhEWHAtT0gzR2VXWGRGMzBVYWgya2otMVFUZk1WX05ESFQteWkzbldiVQ?oc=5"
+    },
+    {
+      "title": "全球最具影響力女性榜單前三在邁阿密同框",
+      "source": "共同網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RYTlCaEZPRUt5bV91SzRPQ3p6cGNEa19Za0Jmcm5GVVRzWHlnUjRYSHBhbzZES0plZFVZcTM5RGFfd1hVd2MtZUlqT0luSjhSd1Z6QmdyaFc?oc=5"
+    },
+    {
+      "title": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNWFF2SUxySkVIUXgxVTBGcmtvREtZVWd6VEJZS1ZzWG1HclBDaEIyclM2SnVIWVd5NUJoT051TjJvZV9SaWpENGxjdm1iNkZVdjRjNVdRLTJ4dUpNR3B1VjdvTnVVR0ZQU1ZsdmVWSzlSQXJ3LWdyQ0c0RndVM2JybUtWZ1pnc3VjcjJtcFdzREU3TEU0VWZqdlp5ZXlGa2h4QVFIbnFrOUdWSTZNb3hEWjBIQlJZd0FFV3g3X21CaF9meDdDOFpqZlhHR1h2VGZDdGFtYkpZNVViT3d6TFkyQkd4eVdqLVVsZmhxX2l0alN2TFpjVWpocjJ3WnZLeTBFeV9sbE0tLXdHVFhRbF8wcnU2UUZkanFhMTdCTVNIWkxDTEx3cFRpTEoydXpOYU1EOHVBeU51c2JYdU1RUlRKWXg3d1Z1ZEEzR0xCbXZn?oc=5"
+    },
+    {
+      "title": "法國報紙摘要 - G20中國對歐盟態度忽冷忽熱！習近平告訴馬克龍：在這個“關鍵時刻”做出“正確的選擇”",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxNZS1EdVRxc3dCY3lTTXhpU0t6M21CSUhjam13UzRxcENrUEh5UW8wZWhBOW5WcDF6UGlGWmt4c0J3bkEyWU1zR0Zoa24xZHZDMGY1UEJIcEhMcmVtRDdiNFRpT0ZWNVF6RG0xVWZORTRxLTlrQzFNS2lvZTFFMklGaTF5SThtUnJZSlFXQ3VQM0Z2RGdBbkxfUVNjNnFVN1ZrcnNLdmtUQXFMRUw1cjUzSnB2OFhKai1zcU16OVVwYzE3NW5yMlV6LWEwQS1iVmlJV2xnWm5pdHZnNXZ1RG1LRWdqUkl4N2l2WWt0VHItNW9aOXJUNzBTbnlzVEh1VWlNWUNDU29kWVYybC1YYVRIRTVreW1qamV1SHdpX2VCeGNVbVdfMjJaeDNhLVg1cGN0VVhkNGVkazU0Z2huU1FPT0dvUW4zZXhJX1FHOTNQcEZJTHppdFZ1NWxuMDB6R1ZZU1RqSTJCNzVHN3RVc0F1TS11bENza3l2YW44MmhrbUZ4MmY5cXlWTkFNMkIzVVl5UXNPUWVxVG9VTS00VU5RdGJPR3VKN1A4VzNIS1ZoQW1SZnJtVHI2Qm1YYXdMcEJGMWd6V1dNeEYtX1FQZkdWbl9rVzZDWWRRekVuNjU3cHB6YXllamJTRlFlT2FXN2dlcXFRQ05FbGhxNTdlUmRYTWljc205ZnBBeHZlaDVMNnprdVF2WkJhY3p1c2NrX1VmUm5UVjh4RWRvbHozdUREMll5Mmk4LVVPdW5DNHZBYnFQUW15dXJiV0JXS2h1V0NqTHJjdFBpdw?oc=5"
+    },
     {
       "title": "摩根大通警告能源進口依賴成歐洲最大地緣政治軟肋 事關AI及國防投資",
       "source": "Yahoo 財經",
       "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPOVI4Z1NxT0JOUzRPR3NKVjdlakFlY2VIMFhOOXNDMlY1NmtyZUVNenFzbHZXSXliN3BuSV9neUpoVWtNMENmbUZPdlFqYzFLOUIzUW9SXzNCemR1NVNvSFpncVZlZzRwNlNaUEFSRFlteThnUUk4US1RV1JIR0ZBZHF5dndzRnFXdE9QTFR2Z1hvOWdOdUFvM2V0blBsQlV1d0V0ODVVdDFVS1JaYlNhT0VIbVVLTjMwOWs4bGtGcDRaZllmMFBzMGl2RHh2VEZ6WU94aVhqcFIyM1BMTTRfYnlXYlE0eUxxY09mT3Y5WG5yNUZzNW9pMG9ZVV9lalRRWFZQX1V5dUhaTlFwaFVKX3BfUVVrQ2tvdkswWk0xMUN6YlYzcFg2SXZjTWVOOVpERnJCV2NDdWRVdjhOS24ySGRWejdBUXd3Wm1lZzZMd0VNeTRaSW1aREpUSWlJNUpwWUxlbmxsbkhkSFAxUjNfWXlTUEotV01vWjY2bEhtT2JURnFjeDMySHRtOHhFdkJmcGRsdWZfeDVDeEUwNjJPMmJ5cnhqM3ZHNXBEdC1fYlBwT1A5a1BSQzF3ZmhhdFYtUVdrTWozVFc5dw?oc=5"
     },
     {
-      "title": "美國與越南簽署貿易協議 涉及190億美元企業協議",
+      "title": "美國11月生產物價指數升幅少過預期",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNb3BkU25hUzJLRlVUcWxrUTFKZ25WQ09LQmdTSUhmU191a0FRMC14UDIxWndpNjJfd1BEME4zMXdGSHFuaE9kNzNVdVFQTERNWHdDSWFBT2VqZF9XVU9SRFNLQjZjVnhiMHJPdWJ4Qzh5UDZna2ZjYjFFRm1CSzNUdi1neHRwamJETUhPTkN6SFlaNk5YazNUMkZRd0QtUkZYbnZHeTZTVUxhVzJDMmkzLUMyb1Jid2M2UktscHNFSUh4cU1STF80Q3BnZWtaZW81d0hSQ0NPLWVNR0xfOGZYMEp5dWVHcWpiN2EzN3VpeGtqUWxRekQ1QTRHX245UQ?oc=5"
+    },
+    {
+      "title": "美國11月PPI按年為5.7%，低於前值的6.3%。預測值為5.9%。美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtU1VaZV9FaWtzMGVBZHNTSkZ4Z1pqZl8wMDBENnVacU1fbC13SVFkWXVPekt0ZFhEMGFjR0lnRC1la0dGRzZXQnFCNHNQeHZrMHEwUkxpMDVYYVVUbTZQUXVEeFBSUUduUC12Q3ZJUDA?oc=5"
-    },
-    {
-      "title": "國際特赦組織：大規模拘禁雖已結束，新疆少數民族仍遭系統性迫害與酷刑，中國繼續犯下反人類罪",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQU3BGYWJ5cl9vTW5BSDFxVXMxRFF5WU5ITmVnN2pnOHZ1dnZrQU1ET1l6N1JoSlMtRmFxYjFrYndTUWpSMkJYQkdVQVdTRDlXeF9xU1RwbzdtaUM1alRaLXF4Nmc2Rll6QjJEWVRfa1htNWxVTWhRQmdqWV9RUmxwa0o2UExkbDFTUTlOUlUxX2NmOGh2Vm96elgwbnROVmRHRXZLMElhNFVvV1N2WFZjQ2tXZVNsTFRHRmFBN244S3NlZjJSaDF4RmkyeWd4Q3dJNGtRV0RLekVQb1hibkxNc0dhNmRRRldwVXFuc19EUzN1R2U0UWFRVmxsbWRBWjAzUnR6T2JzZzhaUHlPVTJIOXI5OHpYUUdzTV9oc29rWGlYZ2FHZkpxVlk4RzlRQ0xtZWZj0gGzAkFVX3lxTE5raU1SZXR0OXRwLUdnRThxOUw0UE1SeldYUWl2Ym9Xc215X1k0SXM1MGF5cDllNWV4VWZIY2htSEJLUzNUcGs4SjZDUXF5MC1tblB6MUJicmhuTk84WjhmRzhmVFU3TjJGejlSTENwTHlia0o3cllnaDlwM3NWbGJTVVFIZ2szbFZ6OWp5RFhrSHZDRW9RbXktLVY0TkZFN2tIQlB5SnJmT1JlSktNaGpyeEtrSDY5SVNJYWFSZlRzM2pwMDhWY0s4b2NhWi1JUklfTC1sdHlpaHFlR2R4YmFWNk1DaXdseFZMOUFfLXk5SnlnUWlkOHVXS1g4RVRxbVg3YWVLR1FoTHJIOWYtT3ppUEtOTk5kdV9Cazl0UHctTWZMRE9vU1FWVDBIb00xTjJrOFk?oc=5"
-    },
-    {
-      "title": "特斯拉獲批在歐盟全面推出輔助駕駛系統",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRzdmWHRTeEZ1elFVaklCV3V5dk5lQTVwcHZSSkYxdnd0T0NDa2FRWllBZElQUzJVeldXQ2x0RHRiQzFvZmxVcGpVR1lZcWJiN3ZobnBUT3o4aERyc05oR1QyYW9Zc1JKSmpnMzZiWG1jU2JqX09NQ1dsUnVxTGtnUUx6ci1TcGNoeGMtMmpZM0xJMWM5cUlZdHNYeFdDZkpI?oc=5"
-    },
-    {
-      "title": "全球首架空地互聯版C919客機入列東航(00670)財經新聞Financial News",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbm5ReEdkakVBYnRmeGxCbzNBeWVNVXRDNDA3UUhYQXF0dDVRS3N3bFloT0FtcEIxdkc4OTBNZmFja0xiNlVGTldMdDhyTE9zUlZvaUVYR2RVWTFoc09Xd2pLbktQYWVESFg1aE85NmQtSmJsdHMxRW9OcjRMUjhtMjdIeFZZT3Ni?oc=5"
-    },
-    {
-      "title": "金管局與國際商會在港成立「全球貿易融資中心」 總部以外首設同類旗艦平台",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOUGlwSmg4bnRfLXk3LU1GLVhTcjV2YXBVVW9aNEEtQUpIZll1ZjBndTNMODE5cTNoSU5IZjZvdkx0YXFyTU5yOUlNdlRJVU1VblVUWXpUSUhQTVpMX2RDQzdlOE5MMHFoM25fRzJWczVSUVltTFlWbnc3NlB5NjFWdm1XYm95RW9UUEdzYVBmOE5Eb0MwcGxjbWtjZ2Q0RldUajNuWERGNnJzUFluaTh2aTdYSlRONTU1N2ZTZ1FVb2hadlREakdWUDMyRF9FTk5KZ2EtcHVUcEVlLUx3R1ZzTlZaQzB0cnY1dFg3MU1hdGhRU0VPNkgxRngwZU9oWmE5MjdCc0Q2RGZJVHctNXJNZzRYQm9qUGtZVElnbTFYbnZCLWM5TXprWWVmZEdrVGJUcHdPdzNCZ2xHRWNGdUQ4RVp0bjkyTXBmeE1Zek9ENHFLU3RoQWhISlZMODJfczE4bjE5YjNtaGpnN01zZ1FEc2xJai1Wam9ZSGZZVU1BYll2b1BadEpXVDBBZ1ZyLUw0c2FUZlpleFlfa2IyUy1VWktuUzVpZUdfZXU5QUZBdHFvRURBRy1PWHJRRW9FUlUtSExDTzhfSzVydEdkY0ZiLXZ3Z1dMaTFOLVFtZy1GNDVVeFE?oc=5"
-    },
-    {
-      "title": "美國PPI數據公布前，金價反彈向3700美元靠攏",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0lER3JVMExYTGFmTkRGdmxPM1hMa0V1QUk5dU0zLTRzUENEWmhheGNUM0Y2NHgwdlBFdVZod1c2RzYtVlM3N0xWMk1Kb3RxTVh6b1BFUklkMWEyT2dGeXBMUllTWkJjTlU2d1JadnFhRXVwMzZLeDJKTXhSYmNRMXllUURXREdDbDItUndwYWI5ZUd0WU9BSXBKb0FFNGZQbU1ObVU1aDhqWmN5ZzhCSjFZWTQ1Sm5tOGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXNDUVh4cE5RNUdTaDdwRnlvTmJFdi1KQ2xieGQtS2pUTWdsM3lDakkya2pBQ2J5MFdrTFpUWndNR0ZuRjZ0V1Y5eU55NFMtUFZhcEhJSFhyWTF3UTYyV2lRSUU0SGxXdGNzRGx6ckt1Q2xtcmdGTWJxZHQ0TFY3Y3J6WDBMOWMtbHJV?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "黃仁勛持續面臨審查英偉達股價劇烈震盪美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXFrSWlXLTl0RzItblo0SlBETFd0eWZ1Y3FFQmNHUVIwTWZ2T0hIZ2lfbU1OcHpsdlNnSHRRcC16TlNWdnBKcFkzVHN0UHFOQ0JBQ2prdTN4b0xIQUN5ZkxtS1lqQXRVSjFUTmJ2UXN1MXdVOEdiYk9BUFFpemJOVjJTdVVrRElQQnc?oc=5"
-    },
-    {
-      "title": "標普：確認小米的長期主體信用評級“BBB”，展望從正面調整至穩定",
+      "title": "美股三大指数集体下跌，道指日内跌幅达1.05%",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42d2hZNndSMUlSejFPMmVYRG96eU1YeDRjVkpmVEdpWExuLU5tU3dXWXNiLUt4dV9hNWwzbk5fSUEzRXE0VTNJSjNXaGlrUWdqR2lhMkRPRkRSUUhleWxMNFFfQVNlRGxQaEE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HN0hwd0FIckQxeUpCZF9UcVFHZlpQdXNKcXFhTWpWWC04a3VHcFY0SU1sUDUyM3E0SjVSUDdxaG1VWE55N1pJOGJuaS1Zam1VejdPTWVuRWxDbFdJdUV3cV90UE9UUQ?oc=5"
     },
     {
-      "title": "【美股攻略】|美股攻略 |湯麗鴻 |譚凱韻 |26-12-15",
-      "source": "華富財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xV2M1aVlhX1NpMVJJbHc2V2FvdVNIdWFzTDBXV01ZeUxIaGVxYVZ4Y05pRnpMeVJxMnhsM3BuXzFsNFVsb3VtVXJaV3dOaWJHZHcwZ0VWeXFzbDF5SHVR?oc=5"
-    },
-    {
-      "title": "談談美股走勢",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUkhiaFMtX2JBOWdNRVZVanU3ZmRULUNEeGJTUVRWWkRESmxXLXVpZkVneUo0VkthLW5CM2NwRUptZ0MteTVOMlJrZWVHQUpocndPUHVzaHdpRGNFaWhrWmtZZU9mWUJvbmVpODVmS3FacEx1dGM4X0pxQ2tTMmxTOExBbHVDU29vVEFzOG9NSlNIM2hLZGpDQw?oc=5"
-    },
-    {
-      "title": "富瑞下調明年底標普500指數目標至8,200點仍看好美股前景美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "富國銀行轉多美股：標普500在7000點買入、7500點賣出美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2tJT1dyNVNEel9FS0J0bDRHVjRydzMwTkFNdXJoc2d5M0Z2U09zX3JnbERVb0I2czhCZHd0elV4WjM0NkU4cjNiZ19tOGpEdVdieUgzYThUNjBlLUVHVVNVZ1BDaEIwZDlRcnJwWG5VQXNIUDFyeG9XeUhseGxnRE1sOVZEOElsenZR?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVJjOC00bGp3REFPc2Z5bEJzNWxmelYtQmdLZEI3Tm9mOWVGQVFvSG0tSkVaRUVmekVJa05TUm5DWFFBUElBTlZwb0VRUzNGQTViZ2E3c2FTQVh5bF9MQldYczE4TE9Ed0tTQWg4WG5BZHQ4LXFvNFBWa1lNN3pfdHVnRWtvVHcxTnc?oc=5"
     },
     {
-      "title": "美股異動丨特斯拉盤前漲超2% 歐盟據稱已投票批准輔助駕駛系統",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEp6TGN6Yzkta3FKZ0c0S1RWZm9mNkRtcmFLaTRXaGlCV1NjRTlSb21Ud0RxbElRV0YwaDB0ZzhDUHltWmlDWktzcFJTYXhscklObURDcFRIZlRpdXJOV2hLUnZUZjBycEZWdXdTVzVoblJfWjhkZXBNWWdqQmJKcUZ0M0NUSmRqS25PUkJ0UUZvd0ZPX29zSHVWMkxkVFN6?oc=5"
+      "title": "美股轉勢向下 道指跌近1% 標指跌穿7000點",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOTI0M0hicTVRd25nZGlNSXNHd2czUWtFWDVuYjlseXlUZDN2S0tCSUNhTHczeEFJQ3BiT0Fod19HZTdDa094YzdGU3FIWFY2M1BFcE05Zkc5b3cwWlpWOW5DTW9RNDhZalN0SVBQTQ?oc=5"
+    },
+    {
+      "title": "美股｜道指早段靠穩 納指現升逾百點 甲骨文飆逾7%",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQQ2hIMkRGOTNFTU9oMndFOHdwYzNwU0I4TVI5MW9uY00ybXk3emdLV2lvRGdZX0JXWHdTUlhUcHEtSkdGdWNZX1l2eVlIemJtUUxJdXpnZElvQzZMOWV0Wk5mWjMxbmVKWUZSWTVBQ1BMa3JfQzRuRGkzZlZhLS1fdXJSdzc4c1hPc2Q5ZDhiM3hJYnBnVUd0Z3RydEt2c3p1U0ppVUdjaUxDR3VRVWdFN1VRaGtKQVdnc25WTUxQZ3dOUXI2MmR3M0hhUGdUcEJlbENURjlzVm4yc3dIZTJvbWI2c3p0M1VCaUJ1Mk1ZdVk1bElxN09JOERTQ1dpNGVGSkNZbEdRcmJCUkg2MHAxV0J3cXFmczczY0dVSm4zT3ZYMVlmR0toTmV6TmZueUJuT3VRTFd1akt2NXdxQlgteEdER0dNamtVeEVBR0JvVHBzRVJWOWxFNml5cFBnVmdxcTFtZ0xVbHJQeUU?oc=5"
+    },
+    {
+      "title": "美股走勢丨加息壓力未消除 道指跌逾200點",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZ3I3Rll4endmVDdJdVNxeVp5Tm45dU9qbmEzXzljZThveDRHRUNNOVFJNzVtWjhHeVAzWk5pSXZybjZTWUpXczJ2U0JtNW8yX3B2T1RHV0RmbnFjc1A1RUVZb2gtWUJyR2IxSEJrSFM4M1djZUNwZ1NnaXU4V2hhM3BnRHZIUFJ2S1NoY1EtcGpyaTYzOVdiVDROTnMxT1ZIcG5EMnlUbHFqRTdMdmkyc1hMMGNXNWxneloyWWZYaG5KUEZxQzAxWlZQeXZXcGI2ZklHNlRqbHVYYUNlRmYxYkxsSnFIV1I3Qm9MNE9UeXBZdEFtQy1ubTlVNjlQRlVOcHphbVhiWktsc0ZiSVJoMGdfRGxTWjNhU01mN0U4MER1TXo0RklrbWFhUFV1UDNCRnZrcUpRaE94LUlXbjFaRmJR?oc=5"
+    },
+    {
+      "title": "美股三大指數高開後個別發展 道指先升後回軟",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPTEJMT0txLTF4Y1IzeDg4UXFMdWp5bmE1OVUtUXMtSmQzWHNvY29GUGpWdUxpT3IzVjhjSF9TdHpZbW11VEdSdkFCX05jNllBQmV0cHg3UGN2X2kzLUdPVGNMbUpPS0ZhSVc3QTRiQjlVMHNFQkpRckFJQ0JZSFVLd3RBTGRhZ0E5SDM3QXpCMUJGTFlsNVhxNlZYYUZHbU1qRjA3UlVIUVdnTnprb1dINUtLT2VGSVY4S2NOMUlVRnJUZU9IV2w4aWtWaHd5RGdpbFU2NkVFbnpSQ2Jwd0ZLVEw3SjNiVkRvbkdWV1h3a1pIU3M5dnFGT1VlcmU4Rmh2WlNwQXBlM2JuelVKbDhtcjV4Qm9OZmo2NjRsQkJqRVhHdkJiMERIcFBlVWl4WE5SNW1CU0J5SQ?oc=5"
     }
   ],
   "events": {
