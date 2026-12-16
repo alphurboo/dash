@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-15 16:15:23",
+  "updated_at": "2026-12-16 04:41:51",
   "gas": {
-    "current_label": "12月15日 (現行油價)",
+    "current_label": "12月16日 (現行油價)",
     "current_price": "144.9",
-    "predict_label": "12月16日 (明日預測)",
-    "predict_price": "144.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月17日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "俄外長：美方較歐洲更理解俄羅斯立場",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQRS00ZUxBWEMydjlVSlVGT3Z0d0c2b0FjSUozQjd3Q2pXc0lpWFZmazRxTTI0eXRkTmpDNnBYaUJaMW4yV1VjTkhPd3U4dHhlQkdJOUlsaVNrX0U1dUNlOElpRTVLYVhiTjZoODlnVzdCbk5JSDBpcy1EOFFuX0RpRmE4dlE5T1BEOUpCNTdONHI5TzF2R091LS04WGQwYUU5dXZYSXkybnR0TE8ycmN1d1Z3eXJyZ3I3V1NOdVBfVWZxUHBIalc5c2lJSnVjNHlMQ2JlaEpuaU5nNmRvdHZaemZnR240dHJuZEN4N2VoUjBwZF9EaFZRd0VSWkZKelRoQlpueWV0b2JmSXdqY0R4NkhRQWJiQjRzSTktczBTcjE?oc=5"
+      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5"
     },
     {
-      "title": "12月15日美國重要經濟數據每日摘要",
+      "title": "歐盟貿易專員：歐盟與英國就降低部分鋼鐵關稅接近達成協議美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40UThOUjMyN2RIUkZLR1QyUXd5cjNkRkdJZG9OODBULVV1TllyZ3JfN0M3MFVYcFNiUDRxNEVOcURqS2dTME5PTTB2Um5meEMtQTdmek5EMEk0bWpXeVZqdGtPV2RXYk4tV3JCSmN6R2M?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkl2dlVYMDRQa0o0V05yN2VST0FpQktVWjEwaXBQTE5VenZWMTdnZFA3OWFrakhpbEYwNUpzN2J2YmJPcXVRM0xFY0hQOVBNWXRSSXk1M2lsX1JHVW1sY0VBcTBNcTNuMW1VQWEtcG02V2JMbGdnMklpX25JNHpKWG4tS2REU1pOTVRB?oc=5"
     },
     {
-      "title": "美職｜美斯連續三季當選MVP創歷史 「感激國際邁亞密大家庭甘苦與共」",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQbzdHSS1WdUFleF82alNraGNyb2tQZmc0N1o0Y0hVc05MMkVlc1M2Y0hRQ1RuZDQ2cGUtRm1mRTZIWUx5T2MwR0c2Sy1NVDBRT0g5U1Bpdl9Db2tRR0xZeTlpS3dKRkt3Zy1qczRPek1aQnpVRXI5dHA4WldFSWVBVEhOQmZZcXhHaXlOVUVlMTFNeUxxaV9yOTJHdmNtTmlsc3F4QlItUGtBZkdMRk9sdEkybC1rbEdUOHRfUnZEeGZNWXZKWkZEYnM3QTlVUFNLUVBLYUEzbFJOSExxRGRRdi1RaTlBeDlHRGdQcGVGdU9SMnNfXzE0azdzODRWQWlsNG5fZnk2c2xJYldEUWZNdGk4Y21BcTREY0dHWTBfTzlrdFRlOGFtakxyRkozS2Z4LXI0XzlERjBzNzNxMEdteV9JM1M4SmpEYjVMR013cXBVRDlldG1xUlJ0YjR0NWRZX2ZSeXMwdEZ4cktsV1lhY3lFSGFfVGpwYlNmN1Y3MEFnRTZSc1lReHVOQVg3ZFNYYkI5UDZ4MTRRdmNqRHhHbkdWNW5QOUE?oc=5"
+      "title": "澤連斯基稱願下台換取結束俄烏戰事 特朗普指其不是好總統：讓他辭職吧",
+      "source": "堅料網",
+      "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOTm44dF9BS0tOLU1jZEtPd0hhc2tSVkIzUGN1SlJEM2lkZkFlTzFBU1ZrQ2sybHpwMW83WWNzRFlUeWVjXzlSV083SF9yZVpFeG5nQWlwVjZaT1hEc0FsX1NmdFYtWGl0TUVRQWk1b0NaS202VjZES1VsQjRjM3BSbWlGUkFnOEFkZUZBdVNlOVVaMVJjODlCSHltaEw4Y1h3SWwwZTA4NnZYTDl5c1JwcUIwMjltd2NHaWRvTTdiYW5fVUV0dHB2WWZ2LXlaTWFGanFTWXNzck4zLUd5eVNNVWE4aUVWNUdHVG5GT3h4ZERsdTFHdnVFYUo4UWEzcl8xZm0tWTJST0R0b2hKMUR2UzJKQndtZHVheVhNVnY5UWNlbWlZT2dFRzdfVnZ0UmpOdy1pZno3MzBPU25MOFNvamhLZVp3Q2pIRjEzN1VTdmZsTVRtLU5pTVczT2JfTlFaZmJvYk1oQWpWVXNfcUdHM2lnd2RISWpjX0ZJY2RGMFJSNW8tQ1Rwel9HNXdtMVl0Rm9oRUhWUHpBZmNCWWxaTWxWTDQtVHZIM19Jd2x1QlU3R0NFbXZ1ZG9uaVhTd09CbXQtT3JZWUhya2xnQ0RYM0pvcG1ta1ExRG9oYlJaaGt0MXVlaXR0eThtYXhPbWgyNmlOR1kwMThoeHc2cFE0NGcxRjJWYTFGVGVzOUltODVKbU1wUXQ4QXVERzF4LVBHV2lyeWZndXRrU1ZreWc?oc=5"
     },
     {
-      "title": "金管局夥國際商會拓數字貿易",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOcUM0ZGNLYVBIN244SmxybmNwWjJMX0ZYZDBLRFc4bXRQaV9JN2M0VVpYVnpvX08zMF93OHRBY1pvWlpRNW9LbzFESTVUTFVQUmVNUVRwU2RYS3IwU1V1U2lMM3U2ZktwTEtFQng4cm9PM2tuT2ZzV2FtcW9EUXFhRDBJb01JUW82UndUOGtZTE1XTEw1aVhGdUNyaXZXZklVM0lZV2RmbkdJMkJ3RmUySkNLUk5aTWMyMW02Y0l0a3RYZ1kzR0U2OVdvendnRFNBdFZfNHhIQzNfaFFER3RvaTZfTm5McHVwSWNYRHgyYUhxSEZ6ZHRoaFpPQ21LckgwVkRhU1NaZU1abEFEYWt5aEFGT0t6UHhWUUFpUlNIZ2ZzVmlwdVVpYmVsek82N044NDBnUERHcXd1WkJYV1YtUVhuOVVYSGVoWFdGUjdjZmRGdmMwb0U3aE9UNlJKZzNSaDBnakY5cVowUWM?oc=5"
+      "title": "國際｜澤連斯基表明若棄位可終戰 願不競逐連任",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQSFU1OHdBRW5PSmlmWUJhUmI3Nmd6Nks3dlJldVdqV3lrMFpvQUh6a1V2UVdleVBjdjA1UHpueHVyTTBhQ1ZPR2xuSF82OW1oUlRrcmEwZDVGeW1kby1iTHNfUHkxbzFiYUZ4WnBsckZLTDQ1MXZtbWk5dm9qdlU5SWI5S1Zpbkp4YmdRRXR5eVBRU21NWHhzaWlxbVRWWERYLWJFY1JmckpoMmU0amVvRi1BaHBOYVQ4V3BLMXVvdEVza282eHl4eWY3OHAzb0dncFJjU3lRdnhrMjRDWW1CdnlTRE45TW5SMkhURDg2TTVDSjU0VHNfZ0pkZnUzcV9mUTVZNjUyMUV3UkVjaG5fbXdHWXJpcVdfOHEwQU9EZWhCS3JJSTNZQXEwQkQtNUs5eXFraUt0VkpuMzRjNERIcTBIUzhDQjQxeVVoX2h1dGs?oc=5"
     },
     {
-      "title": "俄烏啟動大規模換俘 雙方各釋500人",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcXk1VkduRk5aQUgtRS0xUUFCekphbXBqQzQzNjdoel9JQVkzak1ZZXZJRkZUNkFjX0p5U3RoMEtmYWpvOFBXeXJkSVBMUVAwWFhEdVdSUGpIcldvSUR5eURTeWE1X2RSTC1tTkJ6bTZYX3lyeFZ6MFVoVDEyLUxkQ0hFVWwxeDZMTy1waC1nSVFxX3N5QUJKREhGS1VoSzF0ZzhBTW9BNmpvXzh0ejZtWDlnVFkyTnlGZDhZTE40RUgtVkdjMjloMWZyVEVKbGhmS0h5a0gyUG95dmxrcmVDMk45VkVNT0VQUGxOQmVVX0lyZ3c1WVVyczRwd2ZzMW5uYkx0QzB5Vnl1ZkZE?oc=5"
+      "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QdEhZQTNnV3RFNFUtX2NyRThsUkgzOXNITTZtaDF5Y2VoTXhQT1pOR21ia0Y2STV2bGRyanNkMjF5Rmg5ejJQUWVxSFI4MktkMGtuMUZmM0szOGRwbFh6Yi1wYjl5ZXfSAWxBVV95cUxOQWdlTkRCYnFNRlZMLW9mcjdwWno2Wll4UjkyYktINThtbmtVR0lBV3pvVWh3U0ZVRWdVc19PUC1iTHZ6cjhxbmI5TDc2N1luRDlpa1hRc3plREtvVEYyWG1iRUFZR00tQ2xTaFo?oc=5"
     },
     {
-      "title": "俄烏大規模換俘首日雙方各釋500名戰俘| 國際焦點| 全球",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YRmwxbXdMYXo3NDZMVmFwNWlMTDY3bm1XQUgxRkxKQ1hnM1FZS19YZ0MtQnpQdnBCdmNDX3ZXb2txRDBuWDNhdFlvWEFlMXJN?oc=5"
+      "title": "IDC：首三季全球腕戴設備出貨量按年下滑1.3%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWF1OTdrVW1sZWh0a1JmZEdYNHRHTGxVaWN2YmZoWVEyd0pOa09nUk5TeDByNDRkaVZ2M0toalFqR19wdkcyQmNWOXdfTWh4VnhQZHo4Ui1td3VlTTdhemNIaVY1V3N1ZXRjbHBCMDk3U3ljS2I0X2hJZGhqNDhIdGppdnF3a3NyOUYw?oc=5"
     },
     {
-      "title": "俄烏戰事近五年來雙方最大規模交換戰俘",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMk9fZDNIb2ZLWDFaSHNEejVnckRkdndHd0FpT0xFUXNoZmtSYzROUlJFSFE1dlRkdi1HblNjMldtOXBocmRqUHJTbklCUXNtVkJpUjlRWjYyWEFCLU5OdHJXUUYwai1zU3I2eDVtbXgyZGFKWnRmbjBobEp0MGVvRG9WMUE3UGlZM0xQQjZ2ZGpWbGtBRlJqcXI1ZTlOQUc3SWVRNjFQWjBxUlJzblI5dHZ1dUZSaWljbUZEcWJDS0EyZGhNNERrTWxGSk1NWER4VlVNcy0tOG1UVTkwdFpvS3o2dU01SXB1cVBRWXlzc09HMmNESDFIelZWN1oxUTNYQXNaWlc1VUhMYkhBU05CakpEVzVmcTdPTDdjTlpZbw?oc=5"
+      "title": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kSUhkcUpDanNZQ1A5eDE0T0xnS0RHQ0R6YzA5UUcxeXRkM0oxbEVzS2NwdEFPeDh3VzFXSWdWdnVjRi02UFBheENNOWFQVGxfUjNQR194cGw4YkZuR291TkZYLVNTdG_SAWxBVV95cUxNNk1id3M0YV83WWt2YS1KTjl3Zl9BQTBHeVlCWGlFaW5iVWU3RjVDUzJYNDY0cDhTVEw4QktmMEFleE5fQ3UwNEdWUGo2Q1FfcUFrVkxXNWtGS25VeXlDMWJpZHZJU3pVMzFQUGk?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股｜道指最新跌逾600點 Nvidia一度創今年新低",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQUdPUTF2VUhycTNHSU1xRVc1alM0bEg4MjJtQ1Q1cXdudTMyQUswN0tmX3ZXSF9BNkRjWDlhdV9oal9sZTBuN2ZObTlXcWwzUGwwVjZxQXQweVJEaTJocUxmOUU5LW5JVWxZMHg3V0wzNzhhX202M2Qya3g4VElsZGptbXlaTzNCam9oS0E3UkFVNXdBYVh1YmRrZ1NFanRDU29EUlpYYm02dmlVeDJFTTNITFlPZk52WVMyY1BZdUdlNjdhMldxT3ZxaFEzdmxQX1NvQUdGT01wbG9zWEQwSmhqM2R1T3p4ZWtUNk51S0l4cTQ3Z2lzd0lvYTdxLTlmc2tzUWlrbUstTC05bjlYRjBTemJoY19RbWJRQU1jdTdMakFtdXEzN25Sc2ZnQy1MdjcxTG9leXRyZVVadWp2M1F3ODI?oc=5"
-    },
-    {
-      "title": "摩根大通大幅下調標普500指數明年底目標至7700點 為華爾街大行最低",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQWVp4Y2ktamxHRU9LSlFFNEpKUW1EYVhpb2pRU05MUVM5VS1Kd1MwbmZhTXpHdlBFV2poTjZydDV0MjRZUkJCVGN0bUtNZHBQVUhHb0dfbTZiTkFmTHBOd09qbFdXN1kxSnYzbG91ODlldnkxdHdxZ0R3Q1ZJMnE1WWRsaWtYNWdvZnYtTG5hdGJYTU85WVhkVXhTRGtxNlZVZkJ5N1MzcDcxYU4xeV9vekpHcDFUTzI0dzR5SG9TbDBXQWM1WGFQVEtwMDEzTkluWGFyX1A3X2Nya2xnMjJJbFJyX1M2MlBsZ3ItSVhWSXAtUjJQd0JqazJuVmJkNnhxTGtpV2p0SmZDVUNjcC1OQmFKZjZMUDYxczBlZHVweUlBZGVXOTV1cGNlN19FSEFZSEpnT0Yxb29HOXJSdFZSbVRfNTNpWVUyaC1SeEUxbUt2bDgySzVmN3dIMU52a25MUVgtT2k1TkhFbmk5dlppdS15T0M0SFNTVHF3NlBTVXRjcU9GR2FjWEpfZTVIM3J0cnJjUlNyYkU3QlZfemxNczNhOENNaVhoU21taQ?oc=5"
-    },
-    {
-      "title": "華爾街最悲觀！小摩砍標普500明年底目標至7700點美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "《經濟》歐元區12月標普綜合PMI初值降至51.3 遜預期兼創半年低",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzRNU3Q5elRlX21ISmMxNHVncmZicmFtRnZXMDdBdnN4Z0JVQUs3cEU4YmRtcXRYNU5GMkVZNVdQNTFIeFJfQmNhN2NWTG5LQlZwLVJkWEx0b2JRblNTRHZQeFFiQjllLXp2RXFUZmh1MUdzbjE0OVZ2eU1fTC1uWWpxakFsZ0F4?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1NEeDg5M0JxLWZ3dUJibkZEdEV4SU5ObTBFYVdsWENNVlVzODZBUFVlM01HaTN5dXNGVS1WdkhNSUZfbHlfWlpuOWNvaHhIUk5HbE11MUdmdERNVDJ5UERaQVMxalVLSm1ESS1FODRnaGd4TFQ2S0pWSElHZFl5QXFfRG9XNjZ4c2Zj?oc=5"
     },
     {
-      "title": "布瑞：港科技股遭血洗 吸納良機",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX0ZSN1JfT2RaSnJtYjdGMFV5NkR0ZF9MbEI0WkJMeWk0MG1aaTNDcUVEUFVLeEZHU1BMTmNQSUVlMTZfbF9OQUNrUnE1RjZDdDl6ZHZuX1JVTEE5VGlCVVV1RGtqd3VWQUdrNzZ2VExTdmhyS09YV25aQjVHZ0Q1ZGFxdU5sN25VaGpUZmlYV3p6cDIwelZJV0xObS1fVElwNG1Md29CT1cyZHI4U2JGV2t3X2hjWmhRbFpYazNUbkhUV3FTVmRhTWVVQ09NbnVhRXEwS1ZwSjNucHpERVRTT1VDTEREb0NZbzlaWFR4dHN5NzZpR2ZaaEZHWjNjTHROZDNHcUtBM1pSbzFjWDJtaQ?oc=5"
+      "title": "Anthropic在美股夜盤交易中領漲AI股票 晶片需求擔憂有所緩解",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcFZRRlVtQUpqbVM3YVlXWW9fMEVwNDZxNm53U0xPQUJ2NWhrcm8yWmg0MWlKN3NMVEJEWnJUMmllNHZmTC1BQnJxYTM2THBLZDY3Nlc5VWM3VGgxT2FreUtlcWdoZDBLT05SQ09LRGVubFFpQnY4SERsUVlibzBIdVd0WDdodnZ1VEhUNEpyM1QxY21EbnRXX0xZYVk1VE4yclF3MXhLSWFVVHdRZHdHX0FaekVLcmxRcXJtV0dBR2Z4RTNxTzFreExkdWtBTFc3SGx5aUNXcDAxTkJIY3VCd0VKOVhLZGNROXpWWllqWnJKZFVSZHUwTnVHcTZTR0pleHMwekFuU3Zkb01kWTllYVJMUTFMSm9zOFp1aURrU1pwUzhhYmRjcm1Rc280WFQ1UzdxdkpJakJ4aHczVzU3aTRiSWpMVUFRSDh1WUpRRUhyMmZVZmJQN204RTFHLTVxbU9zVnVMUDQ5dzk0RDZ6aFhUdUFmQQ?oc=5"
     },
     {
-      "title": "美股轉勢向下 道指跌近1% 標指跌穿7000點",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOTI0M0hicTVRd25nZGlNSXNHd2czUWtFWDVuYjlseXlUZDN2S0tCSUNhTHczeEFJQ3BiT0Fod19HZTdDa094YzdGU3FIWFY2M1BFcE05Zkc5b3cwWlpWOW5DTW9RNDhZalN0SVBQTQ?oc=5"
+      "title": "美股異動｜Anthropic盤前漲近4%，開盤勢將再創新高美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUpmdzdoaGNUSHhtV0lJSG5sVXZhbXZ2X1ZiMFdvV19yVWdxbGVDenZZNHF4RG4yY3N0MGVQUmF4cFV4VDdjQ2pmdmtZdU0yWGt1VEhHQkVjVGs0Q05ZZ1paVW5lbkNucUZ2eHdIaWwzWHVkcWsyZUNveFlfRnhpZjJQLTBQdDhEV1E?oc=5"
     },
     {
-      "title": "美股三大指数集体下跌，道指日内跌幅达1.05%",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HN0hwd0FIckQxeUpCZF9UcVFHZlpQdXNKcXFhTWpWWC04a3VHcFY0SU1sUDUyM3E0SjVSUDdxaG1VWE55N1pJOGJuaS1Zam1VejdPTWVuRWxDbFdJdUV3cV90UE9UUQ?oc=5"
+      "title": "美債市場出現1,600萬美元期權買盤 押注10年期殖利率將下探4.7%",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxOTURxUklrYXk2eDBORUNUbDFCUXhLazFGTlZTWko5MFlQUG5aMm0yRWR3MGo0YWpqaXFKeXRSVVRBako4R0lKdUVuZ0JWY09hcGtGd2JwRHJkOHp3TlhYck5FUm5ROGQ1bE1ocWdOdU1QR256ektzY1JwZ0dZYmQwM3JNOTdLQ3YzSi1SNmlwN3dTTU5PTS1zdjlyVXdNYndEcEV2eUpoZjRqS1VmMGhraXNHSy11RU1oMjFPOVVsZmNNUTJyRm4xRUtCQS1FM19CTW04WEZjNjhYN1plcm1EOFlMVUwwdkRVNUxKU3pyRDd2bThRVlVuT3hwam9xWVlrOWktYldOSGN4WGYxbG9XckU5djJmZVUzVlZMNERIZy1kX0FCUk1aZThHZU82M3d6emZVSHhvRmN2Y0dxM0wwSVZHNXlBU0ZxbFFpS0hwVUtwNWhRMTlTSW1yemxuZ005TWcyNERHT0gzX0ZJRENXSjJpY2J5a3ROeFBxX2g0N3o?oc=5"
+    },
+    {
+      "title": "《經濟》德國12月標普綜合PMI初值回落至53.1 創四個月低兼遜預期",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hQzdRLXByOE1weHdDN25wQzAzUTFzMjk1aTZkY01EUDIzQ21YVVNUMjJRZWNubklibGdvSkt3SXI1S1hpQm1NWEVUanpMUXRaWmJfV0ZIN2JPeWNqd2VnVlhfM0NhQ2RtMjNaU3U2WlA?oc=5"
+    },
+    {
+      "title": "《經濟》法國12月標普綜合PMI初值降至46 創七個月低",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OMzRNTXdLX2xUb09NZ0FBcGgtQ3ZzWmxGRGZUOWNJNGxYUVFETkZCMmN0N1dkMmpGVWJmbkRqWEgtbDM2SmZWOGNKT3dHanlnNkktZTZrak1EUU9SUVl6Rk5zQzJYMEdaY1NONmRCaTc?oc=5"
     }
   ],
   "events": {
