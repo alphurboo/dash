@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-16 07:15:29",
+  "updated_at": "2026-12-16 16:15:28",
   "gas": {
     "current_label": "12月16日 (現行油價)",
     "current_price": "144.9",
     "predict_label": "12月17日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "143.9",
+    "trend": "↓ 明日預測跌 1.0 ¢",
+    "trend_class": "gas-down"
   },
   "news_world": [
     {
-      "title": "Carney稱加拿大與美國貿易談判仍陷僵局特朗普料或達成協議財經新聞Financial News",
+      "title": "美光與蘋果達成85億美元協議 將供應美國製先進記憶體晶片",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSV9uaHZZWG51dTlRT1AyY0M1bG9PR3NlYURFcXdlOG1DSGRVZk1mTTRaTnlKWWl1UWRqdS1JcnM2ZndoSjY5Q1F2OGpHSXJtS3liX2lRZ29sbmZwWFhhMTdOeVlRTE53VGlsUlFVTk03c0pvRi1fUVU5MkdjZWZxTnNoLTFGQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkYlBkNXNKVFRGYkgyalFvSFJFSEprTndNMDFUZVVFcDdRbEwxMU5rbjBFSVV6anFISTBVMk5rVE9ZOGhwUEVmaUV3WUlmcno5MEZFNzB6WFRjelNpVVA2WWhGOENPazgwX1VneFc2UWc?oc=5"
     },
     {
-      "title": "G20峰會｜俄外長斥歐洲言論破壞俄烏談判 澤連斯基：願辭職換取結束戰爭",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPY3lCeHFHM1lUdGxOb3lDWUdhaTBKVTRjN0Flb2ItYzFsdFpCRFRnQkdQUmJXemtpUklpTlhFS2lRaENJdXJjbjhUcElYc0JyaGJiS0pvT3M5MDdaeUR1d0FpS0JvMjh0UVNrc0ZWcTJDZm1CZmVJNW44QzRXbVd0U2FXVEl3a1JFSzR0WFlSSGFJdy1yeUV2NFVuQ2c3eHY1T0N1bEQyWFlERmoxQkF4SG5wdUF0T3h3TVdfd24xMVZHajVoLXMtYTAtMHBZQ1ZGenJsQkROOGsxVWc2OGJMdlRSUUxOT1YtVkxpTHdWRzBEZFg5MFpRd2VNdHJBeFBwQm51cVJHT2M3QlJBSGFCNEdFeEJrNnl3aDZkX3VrdnpacDkyTTdfa2dkQWE0ZFNWTDY0M18xQW9YTWV0Umx6alBmWUZwNVZSZmdyeTFGMkFUb2NtckZpWlNTZS1kcVNTTFE?oc=5"
-    },
-    {
-      "title": "美國對東南亞計算機設備出口激增 收緊晶片出口管制面臨經濟利益權衡",
+      "title": "國際｜美國12月綜合PMI回落至51.3 工廠產出一年半來首現收縮",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQMkpybTVBNGhVM0xOTzk5NW9jVTE5NGREWXVhSWdfSzAzUG5PSmdLNGluRlpTUU5hWExXUjZzMjN6X2s4a2RRNWVpeWFSaE1fOWhsay1tUHdHNzVkM1dEYkNPZ3JNUXBLaHQ0TnZUcV9vRUo1dnphRFl3NHgtMXI4akxOckJSdm5XeFctMWRxal93eVMwazBGYUtpSjItdTBvWUc5RUpCVVpmTGtqZ2pvX05mV056S1FTZUNpcVpjTmxnVkVqZHJWaWU1dEdhV3VsSkh1VVR1akpYd1dtNFdLNHYwYmxlZVB1djFocEZzeVBKVm5ycjJFekZ6NklhU19HQ3EzMjE4ZVhZUVZlVEM3YXZ6Zko5QXlDZHliWGxZWEVZSThUc2hkOEMwT3h4eTl2cDg4UWd0TDV5elV0Rm43dlREN2wwT2VxeHNFaGtPd2UyMWZBeVA4ZDZURzBfcG9TcDdvYVlzYXpqMFhZS2xjUkxFY3pIN0ZJdktrNGxlTTJQR085bU1HY3JpY2JSNE45OGpCd0d4enJYdUdSck1FNTJ6ZUNPTFRUdUNqU2ZHeFJ3cTUzMHVxcjAwWHpMSUNPUzJnQXkwTjNMZ1dmSjNUVFFvQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNaHItWWhTZGVkVnNMZHNpNDlLTGV4WXA1NG1Na1M4ZDNzdDF2VU8wZ3oyd1dZQndWYzZRQ2pKMktfSVZMX09OUFl0WWdtNWhfOGZRajJDcGEtVVMtbzI3cVZjTGZyVTVYTE5nZ2w3Wnd3R01CejBuTVlwbmRnWlhoUUFBdmdUTHplS3pBTEx1UXdNWUhjeE9zMldjLTF6dmpyVlplQUV1aTF5UVMxWDRJZzA2N0JuaHNZNmhOSWlPZ3VzRVRRdkszTlJzTGpJMlpUOUtsVjltbF96RUJXRkhRWkJUUkVKekdxVXJLeW9EeWlQMHI0RnVEWm02X0t3TU9mcGdMcDNncU5YaVNHaWhXMzd5aURJOWZIZUlhMkxPQ0VnZ0l1MFJCOXV3OGtiZ0o4SDgtRFpQckkwd1M4VnBYMnlCTDIxeHF4TTVZNF9RcElWYV96TXNoQk1vLUZLaU13NkdfQmNueWJ3dw?oc=5"
     },
     {
-      "title": "今日體育 - 歐盟進一步制裁俄羅斯 禁止在歐洲體育比賽中懸掛俄羅斯國旗",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPaElmS2JacU5JVnlROF9VamlmNXRwVUk0SFZPSVMwanNMdy1ld0o2WUEwd0lsa2JrT19BTzBPOWJWMU8wWlY5TW5GQU8xejBtR0hZSHA5a2VwMVMxUTQyQUhRdGV4bzFhdnFFUnBLTkRuNi12TV8tNzhGdF9tbnhTSTJ1NnpjbXdxYUljUEhDWi0wRC1EMDBUZWZsMkZ6aF9RLUdnS2hUbzhZWkxQNlR6aUpfTjhsQ2pZbVl1ZkRtYzlmMTBlcjVFcEEzZ3p3VFBzRnhfSFhxc0lmN2R4ZURmUmg0REpVV1h5V3hoWklhOExKdTE5b3Q5bkxhVGV1aU8tNC1sRzM2eW43ektmSEppX2h0YkdScTUxTXBJeWNpdFFyY1FUMmh4MjRTR2QtZTRybGxIS2NPM3k4bnBwMWZITHotUUtNYm9NZklxR2NBTTFBNGhyYlFaeXBIZ2FzN2d3V2tWbXBRTkpTZU1DNlVIYWdzWl82RGF4Zzdxb05qTFhKS0RFdWxfc3RXSXl6UUVtZFh2SnNYNW1vNWdqRlhQTzBuWDdwME1rT0J6WVNYSUh5RE1ieFEzU0FtNUsxRVdhV2VKVlUtaVN4YmNISHNqRU1UVTZFUS1jM1BUdnJnTno4ekJrQ0FFOHRXc0R4Vzh1Q0Uwc1NieENGUHpq?oc=5"
+      "title": "特朗普:輝達對美國經濟造成損害",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOUZmcmpZemdvUEp0eVV0QU9ROWgtUWNvVDM3R2d1eDFrWXlzNk03SFBFYlZMVDhzQm00c1VTaXliWHFOc3B4aDBKT05zNGdFMWR6YVlfZTZJNVlqbjZTUVI0aWVaZmRMLVVobU45ZldiMVJvaWtIbHZpSVR4ZEpWU0JVQk1TNmdydklTYU5wYjFIRVZzcVhlZ1pHbTJKLU9sVXFvQ0FyMVFld3phUktfeEo3NktlQmdWVVN3eHF1YjNaNWdvS3l5bHhfLUlTcXQ5S3YxcTRUM0ZfZkItM1pEZ1l1V3BVS2ZZQmM2NE9ZQ0d1dGJxOUY5YWZlaVYxWnpRV1QyVFktMnI5LVRDRFVWNDNqajFPaDUtNmtiYkhOOHVlbVpsR1RUT2V3TkxQN3czMkVvbQ?oc=5"
     },
     {
-      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5"
+      "title": "美國住宅建築商信心跌至近15年低位 2027年住宅建設料進一步下滑",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjhpWUlOT21USG1FdklWaks2bUhiOVB1bVY0LUNEdzA1RldWbkcxN2xEODA0V002TmRNMEtDLVFERkg0eE9taWktUTJTZmNLMG9CX1UzYmhTajBfRDlxakFEaGs2allCdDM2a1RMVGNheFYyMzBhYXpwcWF1YkFwWkpVc1oyUTNYMng4?oc=5"
     },
     {
-      "title": "「今天是一項重大突破」美特使抵白俄羅斯監督俄烏開戰來最大規模換俘| 國際焦點| 全球",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LVWZ0SG5uN3p1dmp6ZnBRdE0tcnRpMTFIWjRZT0N0cUh5QnBYTms5Yk5BNXIxamt5eFBLaWJtODBXSG9SNEVjT2ZGY3JJQjNY?oc=5"
+      "title": "12月16日美國重要經濟數據每日摘要",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVDAwRk1qWVFZTUdiZkRMeXJ6TG9ySXlWWHRXNGQzbm9mVU1vQTBTNk1qRFp3M2ZpX3ZWYjZUSU8zdFE0UXhRaVBXQUJpeU9XemZreGI5aVc0bWlkTXk4X25qTDJnTTNwTlp4M2RIVjc?oc=5"
     },
     {
-      "title": "全球市場風雨飄搖 比特幣價格腰斬尤為觸目驚心",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPQzNsdk1nMjZOMWdBYjgtY2F5X2c3SHJXU3Q1WTNRaHBMMlFMT3N0RlRSSXRHTEkwRHNqMzJQTGllSmdPbkFPTGFxcDN2eUJMRXd4R0NjcEhyQ3F2U1lxaWNBSG4xdUlTVHotSG9pZG5Odmc2eE1ySWVnaHJGbzlTUEF1bUhNU2N5V3lENXgybEI1RUhNb2tQWU9mcFNnd1NIQXFkUHdzaVcwaW9LTjBscTlyT08wQllPdjZnTHhsaVMzNndyREhqemUtTWZFRjVnckdSWm1NdUtVbGJhLUZoRnA2VExXVFZWQXU2YXg4dHNsb09ZTGV2V3ZFOTR4cHRZdGh3bEV0Wl8xd1pRd1J2QXJHMThjcDJ3ZjFwelp1enFBTzBvbVVhOG9DUjBCYVNyR2prQmtwbWs1RVM4eHdsWkNHNHpVeWVIRkJnSlU0SDFSNTFVY3g0VWI1SQ?oc=5"
+      "title": "WTI因中東油輪遭襲、美國原油庫存下降而跳漲逾3%",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTJTeTJ4OWxqLWotLXBDTXNFRGlUS1NLdUUyWFFnQzdFYmZ0bWxwbWpKTC1rRHpfV1VBS01GOVYwR3NfbEdvWlBLSEt6UjJpTGVYbzFpcmVHNm1tMDN2MC1QNU1LdnYxT2RxV243NWNZMmJ3Wk9iM0FuWDVJd0M2X1NGUzliaXhwUVRpd0o4MXpFOG53TE8tUGNOZWR4UWgyT2t2WTFLMEZnc3RiZ3FZaE9Ga0ZRa3VIMEVkcm5sOVZTTG4x?oc=5"
+    },
+    {
+      "title": "歐盟輔駕亮綠燈 車企價值望重估",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWk5HUmowMkVwQlhaMzZJN1N0VWtQaXBNUW5Wd0tzbWhQVGQ1QkdObkEtLTY2dUFQdWxfSGkwVFNUbXFGQzF4UzhtZjR3ZlAxeFliZ21VbnB3UHZlREU5RTFVZHdLeW9UQmFBbjQtWVVNbngxbmw0VllVdTNRU18zZndwZDF5RERaUDMxb3VvRk5JbXV4bkcxcm9ITTVDTzg2Q3RKb0JxeG0zZ3RHR0FnMXN2UlFPQjdiU2hxQW1HaTF1VWtEa1hmbXVmTWM1aXYzbHZpZDMzRHNGZEFRd3FIYktuc1VRaUFDeHN4dDVSaXhacHp2MlpiMzc5OUdvZkRyMVlJYWs0eGdGZXZnVXBWbUtFNA?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "華爾街期貨周三盤前上升市場關注影響政策的經濟數據美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWZ3ZE1RelV5LUN5cXhncnVad25MVnptckpzeklzalIyeHc0V0pFMUhFT1NPZTNYVUtRM0Z0SXg2dWp0NXgyeWpBNXZHLVYwZ2I0Q1hKeURpUUZjdHE4UUFQVy1QUWhLSUptdW1CQkdCeHNoN2NSTnBOZkRSekhUVmdWQmFUZktlT2Rr?oc=5"
+      "title": "中國連續五個月減持美債",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGNkZlRuMktYV0d4M2ViOW10cE44am1GTlVKRzBELUtoTHd4cWRhamNxUWtHM2l3aE83ZU1ObVJHRjBTSXZGci1ndHY4V3M5OThmeUFIQTVfMVh3Slo1UDQyM1JHOThhZXVvWU1rbGYtNlNQb01YV0M5ZTc3T2M5UlRNMmQwNExFaUtZcmFObktRODB2UEw0YXgwbUpOQ19tdDN2VF9fWENMaUhfVXZrVXFDa3hyN2hocTV6UjlVX0pjbnpnazRoTGN3NXJLRVFnc2pQTFgzMDRnZHZwQXk3UTVPVXJNbXY3Qmhv?oc=5"
     },
     {
-      "title": "華爾街預測：SpaceX到2027年底股價會是這個水平",
+      "title": "美債六年凜冬或迎曙光 5%殖利率重燃華爾街配置熱情",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQ1J3RUROT1NaRGdha0l2S2dqUVpvRE92Sy1JNHZvMEdKdVFzeDhpa2R4djJZbWtlOUdKb09LbHVnaXVITFRrNldad3ZldkR2S0RpTmlCX21wR04wNW1uWHhDd0RLbmp6MHNXWjhxdGU0cFdfYWluNVZBNEpCemRiaGh6TVJ1dnVIdVFLS05oWm1PeThHdlBEd29nd3pWWklHUGdfVVA1WkJqMHh4ZEZyZzk4a3o0TElhT180cG9lNUhkSlVNdE9Fa09UNUVINGM4Uk0xQkxMRjc2dTRhYWt2Xzk1NVpaaXFCLUhYQ2M1QUpqZGItMG1lM0tqTV83OEdlSmRwX2pWcVNkVHE1SEFmcWdoQU9kN3drV0VOTTdDbDAteS1rdTVhaW54Um0?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNcGRPTEZEbTFjOWIyVUtxQkJWN0xsQ0dXN1NZNTRSeXg1LVlLMzdRSVVmRjBrMktSN0xlRDFZcDY3OGd0ZjZFNzFPY1JsZUdvUU81Y0gwVTYzeUxIX21BMXRZWGtMdTVHNWNya3JmaDd6LVNaeE1oNVJ0cGFTZGd5eTRndVZ6ZjkyeG00Z0NjRHQ4blBTelZjM0FPOERZY014X05xS2hzZTNNdG53WHZxaEZzU01aNV9pUjFLbU56U0ZnZW83T1lrWFotTGc1VWZZY2RVVml1NDRncG5ha00xWkZUdlphbm1QUjllY1cxb2JrWkp4REZQQTYyeVZLeS1ZaHhzX0R4WlYydkN6VncxaUhhTl95dWVjaG9FeTVPWVJqUlA3TTFvSFgtSm1KM3BDaHphd1g0UldVemk1TGJTeVNrMzNxbEdmRkx0TUZESlZvNDBOOEJIazE2T19IaDY3SmlPME50NjY0Zw?oc=5"
     },
     {
-      "title": "國際｜中國10月再減持美債 持倉降至2008年7月以來最低",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPVXk4ZnYybmRnLThsVEthSXJtdGwtTktnRm5OMk41Qzdsd1k5SW4tUm14bkU4ZmVoeUpXZU1keEdFbVF4dEhQN3FLcmJqZ1AxbWptQjNoVWxlYlY5aVVBcVNyM05nbjhkSVZteTMtWVRPZnlsUm1reTVqOWMycWZmOWtwRlFGNkpFeTdJdl9keks3ak53RzlOQkJyRldIcGVOS29aRjVXdGdCalpELXJYRl80MVNIYTFkdUxNZnJ0QXYwVldUcWpPa3VRbFpCS3lEU3dvZ2JoTTU1NzFKMkdEMV9xczJOT0lHLWV1YVpTNXNRTGdKTC13Q0R5NTJvdkQ0U1BNVkZWdmNjcG0tcV9YZFRTQThjNnYyVWw4UmxGU1VMb3JjdFd2ckduc2d4QS01ejBpVDFNaWZXblBzUk81YmpMb0NfYmNCZ056b0N5bjBJaGlyQ0ZFOVZ3?oc=5"
+      "title": "美股初段個別發展 道指跌約百點 納指升近1%",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1faTY0Y2lKV0JWZ0RQaHIxWmhjOTh5dXpkWE5rNDN3aUc3Q1lwc3did0tmYmxTM1FkbE80OHBvXzhkbmUtWUJ2cy1XbTljUlpCVFFjMkxuZTlWOXZGRmdLeVZ3aVp2NGZiUVJ4ZERObw?oc=5"
     },
     {
-      "title": "《經濟》英國12月標普綜合PMI初值降至50.5 創半年低美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "12月16日美國重要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMGYyOXdoZTNLcHJkYk82SERHZTN5Zlg3NVBTRENoMGJtZG9NakF1bHJiZTNRY0VucUNPX0FibVQyZEVPRmpnMVBfRmctRFItYXZpeHpqRVgzQUl0RlFtLWFwUi1IcjR3dkU2d0Z1U2lseUlqQmpSRGxBOE8tZmxYRGhKaUh3NHo4NXVv?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMk5GeGExYWg4YmZlUzhycHl1OXJDTGJKWGhJaE5VTDliZU1nTjc4MGZJNklzdy05eDd1dzlYY2s1bERLM1pxaG5YMkNJWEN0X21ZR3V5VklKWG50TEx5RTRKU19qOWpkcnBId01ZcnNsV3JoUjhSMXlBQ0cySW9RNkdYYmJiUVBrVXZj?oc=5"
     },
     {
-      "title": "《經濟》英國12月標普綜合PMI初值降至50.5 創半年低財經新聞Financial News",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSkZPWWR6WmJBY1NnVkg5WHVNTnd5SXdsUXZOX2dfOWxXNzlJRW44dlZIWl9iS0xDTVp6Y2V6RkVNMG1hcEsyVjRINm0tSVh6WjQteDFacGdWY0ZRT29GQzUwZzEwYWFHQVBMaVlUN0NoekFlVXNlQ1BHcXVPVVdvaXNiTHhzZw?oc=5"
+      "title": "受科技股帶動，美股大漲",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LOGViRjBpc0g0Q1pQUGlDeUdKbWpsVzh5RjJNRGpsOG5nd3M0TGxfYU96S0NuekRxQkhfODNsUHFlcXlJQ0tFMlRqR096NHpXaEM3cFFYTmljOVd0cmVtdnJUUXZhZjRadzcyQzhtaTIxYmx0Mm1z?oc=5"
     },
     {
-      "title": "得益於AI業大規模併購、投資 華爾街今年撮合的企業交易逼近歷史紀錄",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPdVN5d05lNFdVbXdORGVjQkpWSGdkdXlNZnNtQzlIcXpVSDVxNDVORmx5TnNJa3dwSnVIeUxsTERnZ2I0ZDJmTmZaUVRnZ05kUXl0bGQ3VTNibnYtRGt2WWlGNVAtUE9yWXVlSVdpVVhPSGppMzZmdEZranJiblQ1WWNNQ0RJX0tYTWwxZEJ3R0t2WE84TnBMb0k2bUtmNmxRSVBHYWtaMDB1WjRmYTV0MC1kMXo3WFZ6aVJWejVtbTkybW5jYWZZd3dDdTJRZFhyaFUzNEhiTUtpaVpxTlctUVNjcDh0emp4LVZVaUs5R1AwV1RHby1UM05tWmE1QjU2aEY0Q2ViNHk1d19hRnl4NGphdE1WUVRZQktKSExIQzZVSi1VbC1hVzFpRktoX3JpMndwTjhwY1BjMmVrRUlBR2g5NmQwUWVLUXhTNmRTanRvYVBkcGFJRktjcXRBRGQ3SEUzYUpmWVBXYnlqc0NnN0lmdXh2cXFBRi01TzZNeGlIZkpkVGhBR2dURHV1N1RtOHNWYVhlZ3VzWFJIQVJKUEZscFpPdElsYTJPaHB2RGVwcEtqcy1ZUEtoM2QxNlU?oc=5"
+      "title": "陸資連五月減持美債",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52NXlkbzBDbndwdHJqUDVYcFFDVUhrVURxVFVFX1MxQmFOem13UzIxLWU2OFhNTC1XTzZxZzI1YXBrTFdOYldyNkUwbjVvdVVK0gFWQVVfeXFMTUt5Y2VGZmZMNHB4dUNGVEkzTVVGcVNscmo5bmczdTRDUkhaaUtFMzJRTmlyTWR4aE82YTFrRWNodGlQWDdaNUNLNl9EV09xMXBWaF9xT3c?oc=5"
     }
   ],
   "events": {
