@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-16 21:01:22",
+  "updated_at": "2026-12-17 07:15:27",
   "gas": {
-    "current_label": "12月16日 (現行油價)",
+    "current_label": "12月17日 (現行油價)",
     "current_price": "143.9",
-    "predict_label": "12月17日 (明日預測)",
-    "predict_price": "143.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月18日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "俄烏連續兩日交換戰俘合共逾兩千人 美特使讚揚對兩個建立信任至關重要",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPUXN5THFCNHVDZ0dCSG1LQ0xUelhsQ3VVcnBaajVqYmRBQy1QRFR0eThjSUhVWHlDNWE1Y3ZnWE9GVEFaa1FJYXRES2NUSlZBbVc5QVJHWW0xZDZGS3l5NzJESjRiYm8yMFlTTzZFS3RsSmlhQVI3X3Q5MHNBYnUyZmJPal9YT0VCbmdaT09hcFVxN3luMEJndi1zNmd1MFM3c3pJWjZxSnU4RExBRHc2UmM2M3Q5ZWJNNHlHQmlMTW1neUFuaExXQVA1QmQxSV9oMGwtS2kxejA0SzNFdWZNMzVtcC1lc1BLZzh1cFBzYVhqVE1PWTZJbzFmRTlubk1mcGpLc2lJN29rWllobWZiOHBBWHFEOHJNZFNhWjdYcTZCZkRrdVN2TzJvRk9yMVNxdm9BU2tNYUE3bkNZa1dzN0V5c2NRQUpRVVhqSjd0UmhNNzM0blFtTGEwcVJLYUQxblRUaWoxN0M5eG1mcE9ibWJmMWM0VUJscmVjbXNRdS1Jc3dZUDhzd0JDRDBLRG92R1F6RTM5MUszM0RtM2VDTC1UVFB6a3lyV0pyTW4xTmUxNFNfUnFzb05wTFJpNVQxMXJrcGdqRQ?oc=5"
+      "title": "中大一帶一路傳統醫藥大學校長論壇推動國際合作",
+      "source": "CUHK in Focus",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPQjIzekRBZlRWRjhnWWtEZFlJbmN4WHdVcTAxLUN6VVdmdmk5eUFqWFE2eG5ScVBxZzRnX3plWmN6T3BZelRONWVBczFOYXJjckhEWE0tbHpzWGVDUUFqUDFYQXg4NUZQbU9VdFVsclM4cDF2blJUWFBqOHkycEhZVlJvZFNyOGVkZFNvbXh5M0V3YVhZakt3RWJZcG50Y2ZoQ052WjlNeW5TRnIySlY5YVNCNjJEUGFVYzZNX1lsSEUwckNHYWo3ZnhBeVdkR0Qwd283RjNrUWxoMV9tWHlkVFc3VXVKX1ZveWhta2UybVlneTlhd2dORHRpMUhFWDhIVkRfS1Y3b01aYkdXRDRLQWFEcTFLdWp3QkNONDlVVWt2WWRuNTRGOXdfc1VuSTRoWDdwbDV6Vkg5RVZfRHppMGJZRUcxbmZaSFFXSkJWdGNlQjgySGpXNHk4dVBrODJkXzRQV0NYVDdfblJWdGZkbk9IeVV2TVhOaGVRXy1MT0tOdXQ4Vmtzek4wTFpxdw?oc=5"
     },
     {
-      "title": "歐盟對俄羅斯運動員的新制裁",
-      "source": "pathofdemocracy.hk",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcUhMQTZvQ1dKOVJpV3dfaDJockZ2Z3VuZnJrc1cxZVpQTmV4WjEwUTFyZUdLR29KZXBoTW9ZWkFjSVl6cFh3OUtLWjBaUFpVUkdZYnZHTTBXaVpiNGNuM3lCWmJkSDd1YUQtQVVQaWhoNjREZ3F1c3RwRkdJN2o0bm8zZk1aYWtJdVV2Tl9CY3gxRUY2bEVtazJaZ3JYN1dKeTZDdzkxZWxQTzFZMG9TRHBlQ3FrNHZJUldWRzFad2lUUG1makhKSUM1eG5hUlVETzVTd0w3aFdzSFFPcXc?oc=5"
-    },
-    {
-      "title": "習近平出席美國總統特朗普舉行的晚宴--新聞報道-中國共產黨新聞網",
-      "source": "中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmYUlTcUp1YVhTX1Y2ek12dHhkaEliOXJ4WVFJU2dleUl6VWZqOFB3S1ZrVWl3aDNtbmcyem5PcElOYTc0WmNRTjZzLTIyUmxvQjJnSkdqWTdjM2cwbjBmOXRYVFRxSTB4S3BmMC1CRUI?oc=5"
-    },
-    {
-      "title": "特朗普：美國很樂意在非高端晶片上與中國合作",
+      "title": "凌激主持歐盟企業圓桌會 逾廿家在華商會及企業參會",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXZLTDVJb1VYbHRVdWRlcWpPODNHYzFMQkRoc2RLOG9mbjJnN2psQmN5eldpN1JvY1c2QkpxdlVYel9zWkxqTFBhMVpVOTZOaVB6QmN5czlRY0J4dnFYRmRYTUFSOVhKcks2dFU0c2x4STMxUWtPNm9TZkhQLUlJTnhLZU1rX25NdW92Z0Vxa2RpVGQzZVFIZTlGQVdUT002?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Sa3BGRWtCbExhaEQ4QzM1VXBMdjdJMEluU1VxeTlYd190MEtHZzAyNW5GMXdfU1V3d0RuM2JqRkpUS01fX3h1V3JYRVBnRUxqNng2V1J6eWlxLTJtVFo0RUxEX3kwa0h5bm11aWRFWl8?oc=5"
     },
     {
-      "title": "復星國際MSCI ESG評級蟬聯AAA最高等級",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGxWZW1YaE5iYWoxWGdnSm5JdWtlUnd1RDJnbTc3RjFnTm05SEVzcXlPMThuSkhKRHVPTlNrVWtPT0lFc1doS1IwVnhlRjZwNjVzalByTC1JM01uOEItT0VtOS1fZUNzeEFENFJPdkxSVk5IMlloVjI4cURUSzFtWlNDOFFLTndIXy14THp1RFZkWDhBSlZtWl95cXlBRm9TWEM1M0pLcFEtbTdLZENRVmt5M1liZ2NDQTFhaUlNREZaLUJDU0R1MXJfNER5ZHFyWnRpRk1QMldwdm12WkVtOFlvd1RyWms1WVd2eV83b3duRUtiWUo4NURPOHI?oc=5"
+      "title": "浸大舉辦「性/別國際研討會2026」 凝聚力量共創改變",
+      "source": "Hong Kong Baptist University – HKBU",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVi1tZWFjaEVualN6anBHVDA0VUJJVmVveG12ZlF4WloyaXFfblJQUk5CS3diczVaZHpOT1h6Q1NoRnNaeTcwYllxeV8zWE0waFFoZXVxRVV2UHVib3FLVDkzdFNYU2cwcGlLYXMwVXI3N2hqSTlyRlNPNERHc2t4YzJnVW9Tcm9BN2JXSzJrbTN3Vy14QWFYV2hhY0stc2NsdVpZNzU2MFdUVXdkMHlKUHI3cDBpTUhCMzZndjBRWEFMcHZveXVIZWl1NXAycmE1em9aTXJkZVk2TVBmYl9MX1drWXk3Z2lLYUlQSTNSWmxydnBfd1ZPNUM5alJUQQ?oc=5"
     },
     {
-      "title": "八分鐘國際新聞重點｜美四州控告中美九家AI企業／俄烏兩日共交換逾二千戰俘",
+      "title": "歐盟指TikTok違內容規則處罰款逾19億歐羅",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdHVMSWRaNzhOOXQzeGVVcEtKOC1YTHdPR2cyeWpmNlNEdFplLWRuQVZScTZIemZTU2pkSnRKQ2d0M2hNUk4zS05paVB3OXI4Q2NQOXJEVE1DcTZYd1FGX1hObWJ4ZU9WYmltaUxKVW5qaUlHbFMzd1hocDkwbWplLUFHZlYtNUIzSmI2RHhCWFYtd1FFQ2w0N01XM20waTRVaTg3bS1SNzZUd1BkWTV5TnYzWWhtLTZzaEFBWFkxbnVqSFZNcHVDUWh4S2ptaTQ1U2dfMTRWZi1LOWpidDQ2Y01qUk5aXzRPUXVyYzI2NlJ5bEQ5N2VWQk1Qem00M2NiZHNHYkE5UDZjSXZfLV9NN0pLWTBLNzdmNFZZeXd1eVlHWWRE?oc=5"
+    },
+    {
+      "title": "美國國會通過法案 加快對台軍售流程",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQOVdjRlU4ZDM4S3RsQ05uRFUwM2FJLWlycllyTzYwbGZrMFJyZlBKNTZJSHpYTy1qTGZYeGgtS000bXRnZEw5WS0wRFBDamN5VEFhMUlCc004LUxiTkNoNkI4TU9kLUdvaFV0QmdtTDduM2JzaU0wNklXWU1JS0x4RUxja1FQRXR2eEdPaDlqMUdjWEN1bVhmUzNBeGRxWTZLZTNpOFE1eTNqWUktc09QZGVEaTFmc3VuR0FsZTZxcS1QbnNyODNKdVpLZWV4OHA3a250clVoODhrYl9CY3NLM1UtTVFlQlJZTkVwRUd5U3FLdV9BNXVmUWhMYjIteTl6YUhxM1Ewc0ltWVBfcHNSWFE4YlZBNWxzaGdjakxBRENsUUstV05CX3FyUVJLalEzMjFLRWEzcU8zek5YclM0VUpkUGp2eDZ3M3lTWW5wdGtsbmFEeWFYc1MxXzRGelVsNml1RjhpdTA5RldqVVRnVzF6OWp1MDF4YkR1ellVZ3VEVll4YzNhNW1hMWNzUlZMa1c5NE05U0NHY3VSM1NyalRTclFFNHRIanlqV3ZGX1F4eHBiTkZ6SXhEVFo0VTIyT0lnQmNCaEpHUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQ0lJOUlQeVJuRmN5R3dRdDBEbDZJRkh0a1ZfLVBqWFgzYVhmYzVtVThyY3NHVjhSTGJQNUQyWXJHMm91dWp0TS1TbWRwbkpTMUFiQ3J1clI1RHViNTlaSi0yMzdPN0RsZjBQZHVGdG5ZM0tUR09NWWN2em1mSnd6SWJ3aW9wY1pSYktyb3B2X1kySUpvWDJFWUtaMHMweDZ5R3AtNTd4aWtONzI3RWR2aU41blZnUDNaTzU4RXBTdDc2aEhPR1NrSUZINmNTV2U4ZWhSb3JTamNKZ3RBR19qWEdXZXh1UUhOY1JTcGxHcnlxSlY5alBTLW1rNkdyamsxQnRBSGVnaw?oc=5"
     },
     {
-      "title": "美國四州聯手控告中美九家AI企業 開發對公眾安全構成不可接受風險系統",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNUkhJTk13OHNhcEdFTERnLURzeWZ1eFBfenFodkxZMDZqc05WcjJDOWZpbmVyRjgyc1RmZFRXRWNKcE15cV8zZmQta1dVT0pBbS1zSzZieW9HSU9JQ21rdHpQOFl4NTFQV1JobkRUd2hsMTc4ZnlBdTNzd3Axb05XUGZ1VGlpc1pwV1ZKei1Mc3lMREZUT0NJVjJBVExsdHFsZmVMZVRGY19TTmtWb205anphU0pjdjB1bDBVa0Vld1Z4VFlQZllQbkhlaTNGdENQTXBkSURFRlpvb1NCcjNNNGJVOThqR2FhbTZBUS1IMEJyQnJNU29uLUFQZlJnZ1RiUjV1YWxSRTBTb3RtTzdIVk9QVjZMUjdrVjZpT3Jvd0E2ZDhTOG1TRVJJMjZKX2M2d0M4TG53ZDVaZ0FrMkNYa0l1YTFHTk1Vd0RJOWlnMU04NUU0djMyNnZ3SUZrbTUzMWNQQWRzMFh4V1lOdFYtY2pjdFIyU0NaWThrdGR0ZXhia0VUSWNWeEJlT3JybnZ5TGxXRk9kMXk0blJzOHpxWGw1SkJUQkxXQ3VHb0VJVUo0SHV0NkpsSFVnS1M1Zw?oc=5"
+      "title": "專訪：美國前高官稱日本應建設性地討論無核三原則",
+      "source": "共同網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQkpTdXEwU0JQOWY2R25vMkdNeUcwbmVSS3ZDT1UycVN2VVY4cURQMHYzR2ZxVHpLOEZsaEM5MVZBUWFPN011UXFYTlRkMjNFNlpHNnlHOUU?oc=5"
+    },
+    {
+      "title": "全球341名記者遭監禁 中國連續第四年位居榜首 「保護記者委員會」警告公眾知情權遭侵害",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPTmpEMlhYYXloa2JZbzMzYU53Z0IzMmJSUVUtYVFHWVZrc3pQbnJ3RHVZS1ZZV3dldEEzTFY3N2dSbXVtV0lnUnNUbklBQTgzRXNoUDZJWDRzRl9ROVFNQjh5T1g4NFhJR3laaGtRSmJsbnFWel9tT3ZxX204alI3RUljOHRvT3JIVjFZUmxlcVkxaVU3QzdLOEpteEhZMzRXMXVVLWcwVDBNVGVrMnVSZkJNTkxlQlhCdVFFMGc4MklELXJCVUlBd1BfdHFiaEhoVEo4SDQyX0dERi1keVNjeTh0V2JRNVQ0dTM5RGdyd1JFbWcwcmNjQkRzSGx4dUptWEpRQmlvQlpmT3dGODBQZVphX2J1bmx6c1BSR2tHeXNSU2k4UFlxRHgyTmdxSDNFNUlYbF91andiZHV0TnRzdzBOSV81bG1BUHJfbTVlejMwcTk1R0ZYNmd0UmYxTHJYY0ZOVThzMWhnWjJuallJ0gHvAkFVX3lxTE1kajNsOXBfSzF3WGt1NWtLbkJkSGMwMmhFUXVsU1BoMFBBWUR2azk1OW5QNEVUUHFDWDF2c3BBd2ZUZWVUUTZpSVpJaFA5VTAzX0dKajRRVU1fZTNZRDVDOHFHUmMwT2dvcXdTejk3d3dqOUN1cDY5c3p3WE9YbjduOEJfN1FldUVkNS1qLThZVWMzMGNnN1NqQUpHS21Kci1mZHJyd1Q1cU50aHBlNE1PQVFkNHNfMnBaSVdSOHFDWnhkRXQ2YnUwRnlhX2g1WDdOc21MSEFxSDdxSkNOU0Z0dHl6b0pwY1QtdjlrVjZUdk8yT2dFeTJTQzQ0UzFSVC03TlJRQ3RGdk5iM0RMRUlESW5WYUJnZGZFMFk3aWpKOWstd2xSVWZxNHlnbGJKVXp5UHVYdWo3b09HQXRseG5TMlJSV2JqRlJJc2tQaDhESkJfWHV4OU5ud01ZV3AzMUV5M0tRb3JoSV9oUG5xd1U?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "分析指聯儲局加息未必能迅速壓低通脹反而可能損害美國經濟美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "科技股反彈及AI交易提振美國股指期貨周四盤前向上美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzM4T3dLZC1uTWh2aWtpZnlUbXpwNGxyOTRzZjNNWFR2SzBOalpDTGFNX0c2a3FOYmNlYUV3SVFjTkNlcjR4WnRZSVo1T2R6SkxJa3hfMDY3UWY3blRiWThKYWRTNF93dlg2S29sRlJwNDAwbkVGMEpyMGlZekNsN2l0ZUcwVUpNMXRn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0ZZY0d6X09CYlVwMGdnQjhLaldNVmloOGMzSXZacTd3S3BGVEJYYkp2SkZ5M05vdmx2TWFyeDliOEdGNHFvai1rNHZkTF9UTXpJUmhTVVpOcWVMSmdhOFhrUGFwdHl1Wmx3Y2FDa0JqeXpTRW9qVGVMVjdBUkdHcmxURXZCcXlrTmdn?oc=5"
     },
     {
-      "title": "聯儲局鮑曼：降通脹仍是重中之重 關注政策收緊對科技業投資影響",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5neGZwUWYtSXRra1NNcG1BLS1xWVN0dTlFOGFqR2NYd2lKQkotZWtVdDNlSXM0VE9JMVBiendLZUtvdXNCT3lNTDdVeWZLLTZZWVd1MHFJbFZ4LURxM1FMZmhSVWFCYWRtc1gyUS1yTQ?oc=5"
+      "title": "【美股盤前1217】費半大漲！美光傳出好消息？｜豐雲學堂 2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQVFkT3QwbDlkeU1ZWUU3VnZGSWxzTk5xaWk1RldJaWNyNTlCU0VabHBQa2s5QUdiUlFaWGN4YTI5Szg3a2NLNVE3X0tqeVR6cHBTem9mNlhDTnV5YU1OZXFHVnZBd0NjSnN0X2VMT3VVaVRKbUlpczJMQ1JwcV9GSFRJWEVtam1aSWpydUw3YUJsbmFkcWQta1Z5T1dqaUpMWlV0eGdLekJUcWw5SF9oYkRJaWFRVHJiRmNZcUtYaElmUk45bWhiejF0V3ZfTGxBUk5LLTRFclFINDQ1VDBvcGNCLVBSQXVxdk52TjlBVVJCU3dtcEExX2RPbnRjR19wSXhFWU5pWERjSlhVTC1XT0FRVk4yQTVCWlJ0SjM2clBGNktxQ25Ca1VLTHRQTFVqb2Y5MXdZcTYxSzRKY2hTaFJsYw?oc=5"
     },
     {
-      "title": "拋售加劇！華爾街老將清倉英偉達 現在想法是「低買高賣」",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzZON1VlWFYyTlZBTExVYm11R1ZNQ0stWVp1OGpYaTlvSlZEaHJteDhYVGRlR3M5WDFSUk9pUmFaZTgzYVpKdk5hOWFSOEFrUXNCaGppNHpTX2hwMWQ4NGlRbS1SeS1ralhwcVJvQ2FxSXA5d1M2M0RzbG50RE1EY1poc1FXVGk4U2RUekJ4S0tJekVrWjhYM0JaRGFjTUJJejcxQnkxa0RkSFgzb25BMmE2aXlwWVRCOW1lRHhhYzdESktkaGFhZFNyMzVOYmwzVlNCamVHaEJYeWQ1RmFQSUJOeDFOU0o2NTNadDNlaXE3aDl5dVZOcmF6QlVYVV9CejlwSG1QMzE0N0ZGV1Y1Y1kzTTdZbzR4Y05meFFfUzcycDN4R2tMX3p3RDhXeGpZb3M0ZG5TUHdueXJrMEdUSWpLQUpsX0xVa3dvNEZRaEw1WWxEOExITVBRNi1OOVFReW1qR1E0bmVta1U5MnlWM1RMMmtuUlR6Qm5OMmtIT2hjdE0waG9Jai1XMGtZZw?oc=5"
+      "title": "英國央行：會降息還是不會降息？",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVY0aVo3ZGJMdFV3OGlCTkFjbjRTVUU5a0J3RzU1SXM0dFdDckFYQmc2VXZ3YUxuN1kyQ1N5OTFFLWhHbVU5UGlQYjZCYWxSeU9veW55YnR4WW9mVEhoMDRGVEpKQm5xMHpseGUtVEQ0N2lFRjJxLWc1R1FlX3EydFJsWm42YTNSdW5rc3AxT3FIN1NfeXY2cHV4SUFlMEsyRm9PcQ?oc=5"
     },
     {
-      "title": "貝森特批聯儲局缺前瞻性 「太過看倒後鏡」市場過度憂慮加息",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNN2ZHRjRxTEUxaXpMNC0wT2NBbEFoV09RYzNJZjB0WHRLSU1aeU02VWZMOXRrdm4yRnBxYTI0R0J4Zm5vRmE5ejU2VGo3RUxlSUVYZVFJQkp3Wkc0djhiQ3EwMHloU2NVM3pzV3kySVVqS3NXc3FTb3VTOTFEellBSEtjbFc2QjR3VllrdlJwMWlJeDdrdmpQVy1tUDJCcElFcXEyNTlGMHFycGtTWFlydXVxd20tdXdRM3FTWmFYR3NhSVIxT2swRmt4WmxJaS1fX2RoNldtS1R1WWhmVE9FMXZzMmxhWW9RZHVkWnRpTHBvMWF2U1JDOTBIUjlEeTQwSWhYTFFoc3FLajJYNVJJak1RaVNuZEJ4Z0dPTjk4eDdlOUNMVXBjVmpaUG5XWkJNY2tmOXhiUW5ZMEZwMVhTVzlpZGlnZVlSWVM0a21RbjRCb09ZMVJ2ekRFMEJyS2xNblluZmVsN0NiUDcwN3dYRjlPSU9UV3dlQ3Bpck5LWVZfTFZ0RFV3dW43bXhFYkU1QW9HMkRXRE51SVR0eWhvMThzSHk?oc=5"
+      "title": "美股異動丨Moderna盤前飆升40% 默沙東漲超7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZU53aDNaSk85S3V3YkF6UVI1cWhMNHNqeTVqT0VtbHZLYWlpU2hxbWlMV2ZFdXhWUjgzYkNlR1BVZVlTbkI1aXk5LUxSVHdhY1EzYXE2RU5ZX2Z1MC0xOVp3czVuYzlVUDJtT0NhdUY3T0tWeF81UWpSbC1CZ050cjdXX3FmZHRwcVE?oc=5"
     },
     {
-      "title": "【美國息口】美財長貝森特批聯儲局利率政策欠前瞻思維 冀當局不要過度緊縮",
-      "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPUUh3aFIxeElPb3dZZDZIYnRRaGxJWXRoOUlXaUpKck5GaVJaa0VFdXZra1pKbzExV0EtdkVaYVQ3QmhDV3lSNkZBZTRpQVhFcG02bzBEUnhVSlhqQ3RIQUpTMmxUcWhIWTVLSGZUOHRSYUxEb01Qb0VoRVloZTAwbUtycmpxaWN6RnNuWDg4N1BraG5kYVh6cHlkQ2prbkVQN2VQeEY3WmJIN3dwelhKNmZyNFdvU2czUnMxcWxfV3I4aEl1S3pxNXRzclpuc3ZZaTFSclNsSDhFcGtDTlBOWGdhZk00dmpEQ0JnNVZjVXBka0c0WUhjNjBPR05JMnBnaHhlcUFUdmRVUV82eXNGWmkyOW1KbzhGV2RRLV84eld1Wko4QmQzTHg1X2RNTUZrRWdWNW1wdEZOdzBobXZzMDJtODUwNlVBb2YyeGNSZ3dsa2xhTGFFMW5KdXJha19uM0hDQlZYeHM2WHlaWUtaalF0RGx2VGt5TXp6UW91dDlTRWFQbV9XY0RDdXh0czhWMVMyTDVhZ0kwNmh3VDNDTmZ1NnpYU1pHc0hLSzEwX0JCUUZ6QUd3aWJ4b2loZmRUdThGcjFWZkN0aDIyQXFhQzNfOVJZZWQ4UnNxTTNVNXl1OG0wWHhMeGM3a2E4WnZkTlo0dQ?oc=5"
+      "title": "美股異動丨諾基亞盤前漲3.6%，獲AT&T訂單，供應600MHz頻譜無線設備",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjIxNHNIMnRQR0RNNWR2c0hBbmR3a3FoYkxZdHA0amZsQ3hXbHJVSWpLcW5vMUw5VGtKWUd5SzQ0WEZzbXA1NFdZSE84dDlPZ2dfS3Z4LVUyQ0NibFZ3VFhmejlZRFFMLUNpdjlnanMyMXZyLVJCU09DVkY2cnd2M3FkOU1yN1dkV2c?oc=5"
     },
     {
-      "title": "科技股領軍 美股反彈收紅",
-      "source": "Rti 中央廣播電臺",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85a2JaLS03RmpMUHNUWGdGd01lV3NSTlFVdkZINTdlTUE3NlhVeHBzREl3ekNLSzVQdXpIMmpnLTBiZ19sUjZKbjR2SFo0cnNkLVZteVNCWlY?oc=5"
+      "title": "美股光通信概念盤前集體上漲，Lumentum、邁威爾漲超4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMzBzdll6S3FKbkFEeVBvZW1fT0NaUVFhRVUzRlZwaVFKOUJMTDVCdHEtX3k3dmlOa1J0Y0R6ZE5YeU1URVBhTkMtVFY1eTBXVjhfMjdzWXB4Tm5oanplRElPbVM5SGw2eXEyTVVxdnRpMFI1TWVlVDBDRmo2TjZnUTFPc0pnVGM2VUE?oc=5"
     }
   ],
   "events": {
