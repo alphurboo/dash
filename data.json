@@ -1,38 +1,28 @@
 {
-  "updated_at": "2026-12-17 07:15:27",
+  "updated_at": "2026-12-17 16:15:38",
   "gas": {
     "current_label": "12月17日 (現行油價)",
     "current_price": "143.9",
     "predict_label": "12月18日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "147.9",
+    "trend": "↑ 明日預測升 4.0 ¢",
+    "trend_class": "gas-up"
   },
   "news_world": [
     {
-      "title": "中大一帶一路傳統醫藥大學校長論壇推動國際合作",
-      "source": "CUHK in Focus",
-      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPQjIzekRBZlRWRjhnWWtEZFlJbmN4WHdVcTAxLUN6VVdmdmk5eUFqWFE2eG5ScVBxZzRnX3plWmN6T3BZelRONWVBczFOYXJjckhEWE0tbHpzWGVDUUFqUDFYQXg4NUZQbU9VdFVsclM4cDF2blJUWFBqOHkycEhZVlJvZFNyOGVkZFNvbXh5M0V3YVhZakt3RWJZcG50Y2ZoQ052WjlNeW5TRnIySlY5YVNCNjJEUGFVYzZNX1lsSEUwckNHYWo3ZnhBeVdkR0Qwd283RjNrUWxoMV9tWHlkVFc3VXVKX1ZveWhta2UybVlneTlhd2dORHRpMUhFWDhIVkRfS1Y3b01aYkdXRDRLQWFEcTFLdWp3QkNONDlVVWt2WWRuNTRGOXdfc1VuSTRoWDdwbDV6Vkg5RVZfRHppMGJZRUcxbmZaSFFXSkJWdGNlQjgySGpXNHk4dVBrODJkXzRQV0NYVDdfblJWdGZkbk9IeVV2TVhOaGVRXy1MT0tOdXQ4Vmtzek4wTFpxdw?oc=5"
-    },
-    {
-      "title": "凌激主持歐盟企業圓桌會 逾廿家在華商會及企業參會",
+      "title": "國會通過對中國汽車實施15年美國禁令 法案送交特朗普",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Sa3BGRWtCbExhaEQ4QzM1VXBMdjdJMEluU1VxeTlYd190MEtHZzAyNW5GMXdfU1V3d0RuM2JqRkpUS01fX3h1V3JYRVBnRUxqNng2V1J6eWlxLTJtVFo0RUxEX3kwa0h5bm11aWRFWl8?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44MEI0a2RoRVlNdmNHcTVXS0o4SWZfTVdmUUx5cFNKT1oxcHluem4teUw4RUVtZll3dDZfV3RMQTVSNERQbnZTZktnbG1ZOE1kYWhfOWE1cThBOXFsSzl0YjFicjhHNndERXg0VVV4MFk?oc=5"
     },
     {
-      "title": "浸大舉辦「性/別國際研討會2026」 凝聚力量共創改變",
-      "source": "Hong Kong Baptist University – HKBU",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVi1tZWFjaEVualN6anBHVDA0VUJJVmVveG12ZlF4WloyaXFfblJQUk5CS3diczVaZHpOT1h6Q1NoRnNaeTcwYllxeV8zWE0waFFoZXVxRVV2UHVib3FLVDkzdFNYU2cwcGlLYXMwVXI3N2hqSTlyRlNPNERHc2t4YzJnVW9Tcm9BN2JXSzJrbTN3Vy14QWFYV2hhY0stc2NsdVpZNzU2MFdUVXdkMHlKUHI3cDBpTUhCMzZndjBRWEFMcHZveXVIZWl1NXAycmE1em9aTXJkZVk2TVBmYl9MX1drWXk3Z2lLYUlQSTNSWmxydnBfd1ZPNUM5alJUQQ?oc=5"
-    },
-    {
-      "title": "歐盟指TikTok違內容規則處罰款逾19億歐羅",
+      "title": "【私銀觀】美國在2027年或須宣布能源緊急狀態",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdHVMSWRaNzhOOXQzeGVVcEtKOC1YTHdPR2cyeWpmNlNEdFplLWRuQVZScTZIemZTU2pkSnRKQ2d0M2hNUk4zS05paVB3OXI4Q2NQOXJEVE1DcTZYd1FGX1hObWJ4ZU9WYmltaUxKVW5qaUlHbFMzd1hocDkwbWplLUFHZlYtNUIzSmI2RHhCWFYtd1FFQ2w0N01XM20waTRVaTg3bS1SNzZUd1BkWTV5TnYzWWhtLTZzaEFBWFkxbnVqSFZNcHVDUWh4S2ptaTQ1U2dfMTRWZi1LOWpidDQ2Y01qUk5aXzRPUXVyYzI2NlJ5bEQ5N2VWQk1Qem00M2NiZHNHYkE5UDZjSXZfLV9NN0pLWTBLNzdmNFZZeXd1eVlHWWRE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aV1k5LWFJaHlfa2lYTWViWktmTnBvSmxGQTA4dnlINU1qZEtDSS1KX25MSzc5cDJvYm1aRXB6TFZqakZlSEFCNC1remRKcHhyU2NXYQ?oc=5"
     },
     {
-      "title": "美國國會通過法案 加快對台軍售流程",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQ0lJOUlQeVJuRmN5R3dRdDBEbDZJRkh0a1ZfLVBqWFgzYVhmYzVtVThyY3NHVjhSTGJQNUQyWXJHMm91dWp0TS1TbWRwbkpTMUFiQ3J1clI1RHViNTlaSi0yMzdPN0RsZjBQZHVGdG5ZM0tUR09NWWN2em1mSnd6SWJ3aW9wY1pSYktyb3B2X1kySUpvWDJFWUtaMHMweDZ5R3AtNTd4aWtONzI3RWR2aU41blZnUDNaTzU4RXBTdDc2aEhPR1NrSUZINmNTV2U4ZWhSb3JTamNKZ3RBR19qWEdXZXh1UUhOY1JTcGxHcnlxSlY5alBTLW1rNkdyamsxQnRBSGVnaw?oc=5"
+      "title": "盧特尼克證詞引發兩黨議員質疑 美國國會擬邀貝森特和格里爾作證",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUFU0V1REWGV5ei14eTBJNkxtdzk4cjdMRm9ST1Y3Slhlb1g1eHlrU01VWUxVRmZOanpyZVlTRWhGUjhzLXZ0dm1wMjB1U0JJWDFiMm1PQjZOamxlSnM3Zi1lNWlkc19KbVRqR3FMSDQ4NVhQMGN4WnhTWXN1bDhrUEZOLUR3b19OdjBjdmd1UmdHWkRmMlBoZld3Y3FUVmFWZElMZDdRR0RvejlzV3NXbzFMRnEwWG4xUnNOSHh2b2hWaGZEc1NuOVN5WG94b0NoSmt5ZW90Ny1pdGN0bjVQWUtuN2RGLVVnTlprcmVTOWNXWW14WThxcHU1X1VFa0hBRVpTU1VUM2JUM0RBbUY0WnlxdTJzVlIwcHZjWVFqSG1jOWRnZ29aTEZPNGdzVHNCY3hkV0U0X1diRFVjanBWZUQ1a1hLc1l5TlRJTXZmaERsdEpNNFBDYUJXckpEaTJsczNxZmtxQk9LUktoaFVHVExhY1RJUnA3S0RQQlU1cVNxbVZOdU5NZzZmbFZtYnBpN3BmdEJUa3BEa2R5d1dWT1RjQzBFSk5XUldLTFNPZE95M3RlTTFvZDFfMA?oc=5"
     },
     {
       "title": "專訪：美國前高官稱日本應建設性地討論無核三原則",
@@ -40,41 +30,51 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQkpTdXEwU0JQOWY2R25vMkdNeUcwbmVSS3ZDT1UycVN2VVY4cURQMHYzR2ZxVHpLOEZsaEM5MVZBUWFPN011UXFYTlRkMjNFNlpHNnlHOUU?oc=5"
     },
     {
-      "title": "全球341名記者遭監禁 中國連續第四年位居榜首 「保護記者委員會」警告公眾知情權遭侵害",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPTmpEMlhYYXloa2JZbzMzYU53Z0IzMmJSUVUtYVFHWVZrc3pQbnJ3RHVZS1ZZV3dldEEzTFY3N2dSbXVtV0lnUnNUbklBQTgzRXNoUDZJWDRzRl9ROVFNQjh5T1g4NFhJR3laaGtRSmJsbnFWel9tT3ZxX204alI3RUljOHRvT3JIVjFZUmxlcVkxaVU3QzdLOEpteEhZMzRXMXVVLWcwVDBNVGVrMnVSZkJNTkxlQlhCdVFFMGc4MklELXJCVUlBd1BfdHFiaEhoVEo4SDQyX0dERi1keVNjeTh0V2JRNVQ0dTM5RGdyd1JFbWcwcmNjQkRzSGx4dUptWEpRQmlvQlpmT3dGODBQZVphX2J1bmx6c1BSR2tHeXNSU2k4UFlxRHgyTmdxSDNFNUlYbF91andiZHV0TnRzdzBOSV81bG1BUHJfbTVlejMwcTk1R0ZYNmd0UmYxTHJYY0ZOVThzMWhnWjJuallJ0gHvAkFVX3lxTE1kajNsOXBfSzF3WGt1NWtLbkJkSGMwMmhFUXVsU1BoMFBBWUR2azk1OW5QNEVUUHFDWDF2c3BBd2ZUZWVUUTZpSVpJaFA5VTAzX0dKajRRVU1fZTNZRDVDOHFHUmMwT2dvcXdTejk3d3dqOUN1cDY5c3p3WE9YbjduOEJfN1FldUVkNS1qLThZVWMzMGNnN1NqQUpHS21Kci1mZHJyd1Q1cU50aHBlNE1PQVFkNHNfMnBaSVdSOHFDWnhkRXQ2YnUwRnlhX2g1WDdOc21MSEFxSDdxSkNOU0Z0dHl6b0pwY1QtdjlrVjZUdk8yT2dFeTJTQzQ0UzFSVC03TlJRQ3RGdk5iM0RMRUlESW5WYUJnZGZFMFk3aWpKOWstd2xSVWZxNHlnbGJKVXp5UHVYdWo3b09HQXRseG5TMlJSV2JqRlJJc2tQaDhESkJfWHV4OU5ud01ZV3AzMUV5M0tRb3JoSV9oUG5xd1U?oc=5"
+      "title": "國會通過對中國汽車實施15年美國禁令法案送交特朗普美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRW9pU08wV0tENHZfZmRhN0hIVmtPSlBiUWdHYlNCUFJ4UHhDd1NqNW43VTJ1X1BvUmU1ZG80Tmp5cU9OaVR0NzRjVll5Q1ZSUlFEdk9mNlNQYzNPamt3U1JnVkd6c1ZIVDhzU0tuZVZtcWlZVU9udnZyVE11TlJVdkVEVnJmWnEtTU5z?oc=5"
+    },
+    {
+      "title": "輝達聽證會丨盧特尼克就晶片走私疑雲與參議員正面交鋒",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMXYtTEE0dEhxSVFuVU5JbEo0WDlMdmdja25oWTdWM2ZUUmFrU3lES2RCWndaR0wyV2haRDZwejBzTmJOOERGT3czWVMyaGVIdElWNmdFeEpYbmY5UWhLSFVUSi0xYlo2Wk16ZGpid1NzcmFrNzQxaUluMXN4a1puM01wYTc3ME5ydzU2WVZ6QkpqTzhCU2Z4TkpIRk4yaXpWQUp0anZDZGtiNmU3cmhlQXR2Y2JqeE1zSC1pd1E1MnlNQzMwZW9IdGMxQl84d1RGZ3JKZS1vQzhDMmN6T3JLc1FVaGFLOWtKNmVxdlhLc2wzOE9fTGd4ZjdUX3ByNDJmcGJNMFBFMk54RHBCdHZyZVdfYjRNaTVScmFPeGlxQ2V4OFB5VDFxYlZldG5JSEJVTHh0VERGa3JRc3Q4c1YtQkdPVVBjX0RoSFhTcFEwYmtTd1JB?oc=5"
+    },
+    {
+      "title": "美國國會通過法案禁售中國汽車至2042年 交由特朗普簽署",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNWURFT1B3YVFtSkJHWEY2aFlNVFFOMDlBYnMycUcwVDhyU0xyZUZhVjd1SjlRNHJnUXptYUlqdTQ4LS1rQkhUd0phRmhFVXlxdExCRjFNTnNhbUgtMEl5Qk83azZZY3FKdDNCVzV4TnloMHN4N0lGd0xEZlgwT0pNNWxzdEF0TUZtMDE3bDJMd1hZVFFQVGZQRU1lM1psZjlCbF8zOGNJUGdBY2hkNmdaelFQMUlOOUg2OUFSQlZmYjRnNWsxZU5QMHRhenB0YU55RHZCTXgtRF9zbEt3dGpQRkU4SEc4cm5hRGJxcGNsSXM4dkVwbEJBS0MzT3M5VHN1bXZaT1RDLXR3T0ttcmFmckJEb1RtMzF5THJvNEszLWhFMWRNY0dtSUdOcWVYV1lvdkZfbUp1OG53eHRFSVJmdWV2c1FWbEx0MkY0bUgzLWRWNGc0Y1lITlRPTllhYS1ScEVfMExNWFhIa3ZKLU5YUUNUUjNGSGs1cVJ6R09wbzE?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "科技股反彈及AI交易提振美國股指期貨周四盤前向上美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "歐洲股市在科技股大漲帶動下走高 英國央行意外維持利率不變提振英股",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQLUlYVkg3d2lib0FJTTF2RjBkdkIwME9DelJZYi1sdEUyU29tTDROTTl0N2ZCU2JmeHVDcE1QWEUxd2ZDai12N3VtUzJQUmE2M2FWcERScVJMSlVPNXM4SVdPenZTYTRjWmhMSXVkOVo2VjUteFVOcGpvWWpOTHpEZkFFWFlBSWctaTV3OFNsc19UWElrQ2MweFBBdG9DQ00zMlNiMkgwUFNqajJZNWVWR0wxcVJRQ1Q0UnBjQUpFQ2w0bUFEbzNjOW1SY2Z6NWR3V1V3TXpJTnNZb01GZ0VDMTNBajVqNWpDUGtBVV9Bazh2XzR6bzFQUWxJb3E3dGdNLTcwZzRGa3cyZ195RkJ0d2YwVWV1U3o1TExQQWZDVlBvaTdOUWJHdlc1TjRRbHhQT25LUEw4eDVQTVNrQXpIcU0xSDFuLUltLTVjaC1GVDA3ZGlUMHhfX2kyUW5CaFR0aF9rVUs5c2t6RkZTbnZmNzMxQ2J1SDhYY1k3ZzFnOVNyQy04dExtODlDYkk2bjJEYndSVjA4eXBGclJCS2pnU21kYTJmU2tRUDJiVmRDOWRDYWt0ZE9BNUNiUHhaX1VPVWNUZFo0NWx2V2JpaUhpZHVZdw?oc=5"
+    },
+    {
+      "title": "更新：輝達帶動科技股造好 美股中段上升",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0ZZY0d6X09CYlVwMGdnQjhLaldNVmloOGMzSXZacTd3S3BGVEJYYkp2SkZ5M05vdmx2TWFyeDliOEdGNHFvai1rNHZkTF9UTXpJUmhTVVpOcWVMSmdhOFhrUGFwdHl1Wmx3Y2FDa0JqeXpTRW9qVGVMVjdBUkdHcmxURXZCcXlrTmdn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0FpeTVpWHJYdzNlUWVyai16QVhCblhKR2dDbVBwTGZyUUNlT2I2UDVoSm84ekVEbl8xQTVaVEcwaWgyUzZBdEM2OFIyOEFxQzNNYklsMS1OTmF2bGhIUkZUWkdKa0dNazA1THlUeGlHYVUxaU12NGJUbl9ycTN6YlVfODVWZktJbnh1aklPc2RYYjNraldlYmdEbDZKNmJrNGc?oc=5"
     },
     {
-      "title": "【美股盤前1217】費半大漲！美光傳出好消息？｜豐雲學堂 2026 年 12 月",
-      "source": "永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQVFkT3QwbDlkeU1ZWUU3VnZGSWxzTk5xaWk1RldJaWNyNTlCU0VabHBQa2s5QUdiUlFaWGN4YTI5Szg3a2NLNVE3X0tqeVR6cHBTem9mNlhDTnV5YU1OZXFHVnZBd0NjSnN0X2VMT3VVaVRKbUlpczJMQ1JwcV9GSFRJWEVtam1aSWpydUw3YUJsbmFkcWQta1Z5T1dqaUpMWlV0eGdLekJUcWw5SF9oYkRJaWFRVHJiRmNZcUtYaElmUk45bWhiejF0V3ZfTGxBUk5LLTRFclFINDQ1VDBvcGNCLVBSQXVxdk52TjlBVVJCU3dtcEExX2RPbnRjR19wSXhFWU5pWERjSlhVTC1XT0FRVk4yQTVCWlJ0SjM2clBGNktxQ25Ca1VLTHRQTFVqb2Y5MXdZcTYxSzRKY2hTaFJsYw?oc=5"
+      "title": "美股初段升約1%至近3% 納指升幅較大",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ja2ViZkNkeUU5YmwzRDd4R294S2Nid2NDQXMwbEU1MF9IeXdHZ3pyNzg1dzBDVWJ2RWpEUUl1b2ZxTXBXZ1VsZmpSUXdNYkZ2OXhLQ2JkT2dXY1JMRkNGWThmRC1OYzN0NmpLZFpzVQ?oc=5"
     },
     {
-      "title": "英國央行：會降息還是不會降息？",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVY0aVo3ZGJMdFV3OGlCTkFjbjRTVUU5a0J3RzU1SXM0dFdDckFYQmc2VXZ3YUxuN1kyQ1N5OTFFLWhHbVU5UGlQYjZCYWxSeU9veW55YnR4WW9mVEhoMDRGVEpKQm5xMHpseGUtVEQ0N2lFRjJxLWc1R1FlX3EydFJsWm42YTNSdW5rc3AxT3FIN1NfeXY2cHV4SUFlMEsyRm9PcQ?oc=5"
+      "title": "【美股】2027展望:合理的股值和盈利增長",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaUcwWlpoMS1FNXNScWhwVmkxVXBkNzItYXNoOVdRaDdyT19oaF9OY3hJU2xuUlZKMEdCS1QxQ1ZzcTVET0ZmV3loSWFLN0RSWTh1bTZXVk5lVmsteU1UYlN2cDAxY1pFM0VkSldxLUVFWVNpcFotcXJaNUFQMDhlVjZQVWI0dElGckpBa3lIM0JOelNkVzVvcEdKaDBhcWtKaW1pLTQzSmNmSWdJUkoxTldBT0VsaTZPdl9KOGVDTkgwQ0pUMGdTU3dwTnB3OEJoTVhGc2hvcUpLQk9nZl9MQkhoYmRFYkUwRV9KV3MxZVpRNVI2Uk00Q1BfcTJRNWpiUkluN3BmWDlQQjJPWGdEVGc4enZvZ3R5MEdHRTBSOA?oc=5"
     },
     {
-      "title": "美股異動丨Moderna盤前飆升40% 默沙東漲超7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "12月17日美國主要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZU53aDNaSk85S3V3YkF6UVI1cWhMNHNqeTVqT0VtbHZLYWlpU2hxbWlMV2ZFdXhWUjgzYkNlR1BVZVlTbkI1aXk5LUxSVHdhY1EzYXE2RU5ZX2Z1MC0xOVp3czVuYzlVUDJtT0NhdUY3T0tWeF81UWpSbC1CZ050cjdXX3FmZHRwcVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmJEVTYycmRFbkRDMzQyUFlQWjM1V01kdkNNWVNjZi1YTVFVd2xGNGtfVXpQaGRiS1FlUl80OUVNc3BJNUdldl9mcy0yazFnQW1yTHpJTzZ0MmxBREFRYm1kS3BrX0dpVWxrZG40OC1kWTZYRlQzNWV2Y3Jvdmc4OHMtQnZwdWc0enJB?oc=5"
     },
     {
-      "title": "美股異動丨諾基亞盤前漲3.6%，獲AT&T訂單，供應600MHz頻譜無線設備",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjIxNHNIMnRQR0RNNWR2c0hBbmR3a3FoYkxZdHA0amZsQ3hXbHJVSWpLcW5vMUw5VGtKWUd5SzQ0WEZzbXA1NFdZSE84dDlPZ2dfS3Z4LVUyQ0NibFZ3VFhmejlZRFFMLUNpdjlnanMyMXZyLVJCU09DVkY2cnd2M3FkOU1yN1dkV2c?oc=5"
-    },
-    {
-      "title": "美股光通信概念盤前集體上漲，Lumentum、邁威爾漲超4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMzBzdll6S3FKbkFEeVBvZW1fT0NaUVFhRVUzRlZwaVFKOUJMTDVCdHEtX3k3dmlOa1J0Y0R6ZE5YeU1URVBhTkMtVFY1eTBXVjhfMjdzWXB4Tm5oanplRElPbVM5SGw2eXEyTVVxdnRpMFI1TWVlVDBDRmo2TjZnUTFPc0pnVGM2VUE?oc=5"
+      "title": "Interactive Brokers宣布開放週末交易，進入全天候交易美股的時代",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOcGxwMTFZaktzNnhfdTdZYUFHd1hxa3ZHTVNyQVg1MHRxYUFEY0l4QzV4ekdSSGFXOWJFbzNQT1J6ckJ6YnBNQWVrbGE5NkUzTmR3OVA4dnF4MTJnbERzSUl2eXZ4WFg2dGRSYlFNZ21udFl6QW9QYk5lNGQ5WHBVUmtDYUpISllYZEJJY1BHLUdtUkRXLWVtTjFCTjdONjMyMXpDT1VoZVUySlBVLTNNeDZxX0V0VzU5UDAwYVFsSFNmS1IyQ2pNRFRnUTlPZHdrRk5PdmFlbklEOFY1TkNkZ1VUSm01c29NYkpVM0I2MF96QjFzMHh3X2dja2tBcXZHay1ZVy1TN0ZoQ1V6bUxaZzFwaGtkYkxZMDlqX011VGp6UzdWV3luTmt5QjZMTXdUOWZkYkdvZnhzeksxeEZQWk5nTUszalJZeEI3MHE0Y243TGtCVUdadkxqU20tWjY0cXBvVTN3?oc=5"
     }
   ],
   "events": {
