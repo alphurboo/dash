@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-16 16:15:28",
+  "updated_at": "2026-12-16 21:01:22",
   "gas": {
     "current_label": "12月16日 (現行油價)",
-    "current_price": "144.9",
+    "current_price": "143.9",
     "predict_label": "12月17日 (明日預測)",
     "predict_price": "143.9",
-    "trend": "↓ 明日預測跌 1.0 ¢",
-    "trend_class": "gas-down"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "美光與蘋果達成85億美元協議 將供應美國製先進記憶體晶片",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkYlBkNXNKVFRGYkgyalFvSFJFSEprTndNMDFUZVVFcDdRbEwxMU5rbjBFSVV6anFISTBVMk5rVE9ZOGhwUEVmaUV3WUlmcno5MEZFNzB6WFRjelNpVVA2WWhGOENPazgwX1VneFc2UWc?oc=5"
+      "title": "俄烏連續兩日交換戰俘合共逾兩千人 美特使讚揚對兩個建立信任至關重要",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPUXN5THFCNHVDZ0dCSG1LQ0xUelhsQ3VVcnBaajVqYmRBQy1QRFR0eThjSUhVWHlDNWE1Y3ZnWE9GVEFaa1FJYXRES2NUSlZBbVc5QVJHWW0xZDZGS3l5NzJESjRiYm8yMFlTTzZFS3RsSmlhQVI3X3Q5MHNBYnUyZmJPal9YT0VCbmdaT09hcFVxN3luMEJndi1zNmd1MFM3c3pJWjZxSnU4RExBRHc2UmM2M3Q5ZWJNNHlHQmlMTW1neUFuaExXQVA1QmQxSV9oMGwtS2kxejA0SzNFdWZNMzVtcC1lc1BLZzh1cFBzYVhqVE1PWTZJbzFmRTlubk1mcGpLc2lJN29rWllobWZiOHBBWHFEOHJNZFNhWjdYcTZCZkRrdVN2TzJvRk9yMVNxdm9BU2tNYUE3bkNZa1dzN0V5c2NRQUpRVVhqSjd0UmhNNzM0blFtTGEwcVJLYUQxblRUaWoxN0M5eG1mcE9ibWJmMWM0VUJscmVjbXNRdS1Jc3dZUDhzd0JDRDBLRG92R1F6RTM5MUszM0RtM2VDTC1UVFB6a3lyV0pyTW4xTmUxNFNfUnFzb05wTFJpNVQxMXJrcGdqRQ?oc=5"
     },
     {
-      "title": "國際｜美國12月綜合PMI回落至51.3 工廠產出一年半來首現收縮",
+      "title": "歐盟對俄羅斯運動員的新制裁",
+      "source": "pathofdemocracy.hk",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcUhMQTZvQ1dKOVJpV3dfaDJockZ2Z3VuZnJrc1cxZVpQTmV4WjEwUTFyZUdLR29KZXBoTW9ZWkFjSVl6cFh3OUtLWjBaUFpVUkdZYnZHTTBXaVpiNGNuM3lCWmJkSDd1YUQtQVVQaWhoNjREZ3F1c3RwRkdJN2o0bm8zZk1aYWtJdVV2Tl9CY3gxRUY2bEVtazJaZ3JYN1dKeTZDdzkxZWxQTzFZMG9TRHBlQ3FrNHZJUldWRzFad2lUUG1makhKSUM1eG5hUlVETzVTd0w3aFdzSFFPcXc?oc=5"
+    },
+    {
+      "title": "習近平出席美國總統特朗普舉行的晚宴--新聞報道-中國共產黨新聞網",
+      "source": "中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmYUlTcUp1YVhTX1Y2ek12dHhkaEliOXJ4WVFJU2dleUl6VWZqOFB3S1ZrVWl3aDNtbmcyem5PcElOYTc0WmNRTjZzLTIyUmxvQjJnSkdqWTdjM2cwbjBmOXRYVFRxSTB4S3BmMC1CRUI?oc=5"
+    },
+    {
+      "title": "特朗普：美國很樂意在非高端晶片上與中國合作",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXZLTDVJb1VYbHRVdWRlcWpPODNHYzFMQkRoc2RLOG9mbjJnN2psQmN5eldpN1JvY1c2QkpxdlVYel9zWkxqTFBhMVpVOTZOaVB6QmN5czlRY0J4dnFYRmRYTUFSOVhKcks2dFU0c2x4STMxUWtPNm9TZkhQLUlJTnhLZU1rX25NdW92Z0Vxa2RpVGQzZVFIZTlGQVdUT002?oc=5"
+    },
+    {
+      "title": "復星國際MSCI ESG評級蟬聯AAA最高等級",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNaHItWWhTZGVkVnNMZHNpNDlLTGV4WXA1NG1Na1M4ZDNzdDF2VU8wZ3oyd1dZQndWYzZRQ2pKMktfSVZMX09OUFl0WWdtNWhfOGZRajJDcGEtVVMtbzI3cVZjTGZyVTVYTE5nZ2w3Wnd3R01CejBuTVlwbmRnWlhoUUFBdmdUTHplS3pBTEx1UXdNWUhjeE9zMldjLTF6dmpyVlplQUV1aTF5UVMxWDRJZzA2N0JuaHNZNmhOSWlPZ3VzRVRRdkszTlJzTGpJMlpUOUtsVjltbF96RUJXRkhRWkJUUkVKekdxVXJLeW9EeWlQMHI0RnVEWm02X0t3TU9mcGdMcDNncU5YaVNHaWhXMzd5aURJOWZIZUlhMkxPQ0VnZ0l1MFJCOXV3OGtiZ0o4SDgtRFpQckkwd1M4VnBYMnlCTDIxeHF4TTVZNF9RcElWYV96TXNoQk1vLUZLaU13NkdfQmNueWJ3dw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGxWZW1YaE5iYWoxWGdnSm5JdWtlUnd1RDJnbTc3RjFnTm05SEVzcXlPMThuSkhKRHVPTlNrVWtPT0lFc1doS1IwVnhlRjZwNjVzalByTC1JM01uOEItT0VtOS1fZUNzeEFENFJPdkxSVk5IMlloVjI4cURUSzFtWlNDOFFLTndIXy14THp1RFZkWDhBSlZtWl95cXlBRm9TWEM1M0pLcFEtbTdLZENRVmt5M1liZ2NDQTFhaUlNREZaLUJDU0R1MXJfNER5ZHFyWnRpRk1QMldwdm12WkVtOFlvd1RyWms1WVd2eV83b3duRUtiWUo4NURPOHI?oc=5"
     },
     {
-      "title": "特朗普:輝達對美國經濟造成損害",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOUZmcmpZemdvUEp0eVV0QU9ROWgtUWNvVDM3R2d1eDFrWXlzNk03SFBFYlZMVDhzQm00c1VTaXliWHFOc3B4aDBKT05zNGdFMWR6YVlfZTZJNVlqbjZTUVI0aWVaZmRMLVVobU45ZldiMVJvaWtIbHZpSVR4ZEpWU0JVQk1TNmdydklTYU5wYjFIRVZzcVhlZ1pHbTJKLU9sVXFvQ0FyMVFld3phUktfeEo3NktlQmdWVVN3eHF1YjNaNWdvS3l5bHhfLUlTcXQ5S3YxcTRUM0ZfZkItM1pEZ1l1V3BVS2ZZQmM2NE9ZQ0d1dGJxOUY5YWZlaVYxWnpRV1QyVFktMnI5LVRDRFVWNDNqajFPaDUtNmtiYkhOOHVlbVpsR1RUT2V3TkxQN3czMkVvbQ?oc=5"
+      "title": "八分鐘國際新聞重點｜美四州控告中美九家AI企業／俄烏兩日共交換逾二千戰俘",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQOVdjRlU4ZDM4S3RsQ05uRFUwM2FJLWlycllyTzYwbGZrMFJyZlBKNTZJSHpYTy1qTGZYeGgtS000bXRnZEw5WS0wRFBDamN5VEFhMUlCc004LUxiTkNoNkI4TU9kLUdvaFV0QmdtTDduM2JzaU0wNklXWU1JS0x4RUxja1FQRXR2eEdPaDlqMUdjWEN1bVhmUzNBeGRxWTZLZTNpOFE1eTNqWUktc09QZGVEaTFmc3VuR0FsZTZxcS1QbnNyODNKdVpLZWV4OHA3a250clVoODhrYl9CY3NLM1UtTVFlQlJZTkVwRUd5U3FLdV9BNXVmUWhMYjIteTl6YUhxM1Ewc0ltWVBfcHNSWFE4YlZBNWxzaGdjakxBRENsUUstV05CX3FyUVJLalEzMjFLRWEzcU8zek5YclM0VUpkUGp2eDZ3M3lTWW5wdGtsbmFEeWFYc1MxXzRGelVsNml1RjhpdTA5RldqVVRnVzF6OWp1MDF4YkR1ellVZ3VEVll4YzNhNW1hMWNzUlZMa1c5NE05U0NHY3VSM1NyalRTclFFNHRIanlqV3ZGX1F4eHBiTkZ6SXhEVFo0VTIyT0lnQmNCaEpHUQ?oc=5"
     },
     {
-      "title": "美國住宅建築商信心跌至近15年低位 2027年住宅建設料進一步下滑",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjhpWUlOT21USG1FdklWaks2bUhiOVB1bVY0LUNEdzA1RldWbkcxN2xEODA0V002TmRNMEtDLVFERkg0eE9taWktUTJTZmNLMG9CX1UzYmhTajBfRDlxakFEaGs2allCdDM2a1RMVGNheFYyMzBhYXpwcWF1YkFwWkpVc1oyUTNYMng4?oc=5"
-    },
-    {
-      "title": "12月16日美國重要經濟數據每日摘要",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVDAwRk1qWVFZTUdiZkRMeXJ6TG9ySXlWWHRXNGQzbm9mVU1vQTBTNk1qRFp3M2ZpX3ZWYjZUSU8zdFE0UXhRaVBXQUJpeU9XemZreGI5aVc0bWlkTXk4X25qTDJnTTNwTlp4M2RIVjc?oc=5"
-    },
-    {
-      "title": "WTI因中東油輪遭襲、美國原油庫存下降而跳漲逾3%",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTJTeTJ4OWxqLWotLXBDTXNFRGlUS1NLdUUyWFFnQzdFYmZ0bWxwbWpKTC1rRHpfV1VBS01GOVYwR3NfbEdvWlBLSEt6UjJpTGVYbzFpcmVHNm1tMDN2MC1QNU1LdnYxT2RxV243NWNZMmJ3Wk9iM0FuWDVJd0M2X1NGUzliaXhwUVRpd0o4MXpFOG53TE8tUGNOZWR4UWgyT2t2WTFLMEZnc3RiZ3FZaE9Ga0ZRa3VIMEVkcm5sOVZTTG4x?oc=5"
-    },
-    {
-      "title": "歐盟輔駕亮綠燈 車企價值望重估",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWk5HUmowMkVwQlhaMzZJN1N0VWtQaXBNUW5Wd0tzbWhQVGQ1QkdObkEtLTY2dUFQdWxfSGkwVFNUbXFGQzF4UzhtZjR3ZlAxeFliZ21VbnB3UHZlREU5RTFVZHdLeW9UQmFBbjQtWVVNbngxbmw0VllVdTNRU18zZndwZDF5RERaUDMxb3VvRk5JbXV4bkcxcm9ITTVDTzg2Q3RKb0JxeG0zZ3RHR0FnMXN2UlFPQjdiU2hxQW1HaTF1VWtEa1hmbXVmTWM1aXYzbHZpZDMzRHNGZEFRd3FIYktuc1VRaUFDeHN4dDVSaXhacHp2MlpiMzc5OUdvZkRyMVlJYWs0eGdGZXZnVXBWbUtFNA?oc=5"
+      "title": "美國四州聯手控告中美九家AI企業 開發對公眾安全構成不可接受風險系統",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNUkhJTk13OHNhcEdFTERnLURzeWZ1eFBfenFodkxZMDZqc05WcjJDOWZpbmVyRjgyc1RmZFRXRWNKcE15cV8zZmQta1dVT0pBbS1zSzZieW9HSU9JQ21rdHpQOFl4NTFQV1JobkRUd2hsMTc4ZnlBdTNzd3Axb05XUGZ1VGlpc1pwV1ZKei1Mc3lMREZUT0NJVjJBVExsdHFsZmVMZVRGY19TTmtWb205anphU0pjdjB1bDBVa0Vld1Z4VFlQZllQbkhlaTNGdENQTXBkSURFRlpvb1NCcjNNNGJVOThqR2FhbTZBUS1IMEJyQnJNU29uLUFQZlJnZ1RiUjV1YWxSRTBTb3RtTzdIVk9QVjZMUjdrVjZpT3Jvd0E2ZDhTOG1TRVJJMjZKX2M2d0M4TG53ZDVaZ0FrMkNYa0l1YTFHTk1Vd0RJOWlnMU04NUU0djMyNnZ3SUZrbTUzMWNQQWRzMFh4V1lOdFYtY2pjdFIyU0NaWThrdGR0ZXhia0VUSWNWeEJlT3JybnZ5TGxXRk9kMXk0blJzOHpxWGw1SkJUQkxXQ3VHb0VJVUo0SHV0NkpsSFVnS1M1Zw?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "中國連續五個月減持美債",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGNkZlRuMktYV0d4M2ViOW10cE44am1GTlVKRzBELUtoTHd4cWRhamNxUWtHM2l3aE83ZU1ObVJHRjBTSXZGci1ndHY4V3M5OThmeUFIQTVfMVh3Slo1UDQyM1JHOThhZXVvWU1rbGYtNlNQb01YV0M5ZTc3T2M5UlRNMmQwNExFaUtZcmFObktRODB2UEw0YXgwbUpOQ19tdDN2VF9fWENMaUhfVXZrVXFDa3hyN2hocTV6UjlVX0pjbnpnazRoTGN3NXJLRVFnc2pQTFgzMDRnZHZwQXk3UTVPVXJNbXY3Qmhv?oc=5"
-    },
-    {
-      "title": "美債六年凜冬或迎曙光 5%殖利率重燃華爾街配置熱情",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNcGRPTEZEbTFjOWIyVUtxQkJWN0xsQ0dXN1NZNTRSeXg1LVlLMzdRSVVmRjBrMktSN0xlRDFZcDY3OGd0ZjZFNzFPY1JsZUdvUU81Y0gwVTYzeUxIX21BMXRZWGtMdTVHNWNya3JmaDd6LVNaeE1oNVJ0cGFTZGd5eTRndVZ6ZjkyeG00Z0NjRHQ4blBTelZjM0FPOERZY014X05xS2hzZTNNdG53WHZxaEZzU01aNV9pUjFLbU56U0ZnZW83T1lrWFotTGc1VWZZY2RVVml1NDRncG5ha00xWkZUdlphbm1QUjllY1cxb2JrWkp4REZQQTYyeVZLeS1ZaHhzX0R4WlYydkN6VncxaUhhTl95dWVjaG9FeTVPWVJqUlA3TTFvSFgtSm1KM3BDaHphd1g0UldVemk1TGJTeVNrMzNxbEdmRkx0TUZESlZvNDBOOEJIazE2T19IaDY3SmlPME50NjY0Zw?oc=5"
-    },
-    {
-      "title": "美股初段個別發展 道指跌約百點 納指升近1%",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1faTY0Y2lKV0JWZ0RQaHIxWmhjOTh5dXpkWE5rNDN3aUc3Q1lwc3did0tmYmxTM1FkbE80OHBvXzhkbmUtWUJ2cy1XbTljUlpCVFFjMkxuZTlWOXZGRmdLeVZ3aVp2NGZiUVJ4ZERObw?oc=5"
-    },
-    {
-      "title": "12月16日美國重要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "分析指聯儲局加息未必能迅速壓低通脹反而可能損害美國經濟美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMk5GeGExYWg4YmZlUzhycHl1OXJDTGJKWGhJaE5VTDliZU1nTjc4MGZJNklzdy05eDd1dzlYY2s1bERLM1pxaG5YMkNJWEN0X21ZR3V5VklKWG50TEx5RTRKU19qOWpkcnBId01ZcnNsV3JoUjhSMXlBQ0cySW9RNkdYYmJiUVBrVXZj?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzM4T3dLZC1uTWh2aWtpZnlUbXpwNGxyOTRzZjNNWFR2SzBOalpDTGFNX0c2a3FOYmNlYUV3SVFjTkNlcjR4WnRZSVo1T2R6SkxJa3hfMDY3UWY3blRiWThKYWRTNF93dlg2S29sRlJwNDAwbkVGMEpyMGlZekNsN2l0ZUcwVUpNMXRn?oc=5"
     },
     {
-      "title": "受科技股帶動，美股大漲",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LOGViRjBpc0g0Q1pQUGlDeUdKbWpsVzh5RjJNRGpsOG5nd3M0TGxfYU96S0NuekRxQkhfODNsUHFlcXlJQ0tFMlRqR096NHpXaEM3cFFYTmljOVd0cmVtdnJUUXZhZjRadzcyQzhtaTIxYmx0Mm1z?oc=5"
+      "title": "聯儲局鮑曼：降通脹仍是重中之重 關注政策收緊對科技業投資影響",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5neGZwUWYtSXRra1NNcG1BLS1xWVN0dTlFOGFqR2NYd2lKQkotZWtVdDNlSXM0VE9JMVBiendLZUtvdXNCT3lNTDdVeWZLLTZZWVd1MHFJbFZ4LURxM1FMZmhSVWFCYWRtc1gyUS1yTQ?oc=5"
     },
     {
-      "title": "陸資連五月減持美債",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52NXlkbzBDbndwdHJqUDVYcFFDVUhrVURxVFVFX1MxQmFOem13UzIxLWU2OFhNTC1XTzZxZzI1YXBrTFdOYldyNkUwbjVvdVVK0gFWQVVfeXFMTUt5Y2VGZmZMNHB4dUNGVEkzTVVGcVNscmo5bmczdTRDUkhaaUtFMzJRTmlyTWR4aE82YTFrRWNodGlQWDdaNUNLNl9EV09xMXBWaF9xT3c?oc=5"
+      "title": "拋售加劇！華爾街老將清倉英偉達 現在想法是「低買高賣」",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzZON1VlWFYyTlZBTExVYm11R1ZNQ0stWVp1OGpYaTlvSlZEaHJteDhYVGRlR3M5WDFSUk9pUmFaZTgzYVpKdk5hOWFSOEFrUXNCaGppNHpTX2hwMWQ4NGlRbS1SeS1ralhwcVJvQ2FxSXA5d1M2M0RzbG50RE1EY1poc1FXVGk4U2RUekJ4S0tJekVrWjhYM0JaRGFjTUJJejcxQnkxa0RkSFgzb25BMmE2aXlwWVRCOW1lRHhhYzdESktkaGFhZFNyMzVOYmwzVlNCamVHaEJYeWQ1RmFQSUJOeDFOU0o2NTNadDNlaXE3aDl5dVZOcmF6QlVYVV9CejlwSG1QMzE0N0ZGV1Y1Y1kzTTdZbzR4Y05meFFfUzcycDN4R2tMX3p3RDhXeGpZb3M0ZG5TUHdueXJrMEdUSWpLQUpsX0xVa3dvNEZRaEw1WWxEOExITVBRNi1OOVFReW1qR1E0bmVta1U5MnlWM1RMMmtuUlR6Qm5OMmtIT2hjdE0waG9Jai1XMGtZZw?oc=5"
+    },
+    {
+      "title": "貝森特批聯儲局缺前瞻性 「太過看倒後鏡」市場過度憂慮加息",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNN2ZHRjRxTEUxaXpMNC0wT2NBbEFoV09RYzNJZjB0WHRLSU1aeU02VWZMOXRrdm4yRnBxYTI0R0J4Zm5vRmE5ejU2VGo3RUxlSUVYZVFJQkp3Wkc0djhiQ3EwMHloU2NVM3pzV3kySVVqS3NXc3FTb3VTOTFEellBSEtjbFc2QjR3VllrdlJwMWlJeDdrdmpQVy1tUDJCcElFcXEyNTlGMHFycGtTWFlydXVxd20tdXdRM3FTWmFYR3NhSVIxT2swRmt4WmxJaS1fX2RoNldtS1R1WWhmVE9FMXZzMmxhWW9RZHVkWnRpTHBvMWF2U1JDOTBIUjlEeTQwSWhYTFFoc3FLajJYNVJJak1RaVNuZEJ4Z0dPTjk4eDdlOUNMVXBjVmpaUG5XWkJNY2tmOXhiUW5ZMEZwMVhTVzlpZGlnZVlSWVM0a21RbjRCb09ZMVJ2ekRFMEJyS2xNblluZmVsN0NiUDcwN3dYRjlPSU9UV3dlQ3Bpck5LWVZfTFZ0RFV3dW43bXhFYkU1QW9HMkRXRE51SVR0eWhvMThzSHk?oc=5"
+    },
+    {
+      "title": "【美國息口】美財長貝森特批聯儲局利率政策欠前瞻思維 冀當局不要過度緊縮",
+      "source": "香港經濟日報HKET",
+      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPUUh3aFIxeElPb3dZZDZIYnRRaGxJWXRoOUlXaUpKck5GaVJaa0VFdXZra1pKbzExV0EtdkVaYVQ3QmhDV3lSNkZBZTRpQVhFcG02bzBEUnhVSlhqQ3RIQUpTMmxUcWhIWTVLSGZUOHRSYUxEb01Qb0VoRVloZTAwbUtycmpxaWN6RnNuWDg4N1BraG5kYVh6cHlkQ2prbkVQN2VQeEY3WmJIN3dwelhKNmZyNFdvU2czUnMxcWxfV3I4aEl1S3pxNXRzclpuc3ZZaTFSclNsSDhFcGtDTlBOWGdhZk00dmpEQ0JnNVZjVXBka0c0WUhjNjBPR05JMnBnaHhlcUFUdmRVUV82eXNGWmkyOW1KbzhGV2RRLV84eld1Wko4QmQzTHg1X2RNTUZrRWdWNW1wdEZOdzBobXZzMDJtODUwNlVBb2YyeGNSZ3dsa2xhTGFFMW5KdXJha19uM0hDQlZYeHM2WHlaWUtaalF0RGx2VGt5TXp6UW91dDlTRWFQbV9XY0RDdXh0czhWMVMyTDVhZ0kwNmh3VDNDTmZ1NnpYU1pHc0hLSzEwX0JCUUZ6QUd3aWJ4b2loZmRUdThGcjFWZkN0aDIyQXFhQzNfOVJZZWQ4UnNxTTNVNXl1OG0wWHhMeGM3a2E4WnZkTlo0dQ?oc=5"
+    },
+    {
+      "title": "科技股領軍 美股反彈收紅",
+      "source": "Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85a2JaLS03RmpMUHNUWGdGd01lV3NSTlFVdkZINTdlTUE3NlhVeHBzREl3ekNLSzVQdXpIMmpnLTBiZ19sUjZKbjR2SFo0cnNkLVZteVNCWlY?oc=5"
     }
   ],
   "events": {
