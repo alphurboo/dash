@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-17 20:12:34",
+  "updated_at": "2026-12-18 07:15:26",
   "gas": {
-    "current_label": "12月17日 (現行油價)",
+    "current_label": "12月18日 (現行油價)",
     "current_price": "147.9",
-    "predict_label": "12月18日 (明日預測)",
-    "predict_price": "147.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月19日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "八分鐘國際新聞重點｜美國會推翻特朗普對愛潑斯坦相關議案否決／英國十年計劃",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOLXBpWTd6ZlRqQVF2b1FIc1dEWG5JWm4zOWxBMDEzTHRlS3M3UGRIS0hwN04xaXVFNkZSeF9hR3pIQU1LOFN2TFhfak9Zb255UHk4QUNQNmRvMkNsZ2JLMEZSMTlVVVZWSVFTTDJfTi1RMURIOVBjdEx2Qmp1WWU3dXl3RDVIeV9ydmZaYnZfeEtrZ2xIdmtqUU1DbHJGMm9Vb1ZGRmM2WE80SElNME5DTGpNSUFjVHE5OGEwbklRYmkzaEFpQ09URVpjUGF2VUdtcE95YUZ6VnllUXVIRkxSYVVBYUpLbnZBZlRMQnBDaTZIdzFxNHdmM3llcWUxZXpKUkI3TTdmSjR6aVBZMDA3SlNia2Z2eklpZ0tVaERWV2RMcnpPSFR2REZ3OXJoeUhPYkxZQ3haVTJyalRYVW9RczQyR2hFX1l5MEI0SlNmVHp2elZjOVBwLTVvMWh4aGJSaV8zQlFoajdIM3F5ZjJJaU1nVkNJLVMxc0MyMzZlUUNVNWY3VEI1cHhXWGZFUnNaMWtUMU9iZkx1bTRxNjB0cEhkekt4LU1JNjFENkdxWGVZbTh0dDNnZ0pLcWU1aDNoUTRzeTlyMjBVNGt1MmQ1VWp3RDZZbDBuX2ZYUU5Kbw?oc=5"
+      "title": "愛潑斯坦案否決被推翻、盧特尼克質詢 特朗普將面臨的嚴峻挑戰",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zWktKZ2ZseXNKeFF3dmdwdE5aaFZGTHNUdUpsaGl5RHNBd3ZjU3dEdG93UlNNcGVRSF93ZjU3eVBFWHh0eDEwTGFUX2h2Tk5Ja0d4cm5aUXJaOEJ4cnVqa0tGbGpqclnSAWxBVV95cUxNZF9fUXVMeWpKSlFvMHAzbS1ESnVzZWdsWjhrckRSZngxY0oyZ2Y2WjAtZG54VHZhRVJ6VXJHckJfZTdHaVByZ1dFWGl2dVBlc05Pd1VXTmgtbGdzTVVKR0JZQVNmNjhSOUlnaHc?oc=5"
     },
     {
-      "title": "國會通過對中國汽車實施15年美國禁令法案送交特朗普財經新聞Financial News",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUExMEZFV0txTnZnY2thQUtDWDJrRi1uNzVfaDRrc3h2Ql84Wk5kdXlBSnhTMUJ4Ul9vVTU3Nzd2T1Q4NU5tYXY2NDU2cXRuWWNzZUV2UmZoVGRsLUNtLW94YjN6Um5zZmFyUmZaMUJVYkhQUWFJQmpSNG02Zm1tN1cxX05lZw?oc=5"
+      "title": "多位國際奧委會代表到訪浸大運動科學與醫學研究中心",
+      "source": "Hong Kong Baptist University – HKBU",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNb0JFc0N4NVF0cFJuRmZSZ19MSk0yVDU2NEZiZl9zQkxUNS02SkoxZW1lU0w0OURiOEJ6WE9zTHEwdU5leC1IRi1IVFNvYjhYUW1qUHFjNmlSeVZZS19JS0RKNFozbl92NGxFWTF3UFNDVVk1dkZGYmx6WkQxckZKYXNsd1gtMzBLTHI5SVR0M25qamVZNFFzWlFYNThPUlhVQzdtZU1YWGgtZFFHdnRtR25haTFUMjJ3U0Q4NGxOZTJTN1RxQjYzaXVPOTJtUmwwTGJpSDByeHFMU3lqLU1iSVA0aFlrSmgyS0Z4SDR5QkVBUUNTZWVwSFpCVHRicFBxaWdXQ3phUkpCZmNjdEZPbDhHNFM5dlJlT1BVZDdR?oc=5"
     },
     {
-      "title": "以開放創新促進共同繁榮（國際論壇） --新聞報道-中國共產黨新聞網",
-      "source": "中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15ZzktSFJTZ0ViWUZUVWo3OHRGNnk5WklqandqNjFaQS1CamoyVHE2TDVia3ZzVEN6Z1pTLWJYblpkNU9GRzlKNk5pck9lVW85c0k3LVpZQ2JpQmdRa2lvd3VtSDZIUDc3ZUJfeXl6Rm4?oc=5"
-    },
-    {
-      "title": "特朗普的否決被美國國會推翻了",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZV9uOUZkQjZFajA1Ql80ZDNCUEhCb0lJdTAwVzNjX1dUWk03cjVETllpdVAyaVFHbVg5S1A2anF3U1ZUeW5Na2YwdzJNZVM0ZkpoTWlPR05laDJvdnBpc1EwN1M5WjBVTW5tYWM2aTNLOU1ZaVJOUUQ5enNmM2ZTOWhtM3J3M3h1OTQ1V2hQb0tTb3dodmd6Zno3clJoWkllOUNaSnlXNDV3aGRjQVNIdlF4eURIY1dKcjRaZ044Q1hsQk90OEtfSl96QVJQdDNKblRyUjIwcVdhdHpxcE9EemE2dzNBUVRrRklDTVY2RVI3NHJqTFo2ZVhmODFZd0RFd2lKdUxzZw?oc=5"
-    },
-    {
-      "title": "伊朗襲中東運油輪 國際油價升逾4%",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNeDNtZndsd0FYNGlsdXNWaERfWmVIMUNGR0xxUGNsUy00MUJCUnF6U2RBUE9RUEw1d29DVUM2Y1lRMzJreUJXUXF4bEFSTWdkOTQwZ2ZEeW9iZWIyOF9MYnFtTDlNd1JPNE04UU1EcUN3LW4wdVNXRFY4WHJEcWJBMnFEYU5Vd1dueWFfbTJ5SUkydVNsSHF3TG1rM0J3OV9vYmFyemFoeWZPTHVERlc4c2NHLUhCeXkxdVg1cUlidllzdHlJR1VmY0Jwbmt1M3ZyVmxXamd5S0NnWkVNcDExT0NRYWRHbGNZaktValRkcXRlcU1NT2k0WHRmTnhJbU1ONUNrM3FiVy1GVnhPVU1UaXN6T1dfeGZsbTM4QWNzVDZzZw?oc=5"
-    },
-    {
-      "title": "美國眾議院通過法案 禁中國汽車在美銷售最少15年",
+      "title": "美國指中方引述特朗普不支持台灣地區領導人想法和舉動並不準確外交部說中方已發布中美元首互動消息",
       "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qQ3VrckJSOEJNTU5reUozWDVRY19sX0lsOEZSZ1pMWlFHcURtc01VVEhIZnZUSENvYmo1S1VMRUpkaFdHcnkwSlpxRERQblNYSVlveTJGV3FVQmxBWTVIdVJZcGNQakR0Ym9aWQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44NWI4SG9zWUNKcnJmeWd0eU9GWm00WC1NZFJ2NEtMbF80dnV0b0JKQTZpLU1xcXU5T2dnUUs3Q1JHQ1pNdkx2eFdPNzc4N1B3cVNMS3p4SExNeW1zZTBUTFZCZ3ZHWjJQb3FhRFFjMA?oc=5"
     },
     {
-      "title": "國會通過禁止中國汽車進入美國法案並提交特朗普簽署美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUllxNENvcnBJcGVXNnQ4X0tGOXRWNGFnNm5jUnNpZC1wVXNJSWlfQjA2TndMUnZBV1I1LWJCMXdCOHB3VlNCUlpfbVRVb2JaMkx6cG5qUDZ3V2duVXJYOEJ1bzhtYjYtV1FFdlNPOEFjcDczX1hHOGhZRHVwS0tacm9MenY3VkhMakpB?oc=5"
+      "title": "日韓產汽車零部件或被納入歐盟EV優待對象",
+      "source": "共同網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LLUJ2YlhiaW5nNk5LOE5Xd2xmcVRTRHBUcXA2RmNFV3BSb2oxSzlIaGZwM1VVNjVqV2N5VXFxQTgtdkdTRGVaMWlxY0txU2tTQ28xNGozOHg?oc=5"
+    },
+    {
+      "title": "寧德時代起訴美國國防部不滿被列涉軍企業 中方曾反對美方泛化國家安全概念",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPdk1KODBZM1MzU2VTTHAwM2ZmMjNfeTZ2b1lVMUM3WE12ak1ZN2hlaEF3bWItT19KR21IZlFIMVRkLWRrVUFLdHlGamlsWkZpeTMtQzRMS3U1bmwzUVlBRjl5dW1lTFVWQ1NpVEpSckduaHI4WXpWWFFCRk4xeWxnRHZqRUdiVzd4SjQ4TXFkbW9GSHpXT196UEJ0cjVsQnBKdXh5VGo0R0Z5ZllYQkIzei0tOVVvYkhsY0dQN3V2dEEwdkNaR3lwMHptZjdpU3A5Nm1OdWRzVnNlMnpCc0tfT1RzWTRfZGl4SmFCVzJrMEg3VnJKLXRaMDFXMWxQTG1OcUJmejgteFV6elBTQ2dleHYweWwyVHR0bm0yeldKU2VsYWRJVlhBb1cyWThUbm4xeFRIRWRNMTZVVTMtOHdCeXU1dnZ5QVB3bHMzVnEwZE43LWQ2eTNKcDJXQ0Q2VmwwZEt6bDVnR3JDaThybXZlLV83ZlJXNHBrUVBLVnlpd1dOSFlZZktNXzZ0YjRsMzFjR18tQkJNMm5JYldUa2tLakg3UTlKeWtEYXR4cFRDMDZBZldXOU94c0pqTC1QRUsyRDZNT3hLN0o0MWlhNmpoNWNmZjg3a2dFeHV4VFFobw?oc=5"
+    },
+    {
+      "title": "第四屆傳理校友國際會議 探討人工智能如何重塑傳播影響力",
+      "source": "Hong Kong Baptist University – HKBU",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQNHJoUmZRVkxVd1dhQ0RXU0ZmNXVnX1Q5R003ZXdBM3FrUVBHQXZwam9rSVBBbG5ycFZXMV80SzFuM2pDRGRxMGNDTVFuMFFKWW1EMXYtSUdKc1R6akdPVnZ1Qmc2OURyRUVIalJDQU1UYzBWdFc5VlpLOVRrbzk0ejBEek96ZG1xMTNBZktNcUxEOEl0YjZuenBuU2t3dTZzcGFka3p5V290dkw2VUtqdkVHVTZCT0NVTzJIRkZDUDZvLW5ncWpZMDhld0NsQTRtMFlQZnhfYjVzMTdMOEUwZGppSHhUX09HYVFudFpqZUtCdGhFVWJVLXA4TkZXWU1aQTFyeG96OFkxa25uWEd2V096Y0RFeGI4Um1BcmJVY3dTWkFOaWtZ?oc=5"
+    },
+    {
+      "title": "美國國會通過法案禁售中國汽車至2042年",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PTEpLZkFranluTVZRa3VEUWhTYjEwN29xY25YT0JtU1F2UmF2SlFNMXVJRjBubDNMZE0zd25mUFd0QTRmU0JxeWZya0k2Y2lidlQzRUk1dzJ1WEJOV0t4UnZaLWI3NE3SAWxBVV95cUxOUVhHSmtPaFJIUXlQU2VsVjhvSU1FX3I1azloOHE0OWNNcWEyRWFXaG9icEQwSFFQT0FicVkyMkZDNjI2NEUxTUh3RFRlc3pEYmNSZHJHZ3BDazlPaFhvNmZRRlUwQVNyd3RnMTc?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "特朗普：對聯儲局主席沃什感到失望稱減息可助美國政府減債美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "Yardeni：美聯儲預計1月後停止加息，5%美債收益率是常態美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEtZZ1VreUJpWTJ2NkRSNXNNVDRGMEJGYVF4TVRXTVRPNTZwd0FUY3hRdmxPVm9XUVUyM2VIaGQtVWgzbklPVWh2M2Z2Wk9xTVh4a3FzMHlYSWZmX3FOdG5aWGx4dXFDeVRXeUtXMnNWWFJEUlJnZG04SmdOSHB4eEVuZUcwbnhQMDNR?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTQ2a2MxZUhsZ1FBNjdUWnpMTnNEaXZvSS1TRmxQS3R2cTlrNjRHRXRlenJWWWNNdEpTRHZuZFBMUWJ1NFg1T0t3Q1ZldjI0YzVyb21tdnJ6eXRqbUEwVk1PQUViVkZPcEJmNnltOE9CQjhDa2E3VHVUdDVBQS1zOUttc19UMzNNQWc?oc=5"
     },
     {
-      "title": "【美國息口】特朗普稱對聯儲局主席沃什表現失望 降息助美國政府減債",
-      "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQQ3Z1XzJWNmlpMnRZY0dmUG5GNFJnRG9Pc0tFRTl5YjB4MzNsdFVubnhWd0dqZ0JxRDluVGV1aUxEODJFWEZ1c3NVQlZ0WDNGc1NQTFR2WVNiRGpTVy1tYVB5SGlpZFFhUlQ5X25EVnVsZnR6aDZFeF95cjlROFFyd1ZYT0YzeHlPUHdvRVpnZDVEZG1HaDUzYXdsczB3XzhPTnFIbVZKdGVxTkd2SmE3YkNjcWtHaGFCOWRhczNSWmNUem1CUUtHaGVKZHVOMkNoRmcwSHE3SURhTVhXNnI5STY0VzVJU0JWbGw5UGk2ZVQ4aDYtekZQVDZkTFB4Z2F0X1ZNRGktaEthUGx2ZkZJVzExR0E2X0R2blVFVmJWRDNyRnNTNnotdEtQSHlzYWY3WU5QNExFOHZpa0JVNHg2bUN3NGlnbGhXaU4xUDdqenQ0QktwbElxd2NzS21wbXlQVnpQN3dzVGVnQXRzVENzZC04aHJScmt2VGRkNHdaWHFSSjY1VkNZV0V2V0tJdURzNVI1SGd2WVhYcmQyY2xSV2NqYWZHMzRWMGtzc0YwNmJWR0IyZllzdE1MUXN4eUpnT1ZrN0tFTTM0dlN4aGp6Qw?oc=5"
+      "title": "美股｜納指急漲4.1% 英偉達反彈 科網股TROOPS單日颷逾兩成半",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVlA5ZGVGZVhQR0xrOE92N0NFMXlmcVMxbWpJbUtvMVJCSGhkSHFDNnN2dVlLcTV3OWt0bkhObXBLMjdUd2cxYTk1YjhEc1ZaQ19WekpSZktoUmdTWFh2Nkx0djN2VmhCUEdXQzRULWJUeFpaNVBQS1NQcGpHWElPemtJQmhJSjk0QjdfZUwzRVphWDFFdkxhV3pOYkdjZHJGcUhPUVBQLV8zWGtpSnFfcHRMa3NNWGJwSFZkdUFVVElGV3NsVUVYZVVKTmFhVUFvV3pObkpoNlAyRjdaNFM2dkdnM0NtSnRIRXEySm12MzZxN19uV0E3cEYxQlRjYTNvcnFNaHFXT1owbURPZlpoQjRZb2FDQXRGOWdZcS1EQmV1RW42UTM0SHA5c2xnQnprQmFRYWM4VzRSbHVBWXVqRjlYYllOaXVoT3pyUy05OVBCYTh3TjJYMEdKMGV2WXJ6LWNfa1pEMlIydw?oc=5"
     },
     {
-      "title": "AI樂觀助美股大漲 盧特尼克指黃仁勳未危國安、美光盤後挫5%",
-      "source": "世界新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWHFzOHVZbjlWWmRCZVBZYkI0aUduZXBNM1ZHbktXRWR6RDZtMUJxVkZfM0g2Zm14Z0RIaVRhZFFJZGtRUWkxU251SDdNMTZwamN4ZGNDZ0JzdnFqNlBmVWZR0gFnQVVfeXFMT25LLTdpeF9Xa183dFlQMnVHRXRadWdyM0hOVU9VdUxXTmpPV1loZU5Ib0l3N01HanYydVNMOEtEZ1ViWlFpRThrZ3JBUDJnRGw4MmhrWnlkNE1WWHlDS19GOTluNjJLbw?oc=5"
+      "title": "【美股盤前1218】AI晶片股強勢反攻，那指大漲4.14%，科技股帶動美股全面反彈｜豐雲學堂2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPaWNzUmxUUVZzWGFSOFB0eHhWUHNhQWlBQnZ1RS1PSVpLNEtTVU5sY1FiM1QwNkZPa3luQjVZUjJReHJDcERtNFBTMEFkNEJJS2lvUGFmR1dWWllUWVBjY0dvSDFDSUszSkkySnREMkJPd3NUQlpTOC13blpYM3NVQVVPUklaNzZoQ2t1anE3RXpHbk51bVoyWVFUZlpTWWRQSi01bkxjeXRWbXYxZFZseGV5X2dUZXl4TU85akdFUmZremN4Ylo1d0JDeEVBZ09haEU3UXVpNDVkcjMyYTZrTnl0THpFNTBBR0FLeW5MNUdQRFhfNjAwLWdocnR1ZlZObHZJaXpzVGdydU5jUHFSUXRJeWgyaW9oMVNVZ1c3a3Q3ZHdIeW5TbVItTFBBODJkb0ZySUFZSFBKbE1VdzFOdXZfSjNTYzdxaXRWYjAwR0dFSmJlaGJTdkd2c3lla0RWRUFJQ2lxWnJmRXAxdWs4a21leV9hZ1ktWnRKWUNtcTV1STFMNmYzU0VTQU9KcXIwV3VCeW5sN0FoNU9hclozNVhYNnV4b0hybzFNUmx5REFfQzZGWl9oQ3B0eHlQbTg0TVU0cDh1OXhVWXI4YTh3Uw?oc=5"
     },
     {
-      "title": "美股走勢丨道指收市漲1057點 納指飆4.14% 輝達彈11.8%",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQVUN5WHAyRUI2d2o5ZnJaQ1d4ZEl3eGJoTXBUUlZpajBfM0pGb2owZHF5WnJRcGRZelI2OEVqSVNOVjhVaTJNWmt4eWVXMUV4TnprbU83dTNlWmhLZ3BqSHNtZVZaN0dMYTNQSWhlWUNjNWV1QWVsSnhXQVRaaHpGN2xBOWotV3REYUE4bGpLQl83ekl2blhDdnBjMWF3UFd0U2ZLa3dsZ0V4OG5EaktJc0pSMFRLdlRBNHM1ZERQNzRudnVKb3NmWlVTS1Y0MjEtc3ZwYzdGNkRHQy1LX2ZWZ0RoMjg5TFhzRUJCNWdtNFh0VDgzT1VrVGxaa3k4V0VjSm1POEFjLW1PLVFZTXhzSFk0dkM0Wnl4OFNvZEl3T01xY3dwS2QxVE5scmt2MWhHX3ZNdWpuSFE5QVVaYlAzalJWR2pqQkFtNnRXMEhaWjN1N3EtUU95YkFLSHZaZzVVZlV2LURiVzBoaDZNRFNTSng3SzhZZDhJNTFrYTJDQ08wcU94LThuNEhhRUh1OS1Yb3lvZjlkZllVZVRvazJRWnFnNks5VnhjcVVuZWVUa2ZuWGF0aGs2dlJVRWlENHhpS0p5OFJzbGFkTUxkSWJiZ1k0cW9XRk1LWEE?oc=5"
+      "title": "美股異動｜Moderna盤前續漲近3%，mRNA癌症療法迎新突破美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3hzYjZkcFRjN3VTdnNxVjZLNHVJRTNfXzFJYlBWTXdNcDBEVmRkbmZxX1d5WGZQV2VvaVpyUERqSnVNSVl5SGRHRU81bDBKR1pxQW1IYXNQVm12LXdNWjBWZDBiV3JGRUpuWGZ0ZnBKY1VlX1lJeUpWcDBadUdWMVRvVF9YcHBFdWc?oc=5"
     },
     {
-      "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17%",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
+      "title": "美股異動丨CoreWeave盤前跌2.65%，將被剔除出納指100，下週一正式生效",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcURRTHcxQ2lCZWlUTlljSTM3SkdhcHRDU0dpUHJyUVE3TGNxYWcxTDhzaWI0V2lWRkpkQ1d5aDgxZ1VQSzl0MTBwREJtZ1h3dFB2N18tbXNscDhqWDAtQ19VYmM1SDFicE5CZlVOX25TZlZ2eEJrZWZwbnVqVldaanhIcnF3YnNwOFE?oc=5"
     },
     {
-      "title": "美股顯著上升 受科技股造好帶動",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TLTB6VDF4R2drUkxJd0YyRjNka1hsS0pEMGNBaXB2X2tib1dMaFRRcWhmcW9pYk8xZ0pIdmRhYmRQYnUxM0swMmFjZmoxbWloYXZOTDY0dHI3YXpQV3JWSC1XXy0?oc=5"
+      "title": "美股光通信概念股盤前集體下跌，邁威爾跌超3%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmpCSnZTVGVpblZoOEkwUTRsRlN1d3NwMWd4a1ZyZ3o1S0YwQlc3cFdDSDgwYlZOOW56cmswYkRMQ3lWOUZfWFVSZmpuSFNTTjR4QnRUSXRTTXc2cTVUVWY5djc0UWxuaHpZeTJ3RHRlRUthVVpiZy1XYVIyUkk2dktJSGhuemlXQlE?oc=5"
     }
   ],
   "events": {
