@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-17 16:15:38",
+  "updated_at": "2026-12-17 20:12:34",
   "gas": {
     "current_label": "12月17日 (現行油價)",
-    "current_price": "143.9",
+    "current_price": "147.9",
     "predict_label": "12月18日 (明日預測)",
     "predict_price": "147.9",
-    "trend": "↑ 明日預測升 4.0 ¢",
-    "trend_class": "gas-up"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "國會通過對中國汽車實施15年美國禁令 法案送交特朗普",
+      "title": "八分鐘國際新聞重點｜美國會推翻特朗普對愛潑斯坦相關議案否決／英國十年計劃",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOLXBpWTd6ZlRqQVF2b1FIc1dEWG5JWm4zOWxBMDEzTHRlS3M3UGRIS0hwN04xaXVFNkZSeF9hR3pIQU1LOFN2TFhfak9Zb255UHk4QUNQNmRvMkNsZ2JLMEZSMTlVVVZWSVFTTDJfTi1RMURIOVBjdEx2Qmp1WWU3dXl3RDVIeV9ydmZaYnZfeEtrZ2xIdmtqUU1DbHJGMm9Vb1ZGRmM2WE80SElNME5DTGpNSUFjVHE5OGEwbklRYmkzaEFpQ09URVpjUGF2VUdtcE95YUZ6VnllUXVIRkxSYVVBYUpLbnZBZlRMQnBDaTZIdzFxNHdmM3llcWUxZXpKUkI3TTdmSjR6aVBZMDA3SlNia2Z2eklpZ0tVaERWV2RMcnpPSFR2REZ3OXJoeUhPYkxZQ3haVTJyalRYVW9RczQyR2hFX1l5MEI0SlNmVHp2elZjOVBwLTVvMWh4aGJSaV8zQlFoajdIM3F5ZjJJaU1nVkNJLVMxc0MyMzZlUUNVNWY3VEI1cHhXWGZFUnNaMWtUMU9iZkx1bTRxNjB0cEhkekt4LU1JNjFENkdxWGVZbTh0dDNnZ0pLcWU1aDNoUTRzeTlyMjBVNGt1MmQ1VWp3RDZZbDBuX2ZYUU5Kbw?oc=5"
+    },
+    {
+      "title": "國會通過對中國汽車實施15年美國禁令法案送交特朗普財經新聞Financial News",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44MEI0a2RoRVlNdmNHcTVXS0o4SWZfTVdmUUx5cFNKT1oxcHluem4teUw4RUVtZll3dDZfV3RMQTVSNERQbnZTZktnbG1ZOE1kYWhfOWE1cThBOXFsSzl0YjFicjhHNndERXg0VVV4MFk?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUExMEZFV0txTnZnY2thQUtDWDJrRi1uNzVfaDRrc3h2Ql84Wk5kdXlBSnhTMUJ4Ul9vVTU3Nzd2T1Q4NU5tYXY2NDU2cXRuWWNzZUV2UmZoVGRsLUNtLW94YjN6Um5zZmFyUmZaMUJVYkhQUWFJQmpSNG02Zm1tN1cxX05lZw?oc=5"
     },
     {
-      "title": "【私銀觀】美國在2027年或須宣布能源緊急狀態",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aV1k5LWFJaHlfa2lYTWViWktmTnBvSmxGQTA4dnlINU1qZEtDSS1KX25MSzc5cDJvYm1aRXB6TFZqakZlSEFCNC1remRKcHhyU2NXYQ?oc=5"
+      "title": "以開放創新促進共同繁榮（國際論壇） --新聞報道-中國共產黨新聞網",
+      "source": "中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15ZzktSFJTZ0ViWUZUVWo3OHRGNnk5WklqandqNjFaQS1CamoyVHE2TDVia3ZzVEN6Z1pTLWJYblpkNU9GRzlKNk5pck9lVW85c0k3LVpZQ2JpQmdRa2lvd3VtSDZIUDc3ZUJfeXl6Rm4?oc=5"
     },
     {
-      "title": "盧特尼克證詞引發兩黨議員質疑 美國國會擬邀貝森特和格里爾作證",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUFU0V1REWGV5ei14eTBJNkxtdzk4cjdMRm9ST1Y3Slhlb1g1eHlrU01VWUxVRmZOanpyZVlTRWhGUjhzLXZ0dm1wMjB1U0JJWDFiMm1PQjZOamxlSnM3Zi1lNWlkc19KbVRqR3FMSDQ4NVhQMGN4WnhTWXN1bDhrUEZOLUR3b19OdjBjdmd1UmdHWkRmMlBoZld3Y3FUVmFWZElMZDdRR0RvejlzV3NXbzFMRnEwWG4xUnNOSHh2b2hWaGZEc1NuOVN5WG94b0NoSmt5ZW90Ny1pdGN0bjVQWUtuN2RGLVVnTlprcmVTOWNXWW14WThxcHU1X1VFa0hBRVpTU1VUM2JUM0RBbUY0WnlxdTJzVlIwcHZjWVFqSG1jOWRnZ29aTEZPNGdzVHNCY3hkV0U0X1diRFVjanBWZUQ1a1hLc1l5TlRJTXZmaERsdEpNNFBDYUJXckpEaTJsczNxZmtxQk9LUktoaFVHVExhY1RJUnA3S0RQQlU1cVNxbVZOdU5NZzZmbFZtYnBpN3BmdEJUa3BEa2R5d1dWT1RjQzBFSk5XUldLTFNPZE95M3RlTTFvZDFfMA?oc=5"
+      "title": "特朗普的否決被美國國會推翻了",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZV9uOUZkQjZFajA1Ql80ZDNCUEhCb0lJdTAwVzNjX1dUWk03cjVETllpdVAyaVFHbVg5S1A2anF3U1ZUeW5Na2YwdzJNZVM0ZkpoTWlPR05laDJvdnBpc1EwN1M5WjBVTW5tYWM2aTNLOU1ZaVJOUUQ5enNmM2ZTOWhtM3J3M3h1OTQ1V2hQb0tTb3dodmd6Zno3clJoWkllOUNaSnlXNDV3aGRjQVNIdlF4eURIY1dKcjRaZ044Q1hsQk90OEtfSl96QVJQdDNKblRyUjIwcVdhdHpxcE9EemE2dzNBUVRrRklDTVY2RVI3NHJqTFo2ZVhmODFZd0RFd2lKdUxzZw?oc=5"
     },
     {
-      "title": "專訪：美國前高官稱日本應建設性地討論無核三原則",
-      "source": "共同網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQkpTdXEwU0JQOWY2R25vMkdNeUcwbmVSS3ZDT1UycVN2VVY4cURQMHYzR2ZxVHpLOEZsaEM5MVZBUWFPN011UXFYTlRkMjNFNlpHNnlHOUU?oc=5"
+      "title": "伊朗襲中東運油輪 國際油價升逾4%",
+      "source": "i-CABLE",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNeDNtZndsd0FYNGlsdXNWaERfWmVIMUNGR0xxUGNsUy00MUJCUnF6U2RBUE9RUEw1d29DVUM2Y1lRMzJreUJXUXF4bEFSTWdkOTQwZ2ZEeW9iZWIyOF9MYnFtTDlNd1JPNE04UU1EcUN3LW4wdVNXRFY4WHJEcWJBMnFEYU5Vd1dueWFfbTJ5SUkydVNsSHF3TG1rM0J3OV9vYmFyemFoeWZPTHVERlc4c2NHLUhCeXkxdVg1cUlidllzdHlJR1VmY0Jwbmt1M3ZyVmxXamd5S0NnWkVNcDExT0NRYWRHbGNZaktValRkcXRlcU1NT2k0WHRmTnhJbU1ONUNrM3FiVy1GVnhPVU1UaXN6T1dfeGZsbTM4QWNzVDZzZw?oc=5"
     },
     {
-      "title": "國會通過對中國汽車實施15年美國禁令法案送交特朗普美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美國眾議院通過法案 禁中國汽車在美銷售最少15年",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qQ3VrckJSOEJNTU5reUozWDVRY19sX0lsOEZSZ1pMWlFHcURtc01VVEhIZnZUSENvYmo1S1VMRUpkaFdHcnkwSlpxRERQblNYSVlveTJGV3FVQmxBWTVIdVJZcGNQakR0Ym9aWQ?oc=5"
+    },
+    {
+      "title": "國會通過禁止中國汽車進入美國法案並提交特朗普簽署美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRW9pU08wV0tENHZfZmRhN0hIVmtPSlBiUWdHYlNCUFJ4UHhDd1NqNW43VTJ1X1BvUmU1ZG80Tmp5cU9OaVR0NzRjVll5Q1ZSUlFEdk9mNlNQYzNPamt3U1JnVkd6c1ZIVDhzU0tuZVZtcWlZVU9udnZyVE11TlJVdkVEVnJmWnEtTU5z?oc=5"
-    },
-    {
-      "title": "輝達聽證會丨盧特尼克就晶片走私疑雲與參議員正面交鋒",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMXYtTEE0dEhxSVFuVU5JbEo0WDlMdmdja25oWTdWM2ZUUmFrU3lES2RCWndaR0wyV2haRDZwejBzTmJOOERGT3czWVMyaGVIdElWNmdFeEpYbmY5UWhLSFVUSi0xYlo2Wk16ZGpid1NzcmFrNzQxaUluMXN4a1puM01wYTc3ME5ydzU2WVZ6QkpqTzhCU2Z4TkpIRk4yaXpWQUp0anZDZGtiNmU3cmhlQXR2Y2JqeE1zSC1pd1E1MnlNQzMwZW9IdGMxQl84d1RGZ3JKZS1vQzhDMmN6T3JLc1FVaGFLOWtKNmVxdlhLc2wzOE9fTGd4ZjdUX3ByNDJmcGJNMFBFMk54RHBCdHZyZVdfYjRNaTVScmFPeGlxQ2V4OFB5VDFxYlZldG5JSEJVTHh0VERGa3JRc3Q4c1YtQkdPVVBjX0RoSFhTcFEwYmtTd1JB?oc=5"
-    },
-    {
-      "title": "美國國會通過法案禁售中國汽車至2042年 交由特朗普簽署",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNWURFT1B3YVFtSkJHWEY2aFlNVFFOMDlBYnMycUcwVDhyU0xyZUZhVjd1SjlRNHJnUXptYUlqdTQ4LS1rQkhUd0phRmhFVXlxdExCRjFNTnNhbUgtMEl5Qk83azZZY3FKdDNCVzV4TnloMHN4N0lGd0xEZlgwT0pNNWxzdEF0TUZtMDE3bDJMd1hZVFFQVGZQRU1lM1psZjlCbF8zOGNJUGdBY2hkNmdaelFQMUlOOUg2OUFSQlZmYjRnNWsxZU5QMHRhenB0YU55RHZCTXgtRF9zbEt3dGpQRkU4SEc4cm5hRGJxcGNsSXM4dkVwbEJBS0MzT3M5VHN1bXZaT1RDLXR3T0ttcmFmckJEb1RtMzF5THJvNEszLWhFMWRNY0dtSUdOcWVYV1lvdkZfbUp1OG53eHRFSVJmdWV2c1FWbEx0MkY0bUgzLWRWNGc0Y1lITlRPTllhYS1ScEVfMExNWFhIa3ZKLU5YUUNUUjNGSGs1cVJ6R09wbzE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUllxNENvcnBJcGVXNnQ4X0tGOXRWNGFnNm5jUnNpZC1wVXNJSWlfQjA2TndMUnZBV1I1LWJCMXdCOHB3VlNCUlpfbVRVb2JaMkx6cG5qUDZ3V2duVXJYOEJ1bzhtYjYtV1FFdlNPOEFjcDczX1hHOGhZRHVwS0tacm9MenY3VkhMakpB?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "歐洲股市在科技股大漲帶動下走高 英國央行意外維持利率不變提振英股",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQLUlYVkg3d2lib0FJTTF2RjBkdkIwME9DelJZYi1sdEUyU29tTDROTTl0N2ZCU2JmeHVDcE1QWEUxd2ZDai12N3VtUzJQUmE2M2FWcERScVJMSlVPNXM4SVdPenZTYTRjWmhMSXVkOVo2VjUteFVOcGpvWWpOTHpEZkFFWFlBSWctaTV3OFNsc19UWElrQ2MweFBBdG9DQ00zMlNiMkgwUFNqajJZNWVWR0wxcVJRQ1Q0UnBjQUpFQ2w0bUFEbzNjOW1SY2Z6NWR3V1V3TXpJTnNZb01GZ0VDMTNBajVqNWpDUGtBVV9Bazh2XzR6bzFQUWxJb3E3dGdNLTcwZzRGa3cyZ195RkJ0d2YwVWV1U3o1TExQQWZDVlBvaTdOUWJHdlc1TjRRbHhQT25LUEw4eDVQTVNrQXpIcU0xSDFuLUltLTVjaC1GVDA3ZGlUMHhfX2kyUW5CaFR0aF9rVUs5c2t6RkZTbnZmNzMxQ2J1SDhYY1k3ZzFnOVNyQy04dExtODlDYkk2bjJEYndSVjA4eXBGclJCS2pnU21kYTJmU2tRUDJiVmRDOWRDYWt0ZE9BNUNiUHhaX1VPVWNUZFo0NWx2V2JpaUhpZHVZdw?oc=5"
-    },
-    {
-      "title": "更新：輝達帶動科技股造好 美股中段上升",
+      "title": "特朗普：對聯儲局主席沃什感到失望稱減息可助美國政府減債美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0FpeTVpWHJYdzNlUWVyai16QVhCblhKR2dDbVBwTGZyUUNlT2I2UDVoSm84ekVEbl8xQTVaVEcwaWgyUzZBdEM2OFIyOEFxQzNNYklsMS1OTmF2bGhIUkZUWkdKa0dNazA1THlUeGlHYVUxaU12NGJUbl9ycTN6YlVfODVWZktJbnh1aklPc2RYYjNraldlYmdEbDZKNmJrNGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEtZZ1VreUJpWTJ2NkRSNXNNVDRGMEJGYVF4TVRXTVRPNTZwd0FUY3hRdmxPVm9XUVUyM2VIaGQtVWgzbklPVWh2M2Z2Wk9xTVh4a3FzMHlYSWZmX3FOdG5aWGx4dXFDeVRXeUtXMnNWWFJEUlJnZG04SmdOSHB4eEVuZUcwbnhQMDNR?oc=5"
     },
     {
-      "title": "美股初段升約1%至近3% 納指升幅較大",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ja2ViZkNkeUU5YmwzRDd4R294S2Nid2NDQXMwbEU1MF9IeXdHZ3pyNzg1dzBDVWJ2RWpEUUl1b2ZxTXBXZ1VsZmpSUXdNYkZ2OXhLQ2JkT2dXY1JMRkNGWThmRC1OYzN0NmpLZFpzVQ?oc=5"
+      "title": "【美國息口】特朗普稱對聯儲局主席沃什表現失望 降息助美國政府減債",
+      "source": "香港經濟日報HKET",
+      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQQ3Z1XzJWNmlpMnRZY0dmUG5GNFJnRG9Pc0tFRTl5YjB4MzNsdFVubnhWd0dqZ0JxRDluVGV1aUxEODJFWEZ1c3NVQlZ0WDNGc1NQTFR2WVNiRGpTVy1tYVB5SGlpZFFhUlQ5X25EVnVsZnR6aDZFeF95cjlROFFyd1ZYT0YzeHlPUHdvRVpnZDVEZG1HaDUzYXdsczB3XzhPTnFIbVZKdGVxTkd2SmE3YkNjcWtHaGFCOWRhczNSWmNUem1CUUtHaGVKZHVOMkNoRmcwSHE3SURhTVhXNnI5STY0VzVJU0JWbGw5UGk2ZVQ4aDYtekZQVDZkTFB4Z2F0X1ZNRGktaEthUGx2ZkZJVzExR0E2X0R2blVFVmJWRDNyRnNTNnotdEtQSHlzYWY3WU5QNExFOHZpa0JVNHg2bUN3NGlnbGhXaU4xUDdqenQ0QktwbElxd2NzS21wbXlQVnpQN3dzVGVnQXRzVENzZC04aHJScmt2VGRkNHdaWHFSSjY1VkNZV0V2V0tJdURzNVI1SGd2WVhYcmQyY2xSV2NqYWZHMzRWMGtzc0YwNmJWR0IyZllzdE1MUXN4eUpnT1ZrN0tFTTM0dlN4aGp6Qw?oc=5"
     },
     {
-      "title": "【美股】2027展望:合理的股值和盈利增長",
+      "title": "AI樂觀助美股大漲 盧特尼克指黃仁勳未危國安、美光盤後挫5%",
+      "source": "世界新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWHFzOHVZbjlWWmRCZVBZYkI0aUduZXBNM1ZHbktXRWR6RDZtMUJxVkZfM0g2Zm14Z0RIaVRhZFFJZGtRUWkxU251SDdNMTZwamN4ZGNDZ0JzdnFqNlBmVWZR0gFnQVVfeXFMT25LLTdpeF9Xa183dFlQMnVHRXRadWdyM0hOVU9VdUxXTmpPV1loZU5Ib0l3N01HanYydVNMOEtEZ1ViWlFpRThrZ3JBUDJnRGw4MmhrWnlkNE1WWHlDS19GOTluNjJLbw?oc=5"
+    },
+    {
+      "title": "美股走勢丨道指收市漲1057點 納指飆4.14% 輝達彈11.8%",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaUcwWlpoMS1FNXNScWhwVmkxVXBkNzItYXNoOVdRaDdyT19oaF9OY3hJU2xuUlZKMEdCS1QxQ1ZzcTVET0ZmV3loSWFLN0RSWTh1bTZXVk5lVmsteU1UYlN2cDAxY1pFM0VkSldxLUVFWVNpcFotcXJaNUFQMDhlVjZQVWI0dElGckpBa3lIM0JOelNkVzVvcEdKaDBhcWtKaW1pLTQzSmNmSWdJUkoxTldBT0VsaTZPdl9KOGVDTkgwQ0pUMGdTU3dwTnB3OEJoTVhGc2hvcUpLQk9nZl9MQkhoYmRFYkUwRV9KV3MxZVpRNVI2Uk00Q1BfcTJRNWpiUkluN3BmWDlQQjJPWGdEVGc4enZvZ3R5MEdHRTBSOA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQVUN5WHAyRUI2d2o5ZnJaQ1d4ZEl3eGJoTXBUUlZpajBfM0pGb2owZHF5WnJRcGRZelI2OEVqSVNOVjhVaTJNWmt4eWVXMUV4TnprbU83dTNlWmhLZ3BqSHNtZVZaN0dMYTNQSWhlWUNjNWV1QWVsSnhXQVRaaHpGN2xBOWotV3REYUE4bGpLQl83ekl2blhDdnBjMWF3UFd0U2ZLa3dsZ0V4OG5EaktJc0pSMFRLdlRBNHM1ZERQNzRudnVKb3NmWlVTS1Y0MjEtc3ZwYzdGNkRHQy1LX2ZWZ0RoMjg5TFhzRUJCNWdtNFh0VDgzT1VrVGxaa3k4V0VjSm1POEFjLW1PLVFZTXhzSFk0dkM0Wnl4OFNvZEl3T01xY3dwS2QxVE5scmt2MWhHX3ZNdWpuSFE5QVVaYlAzalJWR2pqQkFtNnRXMEhaWjN1N3EtUU95YkFLSHZaZzVVZlV2LURiVzBoaDZNRFNTSng3SzhZZDhJNTFrYTJDQ08wcU94LThuNEhhRUh1OS1Yb3lvZjlkZllVZVRvazJRWnFnNks5VnhjcVVuZWVUa2ZuWGF0aGs2dlJVRWlENHhpS0p5OFJzbGFkTUxkSWJiZ1k0cW9XRk1LWEE?oc=5"
     },
     {
-      "title": "12月17日美國主要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmJEVTYycmRFbkRDMzQyUFlQWjM1V01kdkNNWVNjZi1YTVFVd2xGNGtfVXpQaGRiS1FlUl80OUVNc3BJNUdldl9mcy0yazFnQW1yTHpJTzZ0MmxBREFRYm1kS3BrX0dpVWxrZG40OC1kWTZYRlQzNWV2Y3Jvdmc4OHMtQnZwdWc0enJB?oc=5"
+      "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17%",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
     },
     {
-      "title": "Interactive Brokers宣布開放週末交易，進入全天候交易美股的時代",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOcGxwMTFZaktzNnhfdTdZYUFHd1hxa3ZHTVNyQVg1MHRxYUFEY0l4QzV4ekdSSGFXOWJFbzNQT1J6ckJ6YnBNQWVrbGE5NkUzTmR3OVA4dnF4MTJnbERzSUl2eXZ4WFg2dGRSYlFNZ21udFl6QW9QYk5lNGQ5WHBVUmtDYUpISllYZEJJY1BHLUdtUkRXLWVtTjFCTjdONjMyMXpDT1VoZVUySlBVLTNNeDZxX0V0VzU5UDAwYVFsSFNmS1IyQ2pNRFRnUTlPZHdrRk5PdmFlbklEOFY1TkNkZ1VUSm01c29NYkpVM0I2MF96QjFzMHh3X2dja2tBcXZHay1ZVy1TN0ZoQ1V6bUxaZzFwaGtkYkxZMDlqX011VGp6UzdWV3luTmt5QjZMTXdUOWZkYkdvZnhzeksxeEZQWk5nTUszalJZeEI3MHE0Y243TGtCVUdadkxqU20tWjY0cXBvVTN3?oc=5"
+      "title": "美股顯著上升 受科技股造好帶動",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TLTB6VDF4R2drUkxJd0YyRjNka1hsS0pEMGNBaXB2X2tib1dMaFRRcWhmcW9pYk8xZ0pIdmRhYmRQYnUxM0swMmFjZmoxbWloYXZOTDY0dHI3YXpQV3JWSC1XXy0?oc=5"
     }
   ],
   "events": {
