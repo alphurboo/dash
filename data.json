@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-19 16:15:39",
+  "updated_at": "2026-12-19 19:26:16",
   "gas": {
     "current_label": "12月19日 (現行油價)",
-    "current_price": "149.9",
+    "current_price": "148.9",
     "predict_label": "12月20日 (明日預測)",
     "predict_price": "148.9",
-    "trend": "↓ 明日預測跌 1.0 ¢",
-    "trend_class": "gas-down"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題",
+      "title": "美國晶片禁令促使中國生態圈崛起 美媒指AI模型追近美國｜國際分析",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOR2tpQmNNZ1FDTV9OdjZsSUktelJmTGxUMFNCdXJHNVNldDV0ZzIwV2RkUEctYVYtSDJDekZXMlZ0OTN1eTVDNVdoT1NvdG9uQWZYTHpCVTlkcU8xU0dWWlBKWkZReGtpNEhuRVMtdUVHWWpjeEJrS1hvaUlhRDRUUlNOZk5ZVUpvNDRKdks3dXE3U3o2czRTdlV1MUVZZURYWE1PRXJDVW54N0Q4T2VmbFBPdTFKZnlQNzRZeG9rcHM0cG1semh3ajFOOVB4ODhNN3RJa2tiMmRsVUVUb1Jia0tXNVk2QkxDVTBVbzNxTmUyeGt6dFd5QzhFRVRzSnBlc1FpMzd3SGh1a3pCRTg4ajZaWGwzN1Mway1fbWF3UkpUNlZTZzhKeHA2aHoxbWt5cnFrREF5cnhQdlVxOGZqMkFsZEtxYU5vWUxqa3l4REx3anJPLVo4bWNXdkR5U05lZ01KRnFPZllpVnhBbW1ibjRxNnRIRFBScWdKcjFUUXRvM2hWUE04MFo5eDlnSzFxS0RjajdBcVNTUQ?oc=5"
+    },
+    {
+      "title": "環球一周展望：美國核心通膨料有所降溫 但難以改變聯儲會加息路徑",
       "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcmp6aEJEelVoQ3U1ejRiU2JMYTIxWnBNeUYyOS1NTkYxdmZSdlRnSlY0a1FCR2JqUFA1MjA2cG1mZkFQRlRFY2VlNndmVE9FYmlXUHI2SHlNVm9XanlmWXJ0c2QxRk9NTk02dWJzV3VzMWI0dGMxeVllX2tmWTF1VFhmVGpNSzFYZEJ5b0RoZTc2UzZqN3c5WUlFSTN6Q0NveWNwVnBTYnZCOG1lN0hzWVY0UDcwcnNCOEdMY2ZGQmFoTWJsaDBpN3lwQ3htckhrMmlFMVpYbEU5WTFFcjVsVkZDSVd5cmpyWXVkcVM1TzVtdjBHMVJwN1JNMHZSWmRwRlIybjZmY21XdDQ0dldBUC0zQzNYMEZDY2tNY2tEamw5Y1NNcU1NZkpHSmE4LTZ0S0xOS3Z6aE9JYUpmay1jOTVkQUY2WlVqRmU1d1ZJbDVOQXUxSEZtc1JuNzBqMzVXVk82ZnZnVmZPVXdBbVlVN0U0OHlKQlc4akQ0Q2hsYmJCQ3I1TmREQTJB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNSXdkNU14YkU0SWdZYk5hX0RfSzh1NzlheUFTN0hTYjJ5Um1JWmZtYXFiSHU1OGtfek9pVkdMZ2RqVzdiSVdlZDYwdF9aeG51SUhIR25HWmx6dC12N1NUSjdPZ2lNcWVLcERxbXBVX1c0WkhncEJ0UlBBdUJTc2JVYnJncVJkc1o5eDNYZXVyUmlUYnotaHhFVnhleFlBS0RRcXFsRWZYbnFUSWhucHVNcldlVE1IM2RIVkxIRXhCRWV4Q2pNVEVEUml1U3ZUZF9sdmRvSjBWNzhGV0NYX1FpMThwVV9HMzdtei1oeUNmc0I0WkpxM1M2c29XVncxZUFsVGFXSzJ4SjNDYlEzc1pzUW51MGRTWnVsRVI0a2NPdUxYMENYY0VNQ1gzNl9UV3FRV3dKTm54NTExWldCbTBRSGRuNnVhaEZ2dkFvd25MZ2VDak1WWEwxOExQRFU0QzZiU2M4c3BOVHdNODQ5ZC1VX2JmdTRiU0dMVEFEMmxFZDlZMHJwc2Q5Wnhab2xILV96OTdBbm1hWDFNV254UV93Tl9qVl9oaUljMG1ESXY0Vzg1QQ?oc=5"
     },
     {
-      "title": "八分鐘國際新聞重點｜特朗普威脅撤走駐韓美軍／傳輝達憂前景允黃仁勳復職",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPa1NyUDJid2hVbENpNjdXZHhCSDdocFRrS0x3X25GcmhUT1lwQWNuNFlqYXREQjZ3ZXpLSHFIZXA3ZGVpYXlHWmlWRXQxZzRlcmdON0lWM3VJNVB0bTVjX3dMRTZELWstd2x6dTlMQXRMT09wQ2tFX1Q0V1B1ejcwX04ycWttQ0tGNkkzZXI5TjViUHhCc3pObHA1bjU1SVF3aWNaZm9aeW5vRWZrbXotcnFzellERmN6aEFJdTFkalRoUkJ6Y25VS0l3Z0RVT2pxSDM0UmRHcllCcG1ZTWRhWHRpQ0VkUGNjTkxQUDdZaGtKdEZsUnhKa0lBWTMtakxOaXZvOEo4VS10SDFlMDhMU0NTODdxWXpfWEJyaWxTUDRETndXWGRBQlRlN3hxemxySUlSTHlOY1BSTUZ6ejNpYk11d3h4c3pVVmFZT3ltSFZ5SDVNMkNRMWlCUlFXbFh1T2hIQ2FDdWYtVEFLdDZHZncxYTVnWU80QWFFMWFmbU9Kd2lpaktOQ3VUcFRxOTdBcjhlMEFOV3Y1Ri0zNDRtNWFvVElGRzRueU8zX1hOcXE5Z09XSnpnTkpFVWxieml4a2lmY29NYw?oc=5"
+      "title": "應家柏網誌 - 行政架構 - 馬會知多少",
+      "source": "HKJC CEO Blog",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rV1FxN2Q5ZFNaaXhLakVqaGZsY2dOendrR0ZCdVJXNlZCS0JtYjIyQW5fWkpRaUVXMnZBSDA4eFRxOUNCTXVjZw?oc=5"
     },
     {
-      "title": "美國會禁中國車進入市場 待特簽法案生效 華斥保護主義 - 20261219 - 國際",
+      "title": "美國會預算辦公室料明年上半年再加息 - 20261220 - 經濟",
       "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNTjcybXEtVlpwRXVEaGxiYWliX3RXb1Q5a18yMlQzbGRpZXN6VEpscDRXR2lkYzNVc05rLVZaSVlPM1R6UUpGN05PUGtEclktWXcyRFhVbVNVUUFyazZXbnNzbHJKNmNlVUg0NzN2Uk9RZm4wcXI1N2RDUVFwWGM3ZnpwSFRRM1F0Yk41NGNLQ2k2X25RNXNqeXBPNlhDS1ZlX282TVRfZl9tQVhNR01vYnZ2UmhyaERxQ09jLUdRSE5TdUE2WXBxQkRWS0R5RE9qamR2eEdERkN4eGFxUXFKSUJyalpXUllOTlJFVGgtdkltTTNGdzZkOVNqM1NfZDFyX0xSMFpkU2Q5Q2pQTi1weU9DT3FYMl9oZFJjMDI5RDllUGd1SXRTV0ZYRjVwWXg4WUR5Qmh3SXpWaDVlaVB4NVlhX25Fa2xNNW5NZGF6SkhGMTFPTlpacExEaDFOaGRMZnF0aUhSTVgxU1hKNllMeEpfZllEanlWaE8zMEMxT1VFakxKN2xNUkF4NU54MVNBWEVuWmdCdmtlQ29IRnpucTJXQXB3RWtDY3ZwNVRESDR3UQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOektVQ1RIZnVWX0haMTV0VTR5aFEwbmpMYVg2ZzF5bGtOZW85QnJ2OGo0QVNGc3dsVFVHaDduREhwc3R0cl9LQW1jbDdHbEd4bkRlemU3UE0zdTQyOU5JWDA1TnBaTWZlQV9QQzZYc3g0QUl5a1puMTVfcENVTVdRaHlHTmxXQnlKM09CTFowOVlqMm05dmZkcGxlZEM5cktEY2ZWM1JpZm9pYzVrTEJrdVR0a3ZoZXlHeWZOcWJPbzBRTGkxbG02dnhTN3BTR1VZa1lkUDhsVWx5UTh6b3RONXlfamlaQm5QOXRyUjlpMGVoWUp4dy11elBIcmpDN2pZSWwzd01HSkI5ZVFCdENyR3J2bmY1bkl4MnkyQ3ZZYTA2MWh5eWxwNHJCY2txZk5jWjJGc0tCeXcxQ2k0ZXluS1hkWm1YVVJBZlpyRlA0a1R5UExKWDg0ZV9Hcw?oc=5"
     },
     {
-      "title": "美國國會通過對華汽車禁令 分析：衝擊有限難阻中國車企走向全球｜國際分析",
+      "title": "美國參議院將調查特朗普如何將美國拖入伊朗戰爭",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNWDh2RGRkYkNWZ3kxU3g5eGp0VXpacHA5eEJ2ZTlUTlJtX2hXcUo3ZlR0MUlBQXBLZU1BOFpxSUtfSm1MVXhNdmVBeWtBa05IZ0dvNVlKUHNHeTBNTUFTZVhtYmRyYUNzbXpnVUJCNjhnOUdKZUJmNFNOQlJmcTdOZGVNS3R4dmluRTctYl9QNWhZZi1Mb2oyb1RVTWRVY2ExbDdGVE9lZU1vVnNCX2ZNMEZRa2tmZjF3bkI2dU16WlFMazlhWE9FT09XVldzR1NmaTh3MFo3Vk45U1lkQXdJcXNqOUhJZnludGNJN2N5d09HcThZR3BaR3h4MXhfWDVQRlNDUVd3TS1qZlhDTm5GRTVMQ0RIWUhCd1NCMHZQOG5QMWRxRVgwZ1NKb1JRLUZIbGYwSmtNLXhieU1LVkJJUTdXZll2VlBSclVGLUU2Ull3NjdlMS0wRjRNVWlNd09uNXpSaGpPSQ?oc=5"
+    },
+    {
+      "title": "貿易逆差軍費掛鈎 特威脅撤駐韓美軍 - 20261220 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWFB0Z1Fvc3FQcWhJSlBWYTB0X2NjdFVzcGVJWkdsY2VIb3p1V2tOZmFKdFlaVUdvZG5qOGNUZGJNRXZ6ckFRY0FXT0M3LWFFMmo5b094WXM5a2RnSWpEal9PZUZ1bWwxNmNqanZ2Ri1aZ0lwcWx5OGZVTG9NQkhMc1F6bThpRnNCbzNCUHVUaXNsWGlOMTNMZ0RuYkM2YWZ0RUt6SGZENGlYazhiR0lRRk9TQ1BNalZlcWJfOGNMTHBuUzFBRklMajB4dDl0TlpfZldkaWNYVFdnaGJlTFNNb2Q2bFNnVXR5VjJRNl9IeHpjVlNTOTlYaldRa3FzZVRGeWhhU0hpZkFJby1aS2ZiNFduajVKSlQ5Yl9jYTJtZ2syUXJZaXM0c3hiQUtoX2xZNUFNUmZhU3A3N1dUbXdwajMwOTdwbjJBMnBhSDM3cHI?oc=5"
+    },
+    {
+      "title": "據報美國質疑俄羅斯策劃塞爾維亞炸藥工廠爆炸案 俄方否認",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPVzFFRlcxSVJnV1lHUmhSeXpXRDdFdWdqUWFzRFFuUFhqa2NreGZIN2NsZVJ3dHB6VlZYclVMaTBFbHhPSV90aUNJUjVkdUszWG9PQlNfV0lNcEFBMktteE1rU3JDTVA2Z21FN0xyNl9OVDVsMnBpQ2k1VUZVV01QS3lvejNZdk9qZ09LdnlaRzNVdmVESm4tVGJkdWtQdnNQQ1NoN2NyUHRHVUltVzNPbGZRS1lxUm96MEpFR2trQkp1WXlZeHV2TUVqMlpWMG94VEtXX1lWV3BlcEo4bzNJQTdRNUduUUFZSldpZWRDVFQ0dFIydWdTXzZ4NFdJUE9TZzIxTXdlWkF3NkQ0U2ZIYUJnaTJXZnlaci00UGx4LVZBbjM1QlM0Q3U3aTd1WFcxXzhWS2lxcWM3WVRyREVTVlU5Q3h0ZTRUUHBSVnNheXZ1ZUxkTEcwbnZiLW9GVVJ3eUxVLThaUjBNUUJzVlFnV2xlRm10aFpKV0lkaTM5TkFnSXdFNzNSdXdteUVCME90dEQwQWczRjJ4czZfZUFrUjQtRFlWMEYtdFdIYjBnQVAwTDFQakdFX2xyRGNrZm9jbkZna3oxaw?oc=5"
-    },
-    {
-      "title": "據報白宮幕僚隨團訪以色列被疑似當地特工施美人計 當事人否認誤中圈套",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNcDVwNTR5SjQ5czJkS19wc2hHTzJVdU05Y3BPbUdId1czSXBZWG93QjhxbUJKNUs0VDB2bGxlUTk0MjhoUkhNazVvY1Uza25mSXZYR0l3c0ltbzNraTZtWEc2OVZYTURqY3pRYkhBdkFmQUNVNGZWSHRvZFhwRTlya19GRjBzWGVaU3BfZkZXWkhVYmpiMGM3RGFqbnByZjBKcDBQOTN3cnZYaEVoN1dtck8xTmZ0MWY2cnVucXlGQVpNc2doS1A3MDdLMERsWjNQcDVRX3VueWtjX0ZDU2NKdkhmREpDb3lnS3lJdXo1LVloMjJIcEplekxxTldQRmdEU0V1X2hDZXJOZ1czM0o4bUJTbmFCNnBQREthVzNPX2pBSlE3NWh6U1VZVWV4Ui1lYXZWWWZUbHFnVG9Yem1mT1NDTnV1YWIxVmZhandqQlpEc3BMTXExN2NKSlhJaXJBNGJqekNmNFBrcVJPRW81b3BBc0tEU3ZfeUU4MXpOWERyWmpFbU5JczhKaGlQUmNERVB2Q0Q3YU5JaEZpT0tic05sYmlXcXZSRnJfT1RIQklCS3FMckJqZkVEQlQ1Vm5RdDQzbXRNWQ?oc=5"
-    },
-    {
-      "title": "美國當局上調明年經濟增長和通脹預期",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZjZNclFjNHNHV2hTSVBEN1FBMi1iWkpTY2FmdDQtTk02VUEwSkItR0NKZl9XN2duSURwM0MwREhwd1VIdHM5SVRpOWh1NUkxZ3dWTGIxLXBKejMtb0lpNVM3SHd2V2JTZFNPdmU2OWwycnlRenZPOUVqeHFtT3lIYk8xd0YxbDlBQlhkNmZZUnQzX1g4V1JNblcyU1FiYlMzNHhWQmJsRnFYZVhkUnYzNlFuXzgxWlFJR3d6ei1DVGFMMHlDNldyZHNobGwwaEZHaWtTR1k2RW4xaGVPM19hM3NkMFRCMlQ0VVpBSUdLUkQ2cU9PSmJiUmtJRklyLWsxbU1DWHFqdjR3bFlkdlJsN1Btbw?oc=5"
-    },
-    {
-      "title": "美國消費者信心指數升至10個月高位",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZXc0TWYzSl9BX1ozOUY4UmpzZTk3R0UtbEc0cWJPMlhZTmctdlZHM0dvdnRJZ0xEcHd5UEFoTDRIR05vNkd3NGpPam9JTmt2bHlubVhPRFprTEMwSjVWYzN4WklMSFU?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNbGRBTzhINFR1RnNWb2luVTBvdVhqdldHYkxxZ05zV0hMV2RLemhQTk1DczdqNWQ0OGZ6Uzl2d1VKSHlON1h2SFVFSHl5LTRxRjFmSV9mMjBwXzQ2TnNLN29iSDlodGw1NVVRQ2VySUVRLVJqZlRpdk5LYzNJWHVGaEtWQ09MeUtkU0tjNWV5TENQV2RsMm9mUFc3a2RqQU1GQTRwdEtyU21ESW00ZzBQVDMyQTFYTlFGdUYxM3VpTzZMenN5bE9mM1UwSGVsQXRrSXQta3FvN0FpZ0dUQnRaeXd1UWw5ZElEVHRyX0hFX2N1VkRaMXFidkl0RmItRGlwV0hjckJMNXpyWEZFaTFYbDBRM09EbFpfOGRPZE9Oa3kzRFhVbGZsbTY2WWxlN3R0NDJ5QmR5dkx4NldTcG9Jb0h4TERnMUVQNHNHRE9yTENHVTM1OE1KTU4wZU5QRHJBb0Y2ZlJZVDZ0cTdlMFNlT0xFSEZBWlJBM2daU1hpRQ?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "市場傳聞：押注聯儲局議息前10年期債息跌穿4%的倉位成國債期權市場最大持倉",
+      "title": "Claude iOS應用部分用户無法通過蘋果賬號登錄美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW1YSy1keHNnWW5lSEhJWTV3SU5EYmhkUEktT21DRlVlcTRzcnc1VEZDZnNOemg3QzE3MWZneHBZWld1V2NvTGd3YnRYbmo5WURpS0YzaC14Q1ZkRHhBbWJVMWhOMWFUWkdUWkxQMGpuQXBnYjZpRG9KNVBNME8yenVvc0VFTVNfZGtz?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzlSMUVSVGc2cFhEenFPdTJDXzN1dDM3QkFrZUN3UkFFZ0dpbjFVQWNiQ1FrRHdmc2VvcTF5aHlTTkNLZE80YkN6ckdIT0ZyNUltR2RMbUMzTENQYjhoaXpkU2lmOWJ1SXJHUkZhTjJVeFNndWswRHNVNW52YzhfdVBLMXVZM2E1Wmc?oc=5"
     },
     {
-      "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+      "title": "AI熱潮是暫歇還是幻滅？4.5萬億美元市值蒸發引發華爾街激辯",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQRzI3OEpfMnhFOGVDTnhSTXEtUVpwS2lkUFdiMC0yTnBORi1ORFV4cURsdnBjR1h3VTB4aWNsRGI0eUhvUFlyQy1jUW5hbmlEZmduNFU4SS1SOEJLMjktMWJhdERlN2c2QWZKYUhXTnYtUjFpTUdWRjZfdlBJQ3FqNzRYa2RnbFc3SUIwVlp2clNicFFFSGhzcHo1aUhBal9ialZXOV8wbXBVVGw0RW9OSkNQSkFaY0dZdWtYNnMzUlczTHBSTzMzeUQxdEhvM2d1RjVELW1Ma2hnSDNNZXVMRzFhelZSaTFLUkFtMEcwTE9Ibk1ubXdNcGJBSXFFOFN0THhLUTFDaXAxRi1NWkVuUVcyTV9BOEMydVFEemtXUy0xYjQwRy0tT0hUNGZPM2xDVnR4NWd4eDh4VFE2dDlyVDFSa2pDUjFxVEZOVVIyWF9ENGF1RldLQzk4eENaaGdqX1dpcG45OEV3Q1ktMFJyWGxZQlBRTXFsUjlkakN1MDJHUkt1c0E?oc=5"
     },
     {
-      "title": "美股大盤回檔陷修正 4大非主流族群逆勢走揚成避風港",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUHBhRjduUFdMQ1lZclppWUkzQzZYWHBVc1NTZUtLQ3hOLWVVQmM4Y3pVNExlLWVBYlBZSUJSUlZ5a25LNkliX19WZTBqQjhUUktncXdYMk02cC0xU3BNakVwQzlvWTQzTEdRWUdyalhUVTkyTDZGZTV6SFdyQUliZmw4YXN5OEg5RktSUXhHNEd0R0t4ekJEWGxtcmhLbkFqNHZYQmhWVVFCQ2ZGNnZqWk9ESTRvZkxnb1dKNHVyTGlxMDJkbGRpS2pTX1FRSmF1bHgzTV9pZjcwQ1FtLUVVWV9mT2dVV251RHg1cU9SblFBYU0tN0tJYm14NXQ5aXBNTE1IQ05kN24tZENLNHZEZ0xWNG5nMF9kZFhvdnBHdVdDSVU1QkJBODVpWk91Szl0QUJ6V0NmVlhMYS1SYV8yMzNsZUpEZG5XV280NXdBOHp3VWdVWkJXTHpMT1N1QThqUnpUM3VXYkZyNDBPcmJTVTZR?oc=5"
+      "title": "市場或低估聯儲局加息幅度：股票估值更具吸引力！普徠仕投資策略曝光",
+      "source": "香港財經時報HKBT",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbksxNWlDQVJ0NjZYamlwM1RfSGl1MHI4TFlfSXJKNEhsYkotNUE0SDk3RVl2ZjRDcUxzTzZlN2JIU1o3LTVFN0NUV2tuRHRnUVlOSGJXQlMtZWlJR2k2YkwwVnYxaDN4clh1Q3hJOXdmai10dnd0YVB4RDROc094LVE2N0FuVV8wN3h6UU9wWDh6a1pWNWFzMkU0YkFoTnJEMWhwY05kaFM4TXBoU1VjYnNyZGtLM3g2R3Z5bWk4bmFZMXJqbUtfbnhrY3N2R2tpaVNtTXFwS0t6SFcwSHRyb0l3YmViOVdBaDh4U01FVE9tb2huOF9Db3pHVUdWMlJOcVFZTVFKblNzdnFMR3ZJMzQxb1hLUnJJRXRWQVhQNnNza2NDb1Jibnc0dlJuWTJ2TmpzSmtFOGxxN3JpNUVndVMxMWd3UQ?oc=5"
     },
     {
-      "title": "科技股繼續有追捧 帶動美股三大指數均升逾1%",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeW5FV1JTRDBfcFl3WWlrV1ZLVW5pU2xXRWV6OS1JVFhIM2w1RWVYSWQ1bHJyRzlCU3dXRlBPRWo4dVpzNEF5b1ZEUHlIUFhWNlpfMnJjNThWOEc1R3BBTEhTSFRhYlhSeFh2eDh3UEdSVDRuY1ptRW11bk03N1ZqeUZoX3k4MlVmZVBKUVl0bzBMNkRBcWV4dXVVODBDNGhkRHNGbnpxQTdKdzlNSmtBUWJEM1kyZk01bVM5NzE2T2lDNWVZWGZqakVzT2phc3p2SDJPaFpUdU5xcU12OE8yZU9kZFdOZGpDc1NpTmF0enh5S1JsSjFVX1FhOXhOb1cyRFhhMjN0bHE0WDZGbVhlLUxGYlYtNjlWY1JiRm9MZjdHRnBBN0oyRjY3el8?oc=5"
+      "title": "華許決心繼續升息對抗通膨 令華爾街投資機構驚惶失措",
+      "source": "世界新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXbEJ3UExrckRIX3JORTZFZVRNbXozUjB0cTJsNjctS3ZDWU5sU0ZBSzhYem5vdkFValdCQ1owSENIclNIN2xqWXBLOXFvZVhoV09lZXZFd1VXRlF2ZFlyZEV30gFnQVVfeXFMTmRBenhSOGVkc2Vsdm85WlVNMjhnT2p1aWJZbEl5VW1uQmlodHRuNktTak1SX082SFFzUGx0ckowNmNacVVlSkR6Nk0zN0plcGU5bFFjZ0E5UFdTb3YyOXRHQkdlV3FSSQ?oc=5"
     },
     {
-      "title": "科技股先跌後升 道指漲600點",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWnVFMmJvbXhoZWEzaFVvcm9UNFRHcGJGRXFOM2ZFelVRck1TMlhlRzFmaXZwVEN0X1dKazZoWjl0OTd2eFhDcTNXWEdLTjlOdlNGTTdkQkJ4X0w4MmNhTTREQXlmR0dfYVh4VU54VWUyNXc3ZmRIRHFTaWh2T2RQYVV6cTQ1MkVlXzRkTnhKTlJwTWFvWE9SYU15RUhLa3BGZEZIWDJEUVdESjJsSDJVUG42UWVzT19rMEhzVVRoNHlfVDAwWS1KTGtuNHdSeVV2cG5vZzcycU9pZkdJMnpJQkdSWUU4RlpySjFPeF9qTm4?oc=5"
+      "title": "中信證券：美國經濟尚無明顯衰退跡象 預計美股仍有反彈空間 作者 智通財經 - Investing.com 香港",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xajJwa0o3eTU5Nzk3QmVNUGNEUUN0Sm1tS3RNem0xRmoxbWFISnlJUm1pRFRzVmFvSXByZHg5ek5aeFBnVmJPR0FmVTFCRTQ1SDhaeVV5ZmFQbzVVMm5heWlfaEsyTG1vWEJRZjdQYk0?oc=5"
     },
     {
-      "title": "科技股造好帶動美股升逾1%三連升(曾惠琪報道)",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jbUxLTEZNUXpYamZldEttZktjcENmbl9zNERJWDc0elhCeHlFVk5NcERjbjB1bXFKZUh1bGlzVGpXc3lJa1NNaHhQZFVlZTI1VEJ2ZHctblNic20xQ1g2eFNPVFR5Y3c?oc=5"
+      "title": "資金回流科技股納指全周升逾5% 年底投資組合調倉支持半導體指數1周漲11% - 20261220 - 報章內容",
+      "source": "明報財經網",
+      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNRWxXbEJyTXlHM3c0dzRXRHFRZEMxQzFMTndVYm9NaEhKZk55Q2dZS3lkdHlNS3EtaFJ1eEtaYjFCQ1hON1lFQk5IRkluMXB1TmRKQ3BkcjR6TUNWSjZoQkNHVV9VMVl1blBya3RLNUV4bUhsMEJjTUNBOURMZUJKcFlHZ3laV1I0cEc0YmlKbTJFRHpPRmZHMVFPajhyLVlGQU1tU1hCYWNYeU5kbnlKWEUyQkx0RUlrS1doa0paNE9WbmRKVGJOS0xFb0hxaGxsakt0NzJmZVlDaEFkMXdhNUJCZGpmb3dlUFB1Z1JLYTBOSDZZMHBhZFlIVnFCWm9EQnpKNldmZEVsajhrR1F3Z2dPWmZ0eFZvd29PWXQxNkZhcTFzdTVuLWhSN2pwZmkxZ1YteFp3ZVBFSjUzRDMtb3lmb2lvQUpkQnhobTVIRldyU25DSFozWTZJZF9mZkRRY0sxZjJ6X2plMno2TnBYMFAtSmJFTUp6cUJFbk5PMk5aLTE4eXN6NjdENU03ZkJfUWVnTkdLb1FxMlZkcHJHT2Vfb0s3S3p3b0hLekhtZzBTMkY0UGdybktsakZGQUsyMWNBTWkybGQtR21rMk84UllkQk9CWHpKaTY5M055dw?oc=5"
     }
   ],
   "events": {
