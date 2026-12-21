@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 19:53:39",
+  "updated_at": "2026-12-21 07:15:46",
   "gas": {
-    "current_label": "12月20日 (現行油價)",
+    "current_label": "12月21日 (現行油價)",
     "current_price": "148.9",
-    "predict_label": "12月21日 (明日預測)",
-    "predict_price": "148.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月22日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
