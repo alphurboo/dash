@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-21 07:15:46",
+  "updated_at": "2026-12-21 16:15:33",
   "gas": {
     "current_label": "12月21日 (現行油價)",
     "current_price": "148.9",
     "predict_label": "12月22日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "148.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "美國擴大出口管制清單 台灣實體罕見入列",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FbUVpOU4wdVhhSWI3ZXZIOVAzTVIzaEl1ckdZQnlsUVZhc1Y5MkwxdmhsVGd0c0N3Yko1QVgtVWlrSGFoa3lHR0JHbk5EcEphY2x1Y1pzUzVIWUJ6QndsbTZsVFZtbGvSAWxBVV95cUxON1lhamVCWW53czU4UDZvQVJ5QXJQSllUYnE0bHRkT1BZU0c2NG1yMnlJaF9YNFRqcm5Cc0dEd0xocnBzMlN4bkJXRk9hX1NTYW5ybzZRc3BHZEkxcS12UDBXejBIY1pQOGNnNmc?oc=5"
+      "title": "中東局勢丨伊朗霍峽上空擊落2架美軍無人機",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPeF8zX0RRQUxxZE9vNTIwYjN2bUhBa0VVa0ZfbUMzanY2ejFrS3pjY1N0Rlo4YVh3QkNka1Z1N1Y2WW4waG1mRkdVbnNWN0RrNEpBbHQzU3FLYWtYaGhGYUhhcnQzd3V0RG9SNlhUWE1wMzlORUJ1TDVmUE5mNDJPcWsxWVdOcENXVXpOeGdsTkE1VFFLelFLVTZac2xUQ2tmdGhrSkV5SjFxc3pOSEhYdXNjOHExRG0zUnZFUmxHVFFnbkxid1g4eFpBcUF6R3Zhc1J4NDFyeUdoU3ZESVZ4UzE4ckc4OUVhSk93ajYzMkxxUHY3UGdGeHhLRlh6WEJVb3dReldWVVpkY2RPN1RVUzhWQVlSY09jNnRZa1BmbmNDMU1QcnRrT21pLWg4bDdhb1FSTjVmQl9YQjBySi1FM0FQMDZfRC0tdjRBWkh3?oc=5"
     },
     {
-      "title": "回望2026‧環球圖輯｜暴雪籠罩全球 人類如何面對？",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa1NkNlpfdVJHTWlUekRMMG5nc1QwXzduLXlIWGVKRHd5UXFyMHV3eTUtLTY2WnR2VDVNWEk1YkJyVFZyOWJQc0VxM2pHbUtGUTV0MmJFS3g1OUhZZnJ6VE8zdkdaUV83RmY0X043NmNRX3VISUg4MXIyYzlON09UcVVVZmtfWU1TRVphSGpMdlpBelZvVk9fWUlGNURDOGlQUDJzYzVZeDBPRGlQdjJsb1lKVVV2a0d5WUxrbDg4bEVHMGo0bFNjZ0lRZk1ZeVJyZUxYcDExYUZkVTk0M291N1FKVXdya1Y5U2EwMzNwUzRxX3BiOXlBQmVfd0ZSVDlXUC14QzJvSXM4UUN4clJ6a2ZKWEtYRW9uN3VVZHlERTI5NTNH?oc=5"
+      "title": "中東局勢丨美據報在伊拉克襲伊朗目標 4死1傷",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNZG1HME9pRHU1SVBrQ3B5OWhxZ3FsY3hmamIyY01NdVdFcGR2bDJzUktac25HNUtLTVhQY1RrVHU4bk5laWRtUjdZVWhhdDcyeU5wbEJkWDE1VXdvV1BObUxDVDZmR3YyQUd6U1RWYmJPM1NQbWlRWHpjZU92a25zemVaYm54dmV1U0hHZldpOFpld1l6a0dlS3RSN1NDQXFrSUV5VDRwYWtVLXNIVGFUQ0hrZExlTkpfY0ljNk1KTFdHVGRyS18tT0FKSVE1S2RlQnVNczhVM1FpdXJJT2c5RlI1TW5FY2x2QkpoTDFaN1AzMGZqcFNzc0hna0V0LXNRZmJ4aG00OHZCZ29pWW1UMHBaQ0p4R2xkTlQ5NnpHY3E3WERtZXQ0R3hCQ2p0WkNTWXQwZ3dwTGVibEZqeThlUmt2WGZyTkF6ZWttVENVQUY?oc=5"
     },
     {
-      "title": "俄烏戰爭｜澤連斯基確認獲歐盟100億歐元援助",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeWZfNHhtN01sWmYxSDAzMGExdFltc1E5OXZRQmJ6THY1SDVpV3JwN2F6cFhlTGthbXB2ZmlUalgycUEtbnU0QkwzeDhyN25QU3JHRjZ1R3lfYVExX3FvSzEyLTdhTXJzeEhfT1N0QkRIYVg2bW5EdDlFc1JjUjhFeG44cjE5OG9aZFRtS2hyYzVWTWl5amxxSXVyalpRSzJ5OU1iOHk1ZFFyVlB3eTluWnQzcXk2amVmd2NxWUNCQU1GUUZWYk5NUXhJZEVwVjVUNjZ2Sk9IZkVHc0JPVEJZdE1mb1p4ekNnekl5RFhtUW9udVdONXFpSHpHSURPQXVHQmJyLTZlWkU3TVpLdzNDeUFRbTY5OTFCYXY5RkFMZmNxbW90alBTZThNeVV0N0dNdnRMS2I3VmpFc1FYbG9XYkRkQzNiY1Q3dVdyUk5pdkVHSTZE?oc=5"
+      "title": "紐約集會悼梁杰財 - 20261222 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUmZPUzVUeFo5d0J6MC1VQXlJM1Bwd3JiamxibHUyYldpVlRvMnhIcTA1UWphZUhYRGRFTHNsVzRuRWJtWWFQc0tCd29FQXozZVlCZ3dnbzEzN3lYTHo5djF2MlU3X2s2YWg4WlFFclFqYXppdG1EeS1JeWp2VldLREllcnQzeFdfeFhuOHk5aGRfbi04bnJwMXBldGROR3R6a1B2dDc5NmdDTFpoVFNhVVg4aktpQ2xuZXcyU0Z4MG1VbTh6ZHR5WTBRSjFuenZRMFVLRWx4bjY4ZzBWZ1VsTzBYQng2cWlJRkdTRkF4RQ?oc=5"
     },
     {
-      "title": "油價延續漲勢伊朗在中東地區加大對油輪襲擊力度財經新聞Financial News",
+      "title": "【Emily】港膺「最具潛力中東旅客目的地」 - 20261222 - 港聞",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOUS03VEIwYUpMZlhUVjZUNkVCSGJmbk80Z1JTbFhXd2s5NU1vT29RVjBRRnFtMkQ3UW11b1Y2eVRYTTJsVTdSVWJHNjhTZFR5aU0xQkpvZ2VwNjVMaVRNc2NxcVZ3eFBLdUxrUFpDLUM5TGM3b1VnTWRMSnNQU0dIMURGdGQyN3BYOS1ZX3d2OVd2Q3ZCNzBWOENTT2hOSWx1UHktaXRiQkx1RTdJYVJfeVJyZDdFYnNPNlQ0Q3lFNnFqSGpvaWlmNWo1YUdOZjNkV3diQ09KRFM5ellQY3BZSnU0UkUxZmI3cUpleWtKOHJVay1kRGgzZkJJVkwwc0h4MTBvQUtyV1pBUHlDRkI1VGFqcWgxSUJuWk1KcGRNa3JUYTNWSDNxX3gtNUhUX0JxS2NGd25wRmN5aFl3UkJZczNXNWt3bElxUndDdzZjalQ4bEtuLXBZMHlrTldDNkhPVkE?oc=5"
+    },
+    {
+      "title": "中東局勢丨埃森科特訪美議程 據報包括磋商伊朗及加沙問題",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOcFpUY2VrS3VQMU55a01RUGNnNl9aMl85OUZzbmVBVG5UUmNjRHFTdHJGR2ZhU01PZklwMGFxN25DMmk4YVF1eVBEdVk2Uks5bmZIeThGYXo1aEFXNU84X1owTVBzWUNsSzh0Z0liOFdzUkdqcjBON21JSG9XajNIZkRISmlZNGFwZXZ1Mk5nTHJzYnpycFJpVUtqak9qRXVneW5RV1Z4dkg1SmZpNTM1dnBEUkNNcHp0UUxTbjZIQy1NMkZna0VodlZyZWFRUGM0OGVtV1BLeDF3OGpxcXl6cURtbHV1THIteVc2S2p5alc5dkxBdzd3VlktYU82M2ZFeTBKN1kwRzdSeVZLSlNoUVdTY2RiMkpyTDM4VXZPQklUY0NzYnFhd0hxSjVCTVpBSXdLMG5hM1hCZUMwU1BOVUFvWTBoOWN2YmUyTUpLNkVTd3VrUVZQSVhrMzdLN1BQZmwyZlpOWG55NF9DYjlpaGJDak1rTFdNVm5JdVNpUm9jdTRzYWpRcWN3amMtem00QkctUHQ2cjMxaTdDeW4wdW5R?oc=5"
+    },
+    {
+      "title": "12月21日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2xlbEdSMlIzdDNTLUFfWjZKOEJQOGw1Yno2cC04QVM4aFg1b2g2M1U1MmdfME5hUWszbG9TTWdISVg2ZmJlTkdLSDFYT2JUX2NTOTFfcmkyTlJSVkFoUEFGY2RtcVpQUi11TlZYSGxwNVozUEV1SGN2OV9OM0RVWDRqVjc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblItcldpMEFRR3FjQWswX3pSdHAwR1lZbU1Zd2MtTUl6WW5vNG9VaWJzRW9Ndm5VTVNmdEs5andfeDFrRjBEVnRCanpEdjE4UEtELU03bkwxVHBGTWx3cjdja0x6UEpXUHlTX3JxMVNjNmZ2SWtwSGhVTXJBTXFQUm00VmYyU1lJak04?oc=5"
     },
     {
-      "title": "要聞分析 - 美國國會能否堵死中國獲取尖端芯片之路",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNajVoQU5FVzY0LUVDUGFvZTBDY3g4bWNocE1JR21pZXd6MUlDMzZkZG9ZbTNEajIzUVpyLUR1el9kR1lVYkxHdEx5V3NJNEx2bjVLcy02RHI0RzU3U1NIbVdrVFZ0ZjFJN2w0Ti1ITTRIbERqQlcyUkZydVFqQ1ViX1E2VWZiSE9BaTFNMWxwN3Z1MjU4WjRfbEFEZWZKMVhEc2FQMXd1eGY1V0htd0Z2ZE52MjVtNFRqaVlwZ2dZSE55SVAzNFY3ak90N200NElmVFRtbXlyNmRabFhSajhyV1VlX2QyckdFVzZhdnRuajJ0QUg1bExNTE1qdFFDRXRvd09NRGF3MTZ4LWc4eTNYUlc4NUhkNjBqWkM4aGJDWEVSSG5HNk9QRm9UdGxnZVg3dU9EZjl5RzhvbmlnVnF5VTJyQV9zdi0tSU5qWjhnN3Fmc3E2aWlPWFFxRGd6eXFYc3drNTAwSHkwenFyVGdUY2owNGphbS01SGR6ZFZBS2o?oc=5"
-    },
-    {
-      "title": "社評摘要｜文匯：世界向東看開放共贏／經濟：白宮跛腳困黨爭 對華競爭難緩和",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQczMzLVZRVTRHWi16RlJiM09YSkFGSWstWjd3Q2Vxa2xuYkMtdHRscUtBZXMwb3drOXdGSEl6UVAtdGdpdW1vcFlZcWIxWDllUGh2V0JIM1p3eHdFWWdlRDR4M0pDN3J3N3pJbzhqdXhwVENUVkxEcHRyVUVFSk1hUG9XYWZMY3Z2Y2NHREZ4Z2s1c3RydHR1MnV3cngzckRDX1hyMWlwU3NkOW1wcGtYWkdiR0ZCaUVtYm1JVVhOXzZReTNHc24zTGtVejc5Tlo2Q2NOcTE1LXNGMEhRSFotVE9ZSjNON1BoQUFCR3NTNk5HS0hUZ3FlZ2t1ZmFMTGxCUVR0Nm1KcmdhZ1IwUWpNdDA1OEJIWms3UkxzTElVbWdPUU5mOC1kS015TW5sYS0tV1EtdjFyazZwUThubnA1M1k2VHplRHVfb2x2MjJvMFVQQ21oTjFId1h6M0VEaTFNbS1aVUc2NEJLamJqaXAwblg1bEE3R21SY2NESDNoSjh3TXpzeDNwN3ZNWnFjOVROSXk1NGh0dmNSWVhId1RwbHZKbGp6ZGJBRmMzMHNxZFhqc01IR0YteGFDNA?oc=5"
-    },
-    {
-      "title": "歌禮製藥(01672)在美國啟動四靶點口服減重藥I期臨床研究財經新聞Financial News",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZjZnM09yMW84V2dQM2J5V3BxeGREZVFERUFZV1J4d1psMTNuN2FqYW1Ec0ppMTV5M2I4SG5OVHJKcHp1dFUwSG5ueFFLQ3dycmEwN1p5ZkdpVTEza21xcnJKc3NydWlkalZBVHRYZFBpZ2lEcE9TeW5leGdTRHpxU21VMVlseUhi?oc=5"
+      "title": "中東局勢丨伊朗霍峽上空擊落2架美軍無人機",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMjFQM1o4Nk93UVdRME5kaF9mUVdnM2F4bms0ckQ3YWdMejE4UTRuVE41R1RVTDBYcXpoc0Qyazd6QU1Cc0xlYkxJektjeFAyTGRDcGVpeVR0a040NUJ3WXB1QnpsMXBKR3czVGRlOEd1SEszS1NDd24xQWdSb2dlZkVlMnRsb0xBbmctVUM1b3JrbDF5aDJkeUFBWHdCTG9EV09YX1lQVHJ3aTY5QmI4cXlseU1wb1gyaHNfVlFNMnk2RDJieVJKaFBLNEpvaEVGdkVVaUFUZXNTWW1fbHdDSG0zMkVZdnFzTUN2MFJZaVZUYkIyeWNISDNlY2NHVTlQQzJnY2MtUTJ1ODJyODVnX1FoODQ3aFo4LXBpTmRCcmJRWmZjTS13dGN3YWhPaWdZbVFPSXd6ZU9vSTB3LURxaW05UFY?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股本周3日半市 關注PCE物價指數等數據",
+      "title": "美股初段靠穩",
       "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc19heEJ3TWx0LUN2dXB5bGx5cUlUR2JZLUhRTUg0Z1Q0LU9IZURUekpiWnpvYnJtblFrcTMtM0JhcjNKb0JEUGpjNk1rTkFqeldTYnJJSGJfNFFDWGV6U3RLZ29yeC01aXQtZ0kxNA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xYkJ5Q1BHYjRjeHo5ejlyNk40RWdGX3Npb0Y4LXBuSEJrMURQNXhPazJYaU5CZHR6Z1IxUUhLLUtfdlNsUTh2UnlYbDR6aUczc0FQakVDT2FCVVpsYkFQQkN1dXhpTWVFTVVVSElqcw?oc=5"
     },
     {
-      "title": "美債交易員已將目光投向明年初 通膨和就業數據將成關注焦點",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxObl85N3Z6VG80YzFPRXNPTXNHZTVGakR1eDVZaFNBbm5IQU1xVlVETy1BRTc3Yk5qbWl6ZjFZLS1faVdQUm9WYXdjenlweV9Nb2hUODdTLUJJSFJTT0pNV2ZzaUpURVhtY1I2cFRRSzVSSzZYNGFmNHFFZkFxd3JvQ25FX0x3ZjJDcm1MNS1DRjhRVklJemRnODhiZzNrNXYtQW5NR2JVNkVNRGY2YmY4U0xxYmd4RGFaMlR5RzdHNWtHZlhzam5JYmpLQWxyQlpCc1g2VTUyWllzVl81NV9YLTBGUTdOd0I1RUg1WEdjRWd0ZG9UMUV5d0FKMEUxQ0RiaDMySkRUX2g0MUpSWE1TNjM1V09rWGk5amtpLXdLb3FBRzVvdHV1VlExZTMzbXFVNXBvYnZERVdpOWVyRGQ4UUVTTjk2MElJN1k5SWFUcVlKN3Z2ZXhZSk5sSVh3NDRhY0YycWpCX2poWlE5dnpJUTJ6Z1N3VXpYUzFRSGJPQ3dzNk9ZZ00zVFBaZFBmZVZHVnJDQW1PSnNvZEpIazR6STNQTQ?oc=5"
-    },
-    {
-      "title": "SK尋求在美追加440億美元芯片投資美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "12月21日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbUNWZVdUWXp1T2xMQWtEYXRlRl9HS0pmZXRsenV6a2Izd1VYb1VFX2ZtVnpWMXppU1VCMnNIOE5XczJRUVNYYkxsZnJENllBMWlPZW9VWk9YZmRHbkdJVkMyWU9RZWE3R3BGVng5U2hLS0ZaS2VlNEhJdEJqR2szc2MyMVRnOGN4ZXc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblItcldpMEFRR3FjQWswX3pSdHAwR1lZbU1Zd2MtTUl6WW5vNG9VaWJzRW9Ndm5VTVNmdEs5andfeDFrRjBEVnRCanpEdjE4UEtELU03bkwxVHBGTWx3cjdja0x6UEpXUHlTX3JxMVNjNmZ2SWtwSGhVTXJBTXFQUm00VmYyU1lJak04?oc=5"
     },
     {
-      "title": "北水增持盈富基金 減持偉祿科技股份 (07:56) - 20261221 - 即時財經新聞",
-      "source": "明報財經網",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNeEJzT2wwX3h2NDEwQWVuR05PUWYzaE5zamVHTEF5dHlmLVdZSUNRbUYwTDY1SjhSN3ZTV0c2T1VHaFVFVWNEcUVuVzdoUGpQblF0TUQxM2paZzdCUFVmUHk4OHVyUVpxLUlIbU91ZGdGcERmWTJFRkRJbU5rX2E2OENOZHVibFg1MXlvUFBsTmIzOG1GYkxDeG05a0FrUTVCNkVwaVhUSVlEZi1QVXpVRFpQQmpvR2hwQW1VVkR3YlV3M2txSmFUT0xGRXJ6ZVhaNk1EUk1jZWZaa3JGWXpjWnVMQi1OeFlaT0pseXNvcjVwb2xNVDhsb2dBeUpIVUlfMFBQa05rc05vdjk2UC1SSFlaLUZzSFdLZUg5MFZGZlN5bWhXRWI3RWp3YWwtWHNUMEl3?oc=5"
+      "title": "張兆聰：科技股走強 嗶哩嗶哩可留意 - 20261222 - 經濟",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPUjRGZzNkcXYtekFEWWxjXzFuYVlkcTJPSU8wdkNJUWpTeFF6SlFuX3NWYnJBLXI2SmNOSkNUUFI1aVlhWjNFX3psWUh6R2stdzlEa0U4MWdNcURBZWd3cHRyUzJGRXhsTVQ5a1VnbG9OQVo2T0cxdzd4ZlM2bFpfSDhGSUtSR2pBUjFRdk5LTW9wT2pmOWROWGE2X0t3Ynk1LW5rVnJpaklKQXQ3Wkg1SEtIemFMZXlINUlmYXVJc0tIbnZ0bHFJRHc5MFBtUWpGRTEwTDVCZUw5akFGY2FLN0FoRWQ5MzZXcFdMQUphdFI0cFFzXzl4TEhEODgyclVFclJNeDVHaHFxVlFodXdSVk1OeXhIbzViM0R0dHVoTzlXdFVSSUxjQlgxUllKdEctQnZLTWJXWDM1Y2poUERmd2lnbXRFdw?oc=5"
     },
     {
-      "title": "跨市博弈丨衰退已死？華爾街最危險的宏觀幻覺",
+      "title": "美股｜道指早段升近200點 納指靠穩",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTGhPMDRyTDZLc1V0eEtSWnlsRUJrdVZkQU9CNHc5NGhUWEZzUEJpTVoweXBQWTRDNmFVVGpHbXFnU3FmdmRNUDBDMkRsbWZjRlFPWVhrWjVxRjBNTWdNQWpfWjFxZURHSjBUNXctWWswckVwamg0U2NHTDhNQmZxclVySjF2Mkx4UEhZSFhWb0FDbGptWnpMYjB0X1pPY1JkZUdIVjY2RFNmUE5qSnA2NFA3bG1sWWc0YUpfVXhjRzZ0T3dnUkFwbzN0OGJmREJvRFgwYTVXaW5WY19yS0lGMjlpQjNzZjRnOF9oTjBPeVctX1ptcEQxbFJaYm1aUDFZc1FOa19TSVRGT19FRHdtajFiUmhPVXRr?oc=5"
+    },
+    {
+      "title": "美股走勢丨科技股造好 道指升逾100點",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPa3VvUS1RUV9BWGxHV2duc2hzTkdaLVdWNDE1eGNPa3MxRnlkcXViYVdWQXVoeVdzc0ZiSjdFTmV2ajQ3ekgxNmxpM1FrR3lLcjJ0cGdnZFdkaFBaMEtBNVhhY3F6UGdhbzlmQVJBb0toVkloZzFDWWxlcmlDVWlraEV1Vl9FWVdEd2NHcDUyajFDQmZCTjdsVnJJSG9VeWQ1T3B4ckJxR29OazNjcDEyNUtITjJaR1RZc0t3VW9LczMweXdrczM3NzBHbDVsdmY4TEhUaWxnQUxqd0hINVFhTHNFTlR6b0ExUUU5dE9nemNZZ1Z0NEpOdzBfX1R2elptWldGRFllcG00UnNQTmxKVWRVdjVNcDlvVGlCbnlHbEFVdDdyaUtvdVdaUGoxejNTRS1QLWxzb185OUgxR3d4T2J2U3ZqeXk2TU9VOHgxM0ZaY3EtR2RLTlk4SQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUVBBSnJaY3pwTUM0Wk44U1F6UmhNQmt6SzdwWlZYbW05NDUtbEtvYWxCWkNUYS1kbjkzemtCdlBPTTN1VUVTelpvdWFtUjhNWWRZMFZtdUhqcGFvWG5HRDlVRVhBYlp6d3FLR1k5S2RPS3dncWxrREN3Zzh2aFM5YXlBNDgwREk1RWJIaWFGQi1OYXlWSjlXMjVsM1NLVE9qZmh2cWozU3BmYlVBNmFObHRleklxSGtzMGhUMW5BWDJHdTVhR3RXUGhJeDZEQlBWbENuZkFGRDNYX2Jkc3FBSEpFZ2NhNVIxbnh3NGUzZ1p4N05xeHpJdElvOGs5ZEJJcW1DRWRvOFZmam9xOWZheGhlM01WdjhaMnBzYlh5YUxSVFJJX3RKN09B?oc=5"
     },
     {
-      "title": "華爾街押注2027年美股衝擊“五連漲”! AI交易重心或從半導體轉向雲巨頭，真正的風暴將在2028年? 作者智通財經 - Investing.com 香港",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWnVYbnIwOW5nYUlqYjF6T1RCTVdXOUg1eHQySlZlNUZ2dlhtUHYxZllqX1ZWemRsMlJPWFMzZy0wUTZ3U00wbXp3QXdUaWd1cE1JQWdSOF82S0VTQkYtdmp3amJIZFZpZ1FvaGhTUVU?oc=5"
+      "title": "美股繼續造好 三大指數全線高開",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRkV6WWtvTkF1dWFZeVVzMFpjaGVvZXhoaS1malVfQ2RSaGVvLWxCSUt0SlQ5V3JQdVF5Y3ZwanJHdXJGODlhT2RZeG1ic3ZQNlhsN1VSN3g0QXZHdHo4OW9UNHF1MEdoM3R1T3ZJQTR6cW1tckhyV0NGdGJ5WlRPLWcyaXZsLUZUSTd2eHVIdXF0QzY4MlczMzVYbldvbWEwX0UzbDBGVGJudVVPVlludFl2SnFTaXZkdzltY3pBbW9KOHd0WDdtZHhpZjNCa1MzY2VxV1dDczZMaTRhYmNhS2ZQMlFpWHA0aTRadmpWUQ?oc=5"
     }
   ],
   "events": {
