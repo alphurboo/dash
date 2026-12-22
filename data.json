@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:15:33",
+  "updated_at": "2026-12-21 21:59:31",
   "gas": {
     "current_label": "12月21日 (現行油價)",
     "current_price": "148.9",
@@ -10,71 +10,71 @@
   },
   "news_world": [
     {
-      "title": "中東局勢丨伊朗霍峽上空擊落2架美軍無人機",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPeF8zX0RRQUxxZE9vNTIwYjN2bUhBa0VVa0ZfbUMzanY2ejFrS3pjY1N0Rlo4YVh3QkNka1Z1N1Y2WW4waG1mRkdVbnNWN0RrNEpBbHQzU3FLYWtYaGhGYUhhcnQzd3V0RG9SNlhUWE1wMzlORUJ1TDVmUE5mNDJPcWsxWVdOcENXVXpOeGdsTkE1VFFLelFLVTZac2xUQ2tmdGhrSkV5SjFxc3pOSEhYdXNjOHExRG0zUnZFUmxHVFFnbkxid1g4eFpBcUF6R3Zhc1J4NDFyeUdoU3ZESVZ4UzE4ckc4OUVhSk93ajYzMkxxUHY3UGdGeHhLRlh6WEJVb3dReldWVVpkY2RPN1RVUzhWQVlSY09jNnRZa1BmbmNDMU1QcnRrT21pLWg4bDdhb1FSTjVmQl9YQjBySi1FM0FQMDZfRC0tdjRBWkh3?oc=5"
+      "title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iMVNsSmo4ckxWOHdPcGF4ZDMwV0FueFRTNFFXd01yYm1mSzN2UmRDVlZJS1RvWWk3Ynh4TlptbHBrd1ROWXh5M3ZVV2VDdjlQRVNIZUtsV3RrODU5eW5RMXF6U1NlNG_SAWxBVV95cUxPSGx5YUpHd3N2Y3FvTUN2WWZKbDhGUFFqT004X3FLODNpaWJadDlKNVhjSGQ3V3BoSDhWUmdDSWRRQXJSamZzX0ZOM0RzQkc2MTFuWnFIbUZnNk1ocFVOYWE4Y3hjSnBDVzNwUXY?oc=5"
     },
     {
-      "title": "中東局勢丨美據報在伊拉克襲伊朗目標 4死1傷",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNZG1HME9pRHU1SVBrQ3B5OWhxZ3FsY3hmamIyY01NdVdFcGR2bDJzUktac25HNUtLTVhQY1RrVHU4bk5laWRtUjdZVWhhdDcyeU5wbEJkWDE1VXdvV1BObUxDVDZmR3YyQUd6U1RWYmJPM1NQbWlRWHpjZU92a25zemVaYm54dmV1U0hHZldpOFpld1l6a0dlS3RSN1NDQXFrSUV5VDRwYWtVLXNIVGFUQ0hrZExlTkpfY0ljNk1KTFdHVGRyS18tT0FKSVE1S2RlQnVNczhVM1FpdXJJT2c5RlI1TW5FY2x2QkpoTDFaN1AzMGZqcFNzc0hna0V0LXNRZmJ4aG00OHZCZ29pWW1UMHBaQ0p4R2xkTlQ5NnpHY3E3WERtZXQ0R3hCQ2p0WkNTWXQwZ3dwTGVibEZqeThlUmt2WGZyTkF6ZWttVENVQUY?oc=5"
-    },
-    {
-      "title": "紐約集會悼梁杰財 - 20261222 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUmZPUzVUeFo5d0J6MC1VQXlJM1Bwd3JiamxibHUyYldpVlRvMnhIcTA1UWphZUhYRGRFTHNsVzRuRWJtWWFQc0tCd29FQXozZVlCZ3dnbzEzN3lYTHo5djF2MlU3X2s2YWg4WlFFclFqYXppdG1EeS1JeWp2VldLREllcnQzeFdfeFhuOHk5aGRfbi04bnJwMXBldGROR3R6a1B2dDc5NmdDTFpoVFNhVVg4aktpQ2xuZXcyU0Z4MG1VbTh6ZHR5WTBRSjFuenZRMFVLRWx4bjY4ZzBWZ1VsTzBYQng2cWlJRkdTRkF4RQ?oc=5"
-    },
-    {
-      "title": "【Emily】港膺「最具潛力中東旅客目的地」 - 20261222 - 港聞",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOUS03VEIwYUpMZlhUVjZUNkVCSGJmbk80Z1JTbFhXd2s5NU1vT29RVjBRRnFtMkQ3UW11b1Y2eVRYTTJsVTdSVWJHNjhTZFR5aU0xQkpvZ2VwNjVMaVRNc2NxcVZ3eFBLdUxrUFpDLUM5TGM3b1VnTWRMSnNQU0dIMURGdGQyN3BYOS1ZX3d2OVd2Q3ZCNzBWOENTT2hOSWx1UHktaXRiQkx1RTdJYVJfeVJyZDdFYnNPNlQ0Q3lFNnFqSGpvaWlmNWo1YUdOZjNkV3diQ09KRFM5ellQY3BZSnU0UkUxZmI3cUpleWtKOHJVay1kRGgzZkJJVkwwc0h4MTBvQUtyV1pBUHlDRkI1VGFqcWgxSUJuWk1KcGRNa3JUYTNWSDNxX3gtNUhUX0JxS2NGd25wRmN5aFl3UkJZczNXNWt3bElxUndDdzZjalQ4bEtuLXBZMHlrTldDNkhPVkE?oc=5"
-    },
-    {
-      "title": "中東局勢丨埃森科特訪美議程 據報包括磋商伊朗及加沙問題",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOcFpUY2VrS3VQMU55a01RUGNnNl9aMl85OUZzbmVBVG5UUmNjRHFTdHJGR2ZhU01PZklwMGFxN25DMmk4YVF1eVBEdVk2Uks5bmZIeThGYXo1aEFXNU84X1owTVBzWUNsSzh0Z0liOFdzUkdqcjBON21JSG9XajNIZkRISmlZNGFwZXZ1Mk5nTHJzYnpycFJpVUtqak9qRXVneW5RV1Z4dkg1SmZpNTM1dnBEUkNNcHp0UUxTbjZIQy1NMkZna0VodlZyZWFRUGM0OGVtV1BLeDF3OGpxcXl6cURtbHV1THIteVc2S2p5alc5dkxBdzd3VlktYU82M2ZFeTBKN1kwRzdSeVZLSlNoUVdTY2RiMkpyTDM4VXZPQklUY0NzYnFhd0hxSjVCTVpBSXdLMG5hM1hCZUMwU1BOVUFvWTBoOWN2YmUyTUpLNkVTd3VrUVZQSVhrMzdLN1BQZmwyZlpOWG55NF9DYjlpaGJDak1rTFdNVm5JdVNpUm9jdTRzYWpRcWN3amMtem00QkctUHQ2cjMxaTdDeW4wdW5R?oc=5"
-    },
-    {
-      "title": "12月21日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美國商務部準備推出新規禁止中國企業存取美國雲端服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblItcldpMEFRR3FjQWswX3pSdHAwR1lZbU1Zd2MtTUl6WW5vNG9VaWJzRW9Ndm5VTVNmdEs5andfeDFrRjBEVnRCanpEdjE4UEtELU03bkwxVHBGTWx3cjdja0x6UEpXUHlTX3JxMVNjNmZ2SWtwSGhVTXJBTXFQUm00VmYyU1lJak04?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzZkZWY4czFfeVVJUEpZY0c5NFpLMjNWWGJuRFh0ME1PLU1vMVYzQWtCd21XNVNGMVlVcHZtbDVWOUZmLU40MUZkYjM2aWRWaWJ3RmZrWHFkenU0b25fb1V1OHlwUXRQc1lGRzFaYzM2Uk44OTdsenI4WnBwZzk2QW5YUGIyNEVUM0ZN?oc=5"
     },
     {
-      "title": "中東局勢丨伊朗霍峽上空擊落2架美軍無人機",
+      "title": "美國眾議院331票對0票通過收緊晶片出口管制法案 歐盟表示遺憾",
+      "source": "堅料網",
+      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORENvbTd3R1VnWXhvV196YTRYYndldHBBdUNZcHJMS3BmY2Q2UnE3VnozcEl6bXkzMnBkalRHMHJrRGNvZ1draC05OFZ6V0pPdHJwV3dHN1V4OFowYXZVel9LTldsMHh6dW42WEwwdm5KMG9Ta0VrOTk2cHA0MmI0VFY4MzBya3l4OG9tR1JxYzE0ZUZiSlk0bFBwck53YlVWZ1lvbXpaR0JlMEFWdlpOaUNQYWZHNE5pbGZTSmJDbUZhdXBDUDRPZzd0X2RZdlV4Y0JGQzMyTXJXeWx4MjRtdU1FNnByUUFDVkxyaXE3OEIzVGZlVFROdExrODdPc0pucWlMN1FyNTBUdmx0MkR1TDQyT3RDR1ZMR0hGaVlwandfRG1pM0dwZ3lOV2xmOF9CUzBkMGJpQ0owNlA2NTg3STlOQU1wa1pqWHVYX0NpakZDemtHY0tMNWV6RFNETFZYRGdsRm16c2RmTWJVT2djVlUybzRWR1Rrd0lQdFBSZ2kwdWtMOWlIR2FCZjNmbXFVaHdxaUdTZ3AzVmxMbVV0SWZXOHQ4TzJFTVZrZUVFMjFrQ0ZPV01zeGJ4LUNaTURmc01ZcHpZQk56dWVUOW9GMDVBaXM1Z2JoY2FNRmJqTEF1eTM0TWhBRHQyUQ?oc=5"
+    },
+    {
+      "title": "馬斯克和SpaceX開始向美國兒童贈股",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMjFQM1o4Nk93UVdRME5kaF9mUVdnM2F4bms0ckQ3YWdMejE4UTRuVE41R1RVTDBYcXpoc0Qyazd6QU1Cc0xlYkxJektjeFAyTGRDcGVpeVR0a040NUJ3WXB1QnpsMXBKR3czVGRlOEd1SEszS1NDd24xQWdSb2dlZkVlMnRsb0xBbmctVUM1b3JrbDF5aDJkeUFBWHdCTG9EV09YX1lQVHJ3aTY5QmI4cXlseU1wb1gyaHNfVlFNMnk2RDJieVJKaFBLNEpvaEVGdkVVaUFUZXNTWW1fbHdDSG0zMkVZdnFzTUN2MFJZaVZUYkIyeWNISDNlY2NHVTlQQzJnY2MtUTJ1ODJyODVnX1FoODQ3aFo4LXBpTmRCcmJRWmZjTS13dGN3YWhPaWdZbVFPSXd6ZU9vSTB3LURxaW05UFY?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOTE5R3lKeUhwaUpjaWVTYS14Mjg1ZmU3SjBjeVRlelZVek5yd2JRSGc0WllwTzJkMjB2NWVWdE1LZjl3QTU1YVBVcnRJUkFIekhBZVF1QlNHTl9XMWxNN3gta1VpQ0h5bUhZd1NVOHdWZmlDMTF5c1VLVzJoRThMakNJLTN5V1NwVmFVbXhteWdRYVJxZkMxLUpNN2dXZ0R6LW14TFlSWkVPTmpFc3djc04yYUlEMkpYaHJ3dmk2eTUyOFRmMjFvazlkVU8xeGVBRll3T3JJOWdwVGZodElMS0dVTThkOWFKMzVIemdoOFR0SV84eTJBcVZ0VEFTM195TmVBN2J5WnB4eFNabE1RQlVNd1M?oc=5"
+    },
+    {
+      "title": "美國郵政遭網攻 未回應資料有否被盜 (10:33) - 20261222 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPT2ktV3hTaHVZN1ZfZXU2WTRRaE01ajZuRURLWWZya0g5b2M4WlVmcE8wQnN3WnVLVXpGa3d3dlk3cWJuQmZWWEtHWDBMOEZ3d0pUQ28tVFZHNWswd0ljNFo4bV9OSk1POHlqTURLN1BHb0xNcThaN1dDaUtjYjRncWtxdFpHcFlaQWsxUDA2WEJSX20wb1RxNU1hRDhPUzE5Z1lCdDFrUk1XY0Q1OTlGV2poS05vSkgtODdFc25LSklGUWdYLUZfY3g4TkFVR2o3OFR2X2ZjLWlDZ2RXb283Nk9DZFdtaXdtdjR3SjFjb2xNS1MxdGlfQWVNdlFqa0hRZmQ4U0hhV081TWtKOXNLZHlDcDhoZ1N3NllJTzNDOTBQX0xtdFFiSmZjVHliT0ZrckpSNUxTMmQybnE4OFZXV3RidXBibFNKa20tZmZZZUc?oc=5"
+    },
+    {
+      "title": "歐盟EV優待政策審議推遲至明年 日韓車成焦點",
+      "source": "共同網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhNXFOZWtYUTd6S3hSRXdCOG9td3VZaDdJam5fcFlVZ0ZJOWQ4U2pqM3RWNTZGU3VQSVJfaHBJRGVIRzUxWDhPT283M082YnFKQ1NrYUFUM1o?oc=5"
+    },
+    {
+      "title": "格陵蘭總理稱曾制定應急方案 以防遭美國綁架",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQa1JobzJvN0xsLUpfTWQ4eGdsWWFOMlZ2aFBJUXRDN1lTODdUb095UE5FTkNVUmJSUnRmUm1kRW9fZUdMRXJnWmV2QmJiZjgwU0pjd1R0cndyZjV6dHRvdHF0UjNQYnZmb0xXR2k4MF9oRXRndVd6by1fS3NSTHZUU3REUzlYb2w0MFgxRjBDMTJmSENlVGhuUlh4VGV6OHRpVVB0LVk4MHcwZm1zT3lnMDgweWdtc0txNkp6LWpxSUZjWHdjNnBUNXEtOEJxdHlEN0RuUmh5QW1DbVZwOWU5bWZQV2xKZHM3UTZVbHhmNmN0NXJUcHVxaXZWZnBkQmI0ZS1lQ1NxMXNnOUxEMnZVbDBPb3ExVnNQTWFmc1pKX05Db3UzOTRZZkc2OGg2YTl0SllXcEtLOA?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股初段靠穩",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xYkJ5Q1BHYjRjeHo5ejlyNk40RWdGX3Npb0Y4LXBuSEJrMURQNXhPazJYaU5CZHR6Z1IxUUhLLUtfdlNsUTh2UnlYbDR6aUczc0FQakVDT2FCVVpsYkFQQkN1dXhpTWVFTVVVSElqcw?oc=5"
+      "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQWDh3NHhzcU55RnNlRlhIWXVoTDV0ZlU1eng2Z1ZWeUhkSjdsT1VkQmMtLTRPNjBTdVdSRHRsamhaU2phWWxqNVBnRzAyazZobTNQbjVpekxYM0x1T3lyRFJ2ZnQ4SUYxNUpFM0dKdmFqT2MwY1RvUWNiTV9uY1RTN05JTkZncVpqc25manp0SDluWGtveVhNdEFrdVVURXppNkdFN1h4ZWgtVkJrZ1hHMWd0VXd2MEkxNFhId3NiQy1KWlVlYlFObEFmVnRnNDlINlBKVjN3ZndhVUxwY3JQcERWM0FaeXJoMnNDZzlBQVowa0MtU2QtSWN4bVRWSFhvcjNlOUQ1R2NnQmVNb3NFcDh3NTd6dENRNjQ0Z2kwaTZteExwNkI5Nk1MSE1keG50NkduR0xUbTJkQXBJdVY5LXJHQVlFWUdabEtPRGs0UUdQMG9KSkpZTkkzaWd6akdNQVh2VUU5VUxPSnU0cXo0X2RvbHQ1VWJsMGZaYVNPb2VtZlJxZFpxQ2tiXzd4V1pMSzNJY2ZhZ1cyZE0?oc=5"
     },
     {
-      "title": "12月21日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "Evercore ISI：標普500指數到2027年底可望升至7900點美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblItcldpMEFRR3FjQWswX3pSdHAwR1lZbU1Zd2MtTUl6WW5vNG9VaWJzRW9Ndm5VTVNmdEs5andfeDFrRjBEVnRCanpEdjE4UEtELU03bkwxVHBGTWx3cjdja0x6UEpXUHlTX3JxMVNjNmZ2SWtwSGhVTXJBTXFQUm00VmYyU1lJak04?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVd5b3o5b2V6S19BWXplYUhJQk9FdzV6MzdvYjlBSFFmZHpadTNPbExsb3Y5YVJqaTlQWUZkV3ZZSlkxdHFHMzRPN2RTNWxlSFRVX0VSVkJ6NnVEazdhMVNLR3l0dmNSY3U1WnVMeHlraHNfOVhudXM0d0ZuV1QyS2pTaUZuOW9HU0E?oc=5"
     },
     {
-      "title": "張兆聰：科技股走強 嗶哩嗶哩可留意 - 20261222 - 經濟",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPUjRGZzNkcXYtekFEWWxjXzFuYVlkcTJPSU8wdkNJUWpTeFF6SlFuX3NWYnJBLXI2SmNOSkNUUFI1aVlhWjNFX3psWUh6R2stdzlEa0U4MWdNcURBZWd3cHRyUzJGRXhsTVQ5a1VnbG9OQVo2T0cxdzd4ZlM2bFpfSDhGSUtSR2pBUjFRdk5LTW9wT2pmOWROWGE2X0t3Ynk1LW5rVnJpaklKQXQ3Wkg1SEtIemFMZXlINUlmYXVJc0tIbnZ0bHFJRHc5MFBtUWpGRTEwTDVCZUw5akFGY2FLN0FoRWQ5MzZXcFdMQUphdFI0cFFzXzl4TEhEODgyclVFclJNeDVHaHFxVlFodXdSVk1OeXhIbzViM0R0dHVoTzlXdFVSSUxjQlgxUllKdEctQnZLTWJXWDM1Y2poUERmd2lnbXRFdw?oc=5"
+      "title": "美股連升4日 道指高收225點 納指重上25000點",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3RCUndaM3FFaVBRUEJKakFGZ1RfUnNpUVNjRVp3QmROQ3FRODY3eXVWeGpwb3ZPbUpkSXhTV212eXUzeTN4UldGSlRuaFlKZFFUQ1BaZWV4Rl9yX19aQWpzN1daN2dDMWRpOWc2VQ?oc=5"
     },
     {
-      "title": "美股｜道指早段升近200點 納指靠穩",
+      "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化",
       "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTGhPMDRyTDZLc1V0eEtSWnlsRUJrdVZkQU9CNHc5NGhUWEZzUEJpTVoweXBQWTRDNmFVVGpHbXFnU3FmdmRNUDBDMkRsbWZjRlFPWVhrWjVxRjBNTWdNQWpfWjFxZURHSjBUNXctWWswckVwamg0U2NHTDhNQmZxclVySjF2Mkx4UEhZSFhWb0FDbGptWnpMYjB0X1pPY1JkZUdIVjY2RFNmUE5qSnA2NFA3bG1sWWc0YUpfVXhjRzZ0T3dnUkFwbzN0OGJmREJvRFgwYTVXaW5WY19yS0lGMjlpQjNzZjRnOF9oTjBPeVctX1ptcEQxbFJaYm1aUDFZc1FOa19TSVRGT19FRHdtajFiUmhPVXRr?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVFp3YkMxX1ZET1k4Zmh4MmRKNl9KNkRlb3Y2MEdreDJYX2VHZWNwRVRHd2VsM1VrVk8yVjVPWGFYbmRsR05tTVJLSWFFMm1QeWFDSXlxU0w4TzlUdjNfLTdSRDY0UGdLNExKMGpZUUViV2NEcVhrdlMteHVjc01PRGdFREFTYWxkTU5IbDYxV1l3QVVYbUgwM0k5ajFEdFhVZ3Fza3Q4MnpCd1hyaV9mTjlMMmE2dmhublU3d2xodDVBOVkzTXBpQ0txLUx5MktwZHV2WFExZ09fVmdWemlnUjZWZkpSVlgyclFRWk9FTDlXN1UyZmJwaHdhbVM0WnZwWmRxWTNvNDh5TTFjTjVHMkZmVFdpOFN5ZGktX2JORVZKWGdzSFh6WFpDUy15UE94U1NsNTF3NzJrLXdDZXRCaTJzSnBVaFFXcVZJRFJndjZGQm0xaEZOeTUxelhWRVlBZlZ0N25lbmdJczR5TWZmZVZHT1lPdS1YaUhTTFlvSngyazlHYTl2Nld2Z2hrb2xKcHVTbVhJVzJsVUNGcTVPYTMzSFZkblZwQnh3?oc=5"
     },
     {
-      "title": "美股走勢丨科技股造好 道指升逾100點",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUVBBSnJaY3pwTUM0Wk44U1F6UmhNQmt6SzdwWlZYbW05NDUtbEtvYWxCWkNUYS1kbjkzemtCdlBPTTN1VUVTelpvdWFtUjhNWWRZMFZtdUhqcGFvWG5HRDlVRVhBYlp6d3FLR1k5S2RPS3dncWxrREN3Zzh2aFM5YXlBNDgwREk1RWJIaWFGQi1OYXlWSjlXMjVsM1NLVE9qZmh2cWozU3BmYlVBNmFObHRleklxSGtzMGhUMW5BWDJHdTVhR3RXUGhJeDZEQlBWbENuZkFGRDNYX2Jkc3FBSEpFZ2NhNVIxbnh3NGUzZ1p4N05xeHpJdElvOGs5ZEJJcW1DRWRvOFZmam9xOWZheGhlM01WdjhaMnBzYlh5YUxSVFJJX3RKN09B?oc=5"
+      "title": "投資無疆界(22/12/2026) 科技股領軍美股四連升 納指重上25000點",
+      "source": "i-CABLE",
+      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUDZQOXhvTWdBeFAwTGZOVHFfV0tmNmdhVlptRmJVTnc3ZVA5TEFtMGViams3Wi03N1RGd29hVjJfZ2xFWmVMNElpTkdWZUtsWVVJdWVvZWlVcGllNFljWnBTZ3M5cmx5S1N6MkNXZm9MWDRNUk91OTRDTEVXN1NWcjNxbHo3empMWGswWm9Bc0M2Xy1HM0ZCeW9XQ2hjU25md1pXMUd6anA2N1BSMU9QNHNVTHJDRTJSNDZUTUVqbVlERVF5XzFRUmMxN090MkxyLVJHeGw0c2NORlRocGNxYllHMm1xMFRCdmZ3ZnB1S0xxVzdwQ09jYV95cURrLWdCWEtUYV83dUpIc2Q2RjBGU1R2SnJJRVBuQ05SS0M1dHdtZmk2SElhRUxlY3BReEdIV0xCYm9oMzBZU2Q1WnU1WnVvelN6SlF5M1pCLThvb1dNb3VscldIUWhhRnlWdkUyWmdFWndQNWlHTDBYN19vYUdLeWNZczFnM2ppb2tn?oc=5"
     },
     {
-      "title": "美股繼續造好 三大指數全線高開",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRkV6WWtvTkF1dWFZeVVzMFpjaGVvZXhoaS1malVfQ2RSaGVvLWxCSUt0SlQ5V3JQdVF5Y3ZwanJHdXJGODlhT2RZeG1ic3ZQNlhsN1VSN3g0QXZHdHo4OW9UNHF1MEdoM3R1T3ZJQTR6cW1tckhyV0NGdGJ5WlRPLWcyaXZsLUZUSTd2eHVIdXF0QzY4MlczMzVYbldvbWEwX0UzbDBGVGJudVVPVlludFl2SnFTaXZkdzltY3pBbW9KOHd0WDdtZHhpZjNCa1MzY2VxV1dDczZMaTRhYmNhS2ZQMlFpWHA0aTRadmpWUQ?oc=5"
+      "title": "moomoo 美股週二前瞻",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmFpcm9IYnV5NVlVWjVGOVdTTE9tUFlnZjZtNVhGRzhXTzV4YldrSzRuSDN3Zm9BRVphVUxhQ19YbGpuRmYxejFEaGJwdTdlQk9MLXlvZTZ6UWQwRHp2QmlFcVpMb3V4N0VEc2lQTTBxNmRWYkI1aHNCM1AxM2NqalVMcHpBNHUyOU1LcmFOOFNnc0pBMGFITVZPb2FQSWp5blE?oc=5"
     }
   ],
   "events": {
