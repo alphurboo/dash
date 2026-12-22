@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21 21:59:31",
+  "updated_at": "2026-12-22 07:15:44",
   "gas": {
-    "current_label": "12月21日 (現行油價)",
+    "current_label": "12月22日 (現行油價)",
     "current_price": "148.9",
-    "predict_label": "12月22日 (明日預測)",
-    "predict_price": "148.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月23日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
@@ -15,66 +15,66 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iMVNsSmo4ckxWOHdPcGF4ZDMwV0FueFRTNFFXd01yYm1mSzN2UmRDVlZJS1RvWWk3Ynh4TlptbHBrd1ROWXh5M3ZVV2VDdjlQRVNIZUtsV3RrODU5eW5RMXF6U1NlNG_SAWxBVV95cUxPSGx5YUpHd3N2Y3FvTUN2WWZKbDhGUFFqT004X3FLODNpaWJadDlKNVhjSGQ3V3BoSDhWUmdDSWRRQXJSamZzX0ZOM0RzQkc2MTFuWnFIbUZnNk1ocFVOYWE4Y3hjSnBDVzNwUXY?oc=5"
     },
     {
-      "title": "美國商務部準備推出新規禁止中國企業存取美國雲端服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzZkZWY4czFfeVVJUEpZY0c5NFpLMjNWWGJuRFh0ME1PLU1vMVYzQWtCd21XNVNGMVlVcHZtbDVWOUZmLU40MUZkYjM2aWRWaWJ3RmZrWHFkenU0b25fb1V1OHlwUXRQc1lGRzFaYzM2Uk44OTdsenI4WnBwZzk2QW5YUGIyNEVUM0ZN?oc=5"
-    },
-    {
-      "title": "美國眾議院331票對0票通過收緊晶片出口管制法案 歐盟表示遺憾",
-      "source": "堅料網",
-      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORENvbTd3R1VnWXhvV196YTRYYndldHBBdUNZcHJMS3BmY2Q2UnE3VnozcEl6bXkzMnBkalRHMHJrRGNvZ1draC05OFZ6V0pPdHJwV3dHN1V4OFowYXZVel9LTldsMHh6dW42WEwwdm5KMG9Ta0VrOTk2cHA0MmI0VFY4MzBya3l4OG9tR1JxYzE0ZUZiSlk0bFBwck53YlVWZ1lvbXpaR0JlMEFWdlpOaUNQYWZHNE5pbGZTSmJDbUZhdXBDUDRPZzd0X2RZdlV4Y0JGQzMyTXJXeWx4MjRtdU1FNnByUUFDVkxyaXE3OEIzVGZlVFROdExrODdPc0pucWlMN1FyNTBUdmx0MkR1TDQyT3RDR1ZMR0hGaVlwandfRG1pM0dwZ3lOV2xmOF9CUzBkMGJpQ0owNlA2NTg3STlOQU1wa1pqWHVYX0NpakZDemtHY0tMNWV6RFNETFZYRGdsRm16c2RmTWJVT2djVlUybzRWR1Rrd0lQdFBSZ2kwdWtMOWlIR2FCZjNmbXFVaHdxaUdTZ3AzVmxMbVV0SWZXOHQ4TzJFTVZrZUVFMjFrQ0ZPV01zeGJ4LUNaTURmc01ZcHpZQk56dWVUOW9GMDVBaXM1Z2JoY2FNRmJqTEF1eTM0TWhBRHQyUQ?oc=5"
-    },
-    {
-      "title": "馬斯克和SpaceX開始向美國兒童贈股",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOTE5R3lKeUhwaUpjaWVTYS14Mjg1ZmU3SjBjeVRlelZVek5yd2JRSGc0WllwTzJkMjB2NWVWdE1LZjl3QTU1YVBVcnRJUkFIekhBZVF1QlNHTl9XMWxNN3gta1VpQ0h5bUhZd1NVOHdWZmlDMTF5c1VLVzJoRThMakNJLTN5V1NwVmFVbXhteWdRYVJxZkMxLUpNN2dXZ0R6LW14TFlSWkVPTmpFc3djc04yYUlEMkpYaHJ3dmk2eTUyOFRmMjFvazlkVU8xeGVBRll3T3JJOWdwVGZodElMS0dVTThkOWFKMzVIemdoOFR0SV84eTJBcVZ0VEFTM195TmVBN2J5WnB4eFNabE1RQlVNd1M?oc=5"
-    },
-    {
-      "title": "美國郵政遭網攻 未回應資料有否被盜 (10:33) - 20261222 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPT2ktV3hTaHVZN1ZfZXU2WTRRaE01ajZuRURLWWZya0g5b2M4WlVmcE8wQnN3WnVLVXpGa3d3dlk3cWJuQmZWWEtHWDBMOEZ3d0pUQ28tVFZHNWswd0ljNFo4bV9OSk1POHlqTURLN1BHb0xNcThaN1dDaUtjYjRncWtxdFpHcFlaQWsxUDA2WEJSX20wb1RxNU1hRDhPUzE5Z1lCdDFrUk1XY0Q1OTlGV2poS05vSkgtODdFc25LSklGUWdYLUZfY3g4TkFVR2o3OFR2X2ZjLWlDZ2RXb283Nk9DZFdtaXdtdjR3SjFjb2xNS1MxdGlfQWVNdlFqa0hRZmQ4U0hhV081TWtKOXNLZHlDcDhoZ1N3NllJTzNDOTBQX0xtdFFiSmZjVHliT0ZrckpSNUxTMmQybnE4OFZXV3RidXBibFNKa20tZmZZZUc?oc=5"
-    },
-    {
-      "title": "歐盟EV優待政策審議推遲至明年 日韓車成焦點",
+      "title": "美國會通過法案加強半導體出口管制 日企恐受影響",
       "source": "共同網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhNXFOZWtYUTd6S3hSRXdCOG9td3VZaDdJam5fcFlVZ0ZJOWQ4U2pqM3RWNTZGU3VQSVJfaHBJRGVIRzUxWDhPT283M082YnFKQ1NrYUFUM1o?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iYm1SR243UzlULUp0X2dXalFjYzEyWUNBRDQ4VmF2UV92YjZnWE1BenUtUGtiNHN0WW5Fc1pxQnJrWWdFOGRkTVhYS0c5SGhWQllCTlNwNnE?oc=5"
     },
     {
-      "title": "格陵蘭總理稱曾制定應急方案 以防遭美國綁架",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQa1JobzJvN0xsLUpfTWQ4eGdsWWFOMlZ2aFBJUXRDN1lTODdUb095UE5FTkNVUmJSUnRmUm1kRW9fZUdMRXJnWmV2QmJiZjgwU0pjd1R0cndyZjV6dHRvdHF0UjNQYnZmb0xXR2k4MF9oRXRndVd6by1fS3NSTHZUU3REUzlYb2w0MFgxRjBDMTJmSENlVGhuUlh4VGV6OHRpVVB0LVk4MHcwZm1zT3lnMDgweWdtc0txNkp6LWpxSUZjWHdjNnBUNXEtOEJxdHlEN0RuUmh5QW1DbVZwOWU5bWZQV2xKZHM3UTZVbHhmNmN0NXJUcHVxaXZWZnBkQmI0ZS1lQ1NxMXNnOUxEMnZVbDBPb3ExVnNQTWFmc1pKX05Db3UzOTRZZkc2OGg2YTl0SllXcEtLOA?oc=5"
+      "title": "法國報紙摘要 - 國會不再容忍白宮與北京談判以芯片為籌碼，替對華“鷹派”注入新動力",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPelBNVE8xM0FZUGdvT2ozQWZCY0dlZWl3T29teG9xVGhGNm5jOTRiRzNWRFlTenk3dUhlVUR2QjB6cG9ndnFuTGpzSFRrS0o1SkMzNEwtOV8wYnV1VWNTVE1zLTdjdDVad3FKNk9aTUpBN1lKdUVUZV9PM1psRi1ZNnp1YXN1Vll5OXVUUnczajNJYl9LZDMtbzhrOE9FdHplZlQ0dXU2LWR0WjFBOHZyQTB6dWQ2aThpVEdUbFBDUmtsM25qWUQ5NUNpaUswRmROc3FISWdzLXFyOVROcGxBUkVvWENPa2lQMDY5Y013MGQ1dW9OVEZsVUlNT1cwanJSR0VzUUpuOWVHMm05NVVscjVLWXhaZXlaRGRWV21qNTZyV3lIU1ZSYmtlQkZBdGwwbnp1OFdWYVV1MEd2WUVRNmhEd1lwZ254dWpJRmZYa0xYc1hhb1ZmV0hiVkhfUjIzN3ZlNDM0TE56OXc5dHg5WVRuNXV4NG1tNGFaVzRscnJQektiNUJfcVZkSkdTZVplTmM1aWlHaEZBRGdSWjFNQ1RHdUpwWWw1SHNsbTdHMThxN1hQeWFVSlJZMzlQTEM3YnJvb2tXSlNOTjZOWXdwVnp1RXA5WFJnSkVYMmktd2RpV3FjZzNUNTVhbU9jVk9JdjBQN0dUQTFSb1JlSEJqaTlGSlhjOWY2SlBEeVRVZlJadkFMUXVDbFd3TXExb2JIQUNjTkNTeFdSRU0?oc=5"
+    },
+    {
+      "title": "BMW儀表板或無法顯示車速油量 召回美國逾10萬輛車 (18:23) - 20261222 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPUTNnNm1JeTZDQXFDTVhUNnZuM2NoZm5vSklZb0p0dWIzSW1FRWxJblFENDluTk9zYm1hdlVxQ3FOcXdQZkd3bW5hZFVqUUpXVWNRVFhkNE5idHRrcEpxbUNfREVNRzk4c04wdkw0d1Y0M01hTThvMzdfLWtpQnUwX3RuVDlqZ0dCUXV2Zm5lSUE1UnlQMDFLa09lckhZMnBKTmtmVGJxRVRFcDJmWHdPU3FpX2YxTEpOb0lPMEMxVkhWdFdRWGlLMjdKazU2M2N1MVJIMHhyUzVUdndvUV9RSDhIUGpWUGV6dGtFVVJmNkt3T1lNeGpzaV8teEppQm9ucGNnazY4ZkxwUDNpb0Y4WjRNX2NjczVhT1lud2p0TGdSaEliR2ZCdTUyV21zeU5KYVA5cEV6R1pWcl9ELVlYd1VwN2J4UFQ1NUlHZ1hVanQyQy1uM1hKMXd6MjVMSEtlUHFyalcyYWNlSUZ6N0pUdlZTeVZETTB2U0VOMkUyUmVFekdVUmtJ?oc=5"
+    },
+    {
+      "title": "國航與美國西南航空啟動聯運合作美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnhsSG55RkRmdGFNSE9vM0RReDI2TkVRTlIzVk1BOEh1TkViSzhNQUNxTUxBNG1uYVZKdm40TXRmOUtWT1J1SzNLWmkxR0xidlo2QlFRVUJYaWtuUlB2Q0dmUGhocTIxWDBBWkZWaUIxSW1KWnRXZG1qOTZDUjlxSmtERmt2TkhXa0E?oc=5"
+    },
+    {
+      "title": "特朗普首次會見以色列新總理 中東議題成焦點",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPOFE1WlppaG55em5SZnU0QlpPamhLYlBCOHVfTzNwdk9TZXZzUjJ4Tk5ZUXhBVm9HRlVsT1JseV94eDhDM1VRaGJLZU5qaF9hNVJQSW9wa2ZIXzBIVTVPQUZ1M01jMS15ZTF6UFR3MFdoeUxZUl9QVUg2S3NwWVB2UmU3VlRsRDZHMEZpZmFsa1pOSDNQZXJpR29Yb3EzMUNydHV4RDJGRGRtbkN3amt6Mzc1T1h0Zk42azdqY29ObXI0czBWQzBxZTB6cnJBSEhfYVE3a0k5dXBXQTFBVkpwbl9XTEcwWkk5OG5Yb0YzbjJkSHhFR3JrbzNZdjdwU2dRSENsOU1JMDgxX1AyeVFjNkpvak11R3pWZWNlVnhoaGFTSXFvVkR4OGJ6eTlhajlFRE9jWlVoRGxXZjhtNkxsT1ZNbEs4VXQ1NDNjX3g2czU?oc=5"
+    },
+    {
+      "title": "歐盟就中國乳製品關稅向WTO提起申訴",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQeEY3N1daQ0l3emFFYi1pRXI5WWswWGVEWG1OTThXUzFpM3BRTWR6S2tubXlqQU1CRnBFRHQ5Q0NkdGRlY1VFV2ZPZWJfZ3lodXJhOXo2blR3enAtd1Zrd1YzQzFjaTlKU0ZhQzg3MWRXQlMydzktR1M1Q01ORE1CaXhSb2hCREdmZ0ptSEFhUjQxaWRKbWkyVmFhZmRmQ2Y3bjZUSnVvQzBOZUdIZmU1Q214djdHV29rcXV6dFUwaUY0UERHMlIwenpUU1FneTZ2c0NJbnNFQ0hKZ1BHamhlMURSV2lKbnBUOHVtcUxSZjFCQ3liaFBfVWlkdzJyNzBnc0NKWjFTaTQ4a0J6NVc0ZXRvMGZpTVk?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQWDh3NHhzcU55RnNlRlhIWXVoTDV0ZlU1eng2Z1ZWeUhkSjdsT1VkQmMtLTRPNjBTdVdSRHRsamhaU2phWWxqNVBnRzAyazZobTNQbjVpekxYM0x1T3lyRFJ2ZnQ4SUYxNUpFM0dKdmFqT2MwY1RvUWNiTV9uY1RTN05JTkZncVpqc25manp0SDluWGtveVhNdEFrdVVURXppNkdFN1h4ZWgtVkJrZ1hHMWd0VXd2MEkxNFhId3NiQy1KWlVlYlFObEFmVnRnNDlINlBKVjN3ZndhVUxwY3JQcERWM0FaeXJoMnNDZzlBQVowa0MtU2QtSWN4bVRWSFhvcjNlOUQ1R2NnQmVNb3NFcDh3NTd6dENRNjQ0Z2kwaTZteExwNkI5Nk1MSE1keG50NkduR0xUbTJkQXBJdVY5LXJHQVlFWUdabEtPRGs0UUdQMG9KSkpZTkkzaWd6akdNQVh2VUU5VUxPSnU0cXo0X2RvbHQ1VWJsMGZaYVNPb2VtZlJxZFpxQ2tiXzd4V1pMSzNJY2ZhZ1cyZE0?oc=5"
+      "title": "美股前瞻 | 三大股指期貨漲跌不一 科技股盤前普跌 布油逼近90美元",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORU5NaV9wbFh3RXpSZGNDRjUzSXJKOTFITk4zRjNiVlE5QlFMVmpMWUQ0MURuMVVOYU9MZWY0bk93TmF1NGpZdVFCbzBZRUI1RkppRVB3NHhKOXJzZ214LVhmWWxRZ2VtVS13UV93OWNla2x5Zy0za0Mzb2NaZXZuWkhSTDUtTXNQR04xUA?oc=5"
     },
     {
-      "title": "Evercore ISI：標普500指數到2027年底可望升至7900點美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVd5b3o5b2V6S19BWXplYUhJQk9FdzV6MzdvYjlBSFFmZHpadTNPbExsb3Y5YVJqaTlQWUZkV3ZZSlkxdHFHMzRPN2RTNWxlSFRVX0VSVkJ6NnVEazdhMVNLR3l0dmNSY3U1WnVMeHlraHNfOVhudXM0d0ZuV1QyS2pTaUZuOW9HU0E?oc=5"
-    },
-    {
-      "title": "美股連升4日 道指高收225點 納指重上25000點",
+      "title": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊",
       "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3RCUndaM3FFaVBRUEJKakFGZ1RfUnNpUVNjRVp3QmROQ3FRODY3eXVWeGpwb3ZPbUpkSXhTV212eXUzeTN4UldGSlRuaFlKZFFUQ1BaZWV4Rl9yX19aQWpzN1daN2dDMWRpOWc2VQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
     },
     {
-      "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化",
+      "title": "2027美股七雄洗牌！外媒點名買進4檔 蘋果微軟評級降為「持有」",
       "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVFp3YkMxX1ZET1k4Zmh4MmRKNl9KNkRlb3Y2MEdreDJYX2VHZWNwRVRHd2VsM1VrVk8yVjVPWGFYbmRsR05tTVJLSWFFMm1QeWFDSXlxU0w4TzlUdjNfLTdSRDY0UGdLNExKMGpZUUViV2NEcVhrdlMteHVjc01PRGdFREFTYWxkTU5IbDYxV1l3QVVYbUgwM0k5ajFEdFhVZ3Fza3Q4MnpCd1hyaV9mTjlMMmE2dmhublU3d2xodDVBOVkzTXBpQ0txLUx5MktwZHV2WFExZ09fVmdWemlnUjZWZkpSVlgyclFRWk9FTDlXN1UyZmJwaHdhbVM0WnZwWmRxWTNvNDh5TTFjTjVHMkZmVFdpOFN5ZGktX2JORVZKWGdzSFh6WFpDUy15UE94U1NsNTF3NzJrLXdDZXRCaTJzSnBVaFFXcVZJRFJndjZGQm0xaEZOeTUxelhWRVlBZlZ0N25lbmdJczR5TWZmZVZHT1lPdS1YaUhTTFlvSngyazlHYTl2Nld2Z2hrb2xKcHVTbVhJVzJsVUNGcTVPYTMzSFZkblZwQnh3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxQY2VzRk43OTZ0amd4LXBkRzdEZVBEVFBqcG50R3prLUVRSkc4Z3BJMWtSRFBfdHBWb2pJRV9nNnh0YmkyTXVUNGpkelVEdHBmUmdFbTl3TFdmS0ZLZFBhSTExcGRkald5SXZRSTk2c29pVW1XUW5SWFp2MVhjZ0c3NUp2OHBsX2haQUl3cWp2ektBakdwT2UzS3dxSFNZcFVfVzd3MHE1NWFvUUZ4NDl3bUduNnRaNUFkVjRwSm1ROTNHMlFnTHZmSXRvZVhVcGFZQUZPejgxSUNONjdwZTc4Y0RQTl9BT1VsbG9GWjZwMDRheExGam9tLWxnaWQtbktDMjRxbEJrNW50QnlWekFvQnJVZ2VGc2N6Sno0YVRETlVncjA0QS1od2xEMzRZNVNjTDluelhwZGVHS0pUOFlVcE9ybERRREJYcHZzdXFEUzVFTlF4UEhoVXBJdkMwcF8wNlNpNXhuTUYzUndUbGhYcFVjZDZ3RjFuNGk0LU40SE81WnZfajVVOFFPUnJrSDFXVjdKeg?oc=5"
     },
     {
-      "title": "投資無疆界(22/12/2026) 科技股領軍美股四連升 納指重上25000點",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUDZQOXhvTWdBeFAwTGZOVHFfV0tmNmdhVlptRmJVTnc3ZVA5TEFtMGViams3Wi03N1RGd29hVjJfZ2xFWmVMNElpTkdWZUtsWVVJdWVvZWlVcGllNFljWnBTZ3M5cmx5S1N6MkNXZm9MWDRNUk91OTRDTEVXN1NWcjNxbHo3empMWGswWm9Bc0M2Xy1HM0ZCeW9XQ2hjU25md1pXMUd6anA2N1BSMU9QNHNVTHJDRTJSNDZUTUVqbVlERVF5XzFRUmMxN090MkxyLVJHeGw0c2NORlRocGNxYllHMm1xMFRCdmZ3ZnB1S0xxVzdwQ09jYV95cURrLWdCWEtUYV83dUpIc2Q2RjBGU1R2SnJJRVBuQ05SS0M1dHdtZmk2SElhRUxlY3BReEdIV0xCYm9oMzBZU2Q1WnU1WnVvelN6SlF5M1pCLThvb1dNb3VscldIUWhhRnlWdkUyWmdFWndQNWlHTDBYN19vYUdLeWNZczFnM2ppb2tn?oc=5"
+      "title": "華爾街看好明年買美債比炒美股更划算報酬率上看8.5%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEd0SVBjbVZ6NFczcGdSM0p6aWczcFI5VDI1alNVSVJwZ2RYb1ZZbzZXT3hsYk5VaVJMdExMaWtxREh3VVZPWGYycTEwZ1NjYUVqc0dnWDFFREFFWGpoZGRZU2QyTDVCMjVkSXBkSHNTRmJjbGJBSTRMZmdRbEQyOVk4aWdOOG5Y?oc=5"
     },
     {
-      "title": "moomoo 美股週二前瞻",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmFpcm9IYnV5NVlVWjVGOVdTTE9tUFlnZjZtNVhGRzhXTzV4YldrSzRuSDN3Zm9BRVphVUxhQ19YbGpuRmYxejFEaGJwdTdlQk9MLXlvZTZ6UWQwRHp2QmlFcVpMb3V4N0VEc2lQTTBxNmRWYkI1aHNCM1AxM2NqalVMcHpBNHUyOU1LcmFOOFNnc0pBMGFITVZPb2FQSWp5blE?oc=5"
+      "title": "美國聖誕樹賣不動？民眾縮減節慶支出 向華爾街發出消費疲弱警訊",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOODRkRXhvNEJRQ0JsNkdHb1JzQVJMQUtrUjJseG9wbEJ5c2Y0NDU4dTQ2VkdvdnlNdWU4ckNCazFxZ0p0akhYSlMwcU5RVHQzMEtjVmUwSU14Q0lqUWRCbGNQNXB3WllJeTdnZTlGVDBqNnM5Ul9Id2F0TS0ybUlRNGxMb3I5akVhWG1raVJXVHRPNDB0RENmYmpuQkMzaS1hOVcwOFNsTEk5RkRvd2w3dEc5U3ZtWkttQUJwcWc1XzJIeEVLY0pYRE1pZURsS1hwMDYyOWE3YVMxSVpZc1ltcHdoZWlrUVNiYmFNbmdSQWFZamhCNHpEX2dybEpqdmVxVXlXQXRTQ3V3Rm53aHd0UEdwTVhBSUJaSkFOS1dMdlZBNEVORHBUUDk2bzVYanJUajNLR2xHUFVzWkhKb1phRnk3dWs1Rm43RzFfSml0U3k3SGN0WHl5LWhhVXVERFpjdDJLdDdOU2d5b1ZLY1JKWjNCTmxOMG1tSk1maVF4eHZUSnlSSlFPazdWcmR3TGlqNmZkRjRPeDdQblNCX2ZFYmhSZUVrdE1pU2Y0Z3I0MFgxS2N3OEZxaHJSanhJMl85LUV4cFV1TTY?oc=5"
+    },
+    {
+      "title": "國航與美國西南航空啟動聯運合作美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnhsSG55RkRmdGFNSE9vM0RReDI2TkVRTlIzVk1BOEh1TkViSzhNQUNxTUxBNG1uYVZKdm40TXRmOUtWT1J1SzNLWmkxR0xidlo2QlFRVUJYaWtuUlB2Q0dmUGhocTIxWDBBWkZWaUIxSW1KWnRXZG1qOTZDUjlxSmtERmt2TkhXa0E?oc=5"
     }
   ],
   "events": {
