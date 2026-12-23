@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-22 20:56:39",
+  "updated_at": "2026-12-23 07:15:29",
   "gas": {
-    "current_label": "12月22日 (現行油價)",
+    "current_label": "12月23日 (現行油價)",
     "current_price": "148.9",
-    "predict_label": "12月23日 (明日預測)",
-    "predict_price": "148.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月24日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "八分鐘國際新聞重點｜伊朗稱美國襲伊拉克境內汽車／美烏總統商俄烏暫時停火",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxORktJeGJ6dlNWdzVPWHF3UzBBRHVNMEY1REtPZngxOHJMYlEyNVh1eGFub3lZa29sQU1nX3gzOWVxNHZjYWdxQldUQWVJNEhoakFTUGh4LWlUNnpFdUt2MThmZlZ3V3YyN29OUko4Z2NnajhYbG9QdTI1R1JLaEcxZXZIX2ZxaXZUcUFQSlJHTnhLRGNUV3pVNl93V2hEWDA5YjZXLVRQN3loTlBxZ25uZlppa3BYQUlBSUdCVDh5c19YX0ZwUGt0NnFfOElxZzY0b3BLLWpKQV9YUDhyazc5SjBITklMNXFtbVR6Nm51QnVySVo0VFhTZnJnXzNPMkl4Y1BXM0RmYUhpVDVVUFNJNUtncktGX1dKcjlWOXJWRUNsRVdpODlUYkVvWHk2UGxpdkRvQTBnMmRnbHhjbUJ5N1AtRDZ2YjA0Vm1GRTluZnMxdHRXYlJFSFNzWmJwNjFBT3BleUIxc1pMWksyMWxPSjdhcWlEVEtBVVJLNFBHeTI1TE94dl9tckNRUWR1eGhxTzRESmpCSk1BZW1mNVI2Vjhlc0Qwd3BTWExkMmcwdGtXOEZuOWliVEhZWjNSLTF1ZktIVUJSaUE1UHkwbF9hQlNocw?oc=5"
+      "title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iMVNsSmo4ckxWOHdPcGF4ZDMwV0FueFRTNFFXd01yYm1mSzN2UmRDVlZJS1RvWWk3Ynh4TlptbHBrd1ROWXh5M3ZVV2VDdjlQRVNIZUtsV3RrODU5eW5RMXF6U1NlNG_SAWxBVV95cUxPSGx5YUpHd3N2Y3FvTUN2WWZKbDhGUFFqT004X3FLODNpaWJadDlKNVhjSGQ3V3BoSDhWUmdDSWRRQXJSamZzX0ZOM0RzQkc2MTFuWnFIbUZnNk1ocFVOYWE4Y3hjSnBDVzNwUXY?oc=5"
     },
     {
-      "title": "美通過晶片出口管制法案歐盟稱已準備採取必要措施維護權益美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFV1dzdmNkVfME5OWGFadWYxYkFLNjgzX2IzSFYyU1VsQTdpaklObkliTV9TZzhGOW9KOHAyM1ZoVFdlUGloN2hCeF8zbW1mcUFTYnVtaHVyYWN0OGkwMzdtTzRNTXRmQkc0Xy1BNTZTTmI4X2c3aGtQalphZ0h6LWZlRW9kQUdRRXhQZVBn?oc=5"
+      "title": "特朗普稱美很快能生產全球50%芯片 台民眾怒斥當局“賣台”",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qcEV2bE54SDM5QVVjS3VoZlhpbEMzWFU2QllyaXZydjI1YzBEVmd4NXVRdUtYZXNSdmk0NDJUcm5Hd2FGc0tBWW9iT20xdUU1UTVtLXMwM2NpdktzQTNsQWdjV083RUpXNmdwVmtVYw?oc=5"
     },
     {
-      "title": "特朗普：AI晶片法案或損美國晶片行業有可能重創相關股票財經新聞Financial News",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEd2bVNuY3VNM0VVblhFR1dxY3JWb01hOWNsbnJ1bHlPSUhZVDFOR1Y0QXZMU2NVeTlvWFduQzVCN2t2WFcwenVvYlpqTUtxcTlIcWRyeTcwdFp2RHV0T1Y5RnAtaUdNMTJRWk5CYlJIdEl5bGp1TUJEWUtKaU5HMmwzOC03Zw?oc=5"
+      "title": "中國外長王毅與歐盟外交與安全政策高級代表卡拉斯通話，雙方討論中歐關係、黑海局勢及烏克蘭危機。",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWGxDeFJseWpyLTlhdFFuRi1vSGJmSG53Q2hRLWhwT2pNYmpuanVZaDZKMnNHQWxGcVpMblpoNjl5M0JTNnRDMkY5R3p0eGlMVDdCbEhvV3lkdmIxbjAtbGRhbEpVM1JzOTlmdnhNWW1nZnRGUnFZX2t3NXZLM2xFSHRmcjJrQWktX2pKMHp2cjRfN3NJbTlvSWJBY04xaHd0QWtpTk80QXVqWk8xVTZKNWdRdmoyejRicTVTNkhscS1QcE9KT3lCREdCS1o4RldGaTBtclhtbFlqdE8yZUdQOTFXSlpKRWRmNzVictIB7AFBVV95cUxQVHFPQy1WVlVGY0xGUERXa05WQmVJaV9Xc1RpTXI4RGRQOHFCelBjcVVad0ZQdHZNeE9MMjM3YWRyVkdRVXV1RHJ0MmRPOWtyXzl1SFB3MEFmVDl2THd2ZEVfYzV2MkZsaTVuQ0Y1NkZZSlkzYkFUQVB1N3RsYnNkZW5tOHZFdmg3NGZmT1R2ZXhUeG9uLXFjbDh3NzNWVFAzS2piREkxdzBWLXdickZna3luRVNYSzd2OWpmeVNhaW4zS3loSVNmb0UzTEh1ZVdSTlBNejZtUW16S0ladm5jZjlOcVZ5YXA5Nk9xdA?oc=5"
     },
     {
-      "title": "伊朗局勢｜德黑蘭指美國襲擊伊拉克境內汽車釀4死 有官員聲稱將報復",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQTm52eG43VHhrRHVkYjNxNG9NaHpTTmRMdndkM0Z0ekljZllBUHFYU3NGWDZKNGpELU9VVHVYNDhyOEJuTUtidllGVDZXRk9qbU5DSmJZeEZSTkdIT051RUpxRHV3aGh3clN6dnpUSVZHNTNMNEhSMmk4WDdaWXFnX2tIdmVpYUVpTWdEaEdMR0pRcWZGODBwZk9hWmFPRlBGUVJOaTdQTWhKVjEwNGNYanFOZnJCdjUwRVJCQmlrSHI0ODk2bUhXZXF3T0M1SmxuYTl2ZW5LOW1jN2wzSDFza0ZlWXJ6OGI5Slc0LUlmZjhDbFNEWnZGdnlHUXllQzgwMk9qTERaY3IyVTlEbUg3SExWd1k3dDBvWXpyd09wZHdZWjFfUWl3ck11bDJfTklZQjlvZzFJeVd0N1M1dTdqTFV2SVJBQ1d3ZXNsSUhzbjNzdXBhSENuN3BtRFdUX2RVUlhnTlRPcVdlbkk5N0lhclRVYmdnUUxpNl9tY1ltT0Q3OVlBSWpTRjZYaU9TMjF1Q25UVUZLM09OTTRJSVlLV0xUUnI?oc=5"
+      "title": "美國AI資料中心加速轉向加拿大！Meta微軟搶進 多倫多卻祭禁令、蜜月期恐不保",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOcE41bmdXTDREOVZOeGNFekFGMHUwUkpxTGNrb1lTS3h6c0pvNVBqc19tOHhMakt1ejA1NFdlbWZQOUlaY3BQajBZQlZDZ1VTODRKQnZLSmRONG5samdYMjNrYnZUNmc1MmtGcXVCcncyT3g0dGEwRDdERk9DeXRZdDBuRDJhQVZ5aFpIYlFXUXNBWjc3MTQteEhXdlRsT0t6Z3ZFZk9FdUw2VGJ6UXNWQ21ldkhxRndzUDA2Y0dEZkdUazc0NXBwMmFTbGZDMTFoMmktdHFTc0l3YjhoUWJmbS1wR2gzRkJXMmIyVWVPejdlNjNhRDJ3SWw0X3dEUW1jMUd5R2c2aFk2MzJOVHJkbmI5YUItOUwyRGV2UlNDMjgwRFdCMGtuZ2tLaE52YWM3Wm5Mck5TSGRJSmFvbzBoVHFUSHF3ZzRWLVpXTnh2cGVOamRacDNLTXNsdGNmVll6UzhwREJaUXVBWWpfUm1uajhtZFRvSndFckticVJ2SVN2M24yMXhSNkJ6dU05VS0tVHpxNVhGN21Yc05JLURhUmJ4akdzZllnQUtuUEx3cG02TTBXR1RLSHk0X2tlLWhvTldQZ2hsZkNWYWNVa3lVTHBn?oc=5"
     },
     {
-      "title": "富途美國清算子公司支付1,000萬美元就未能識別可疑交指控達成和解財經新聞Financial News",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmNqTzIwSWc5dmhSU2plbUFCWGZlVFhfb21OMExHRnZibEhsMklGWjJlWGVnM0lJZHZWTHpyYnJRcXJPSkRQSnRqb3dSMlhVc2d4RGJIYTFWcXBzdXV2X1E3enFqbDVoc2ZnQ0QzUlNLcHdvNEtHbHRwRkhwRzVmcDBzZF94dw?oc=5"
-    },
-    {
-      "title": "美國加州數千名護士不滿醫療集團使用AI發起罷工 指科技難取代醫患互動",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNeDdteDBzdy1QTHF2cnJkb0JPeGVDRkU4RnFFZ3FrZnRZc21Ldzg1YzR3UXN5allXWUE4NXd2cFpsTXhFN3FGT2pFOGFhTERXSzRHWXJfVjFkeG5wdkVsbnRLal9pUUJZMWoxQ01reWJfY3N3QzlQdlNBNk5WZFpYTnRWU0tGVzNMXzgyREZPYXBwTkNmcU1TVUlWR1U4YjRuVmZLcDd1T3lRbXRGRDBOS0xnNWNGU2VjUFpSeVEtVzhJQXJMV3pJSlptTmxwazdnN3loNzl5Z0xkZnZlN3Q3b0wtQ2M4OERxLWZ6MENJWGVodlVqbU5ZaGdqMVlFOTc3X1h4RXB1UjF3eWNTNUsxSXN5Tk55UFh4cVJRcEo0UE8yVmd4TElSems1LVVVSG13M0gzbklnNDkwMmdySmpJSlY5X0kwRzgycnFTZkQxTWdQUTlWcXkybWpZTktCa0NoblZCbTZIcEtjQ2xBSlZhbDZ1NlpwSEIyRUtZSDBaeWZsOThnd0RZMkE4eldCX1lKdGFLdjVPcEZNNGhVVWxnZVlMY0dpampScHNPMWhsajQzcWo1TXkxVnJWOFlWdw?oc=5"
-    },
-    {
-      "title": "美國總統唐納德·特朗普對限制晶片出口的法案表示擔憂",
+      "title": "美元指數在美國PCE 通脹數據公布前收復失地",
       "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSV9WQjU1UTBLOWtlWXl5QlZMd20ydVI3OEhsZTlqZ2pPSko3ME01TUo2TXEzZnh2dlh5NXlnaEkweFlJbWo0NGtYUnNJZm02a0dZTTlQN0dIOXI4MDJTalBPb3BQb1lGLTJRbU1zYWoyejY1ano2S25wRW5vWWI1WjZiVGVYbkszTEM1VFNpMGdySlI0Q29aZWtnNk9Yd3RFMVJRaWJjTU5LcGUtRkNqRENpZkVSU3FOYncxcllYR1hncVdpUWEweEUyZmxNdmt4emw1ag?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVBxd21CVUxlRGIxQm9jRmpqTGY1cms5ZWQ4djNSMFlJMTZ1aXBsanFnLWtPUXVRdWNtakhMRG1TZWFMcXpPNlJWaXI1a1l1eDZOSmlqU3p5UGMxaDNrY3RRbncyQTZka1ZDR0FGdjdRcXNfbjlGQW9HOWtnb051MHRQV1g3WHRQMFE3cVE1V3laVTJSd09OWXRnbndVRmNCczM0QUlKMkFUY1V3c0E5aTl6WDNTMVhTNVE?oc=5"
+    },
+    {
+      "title": "世界觀｜美國對古巴複製「委內瑞拉劇本」？",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcmVhSUREeVdrTDd6V0FwRjVhZGRmaHRDX3NteVpOS09SRUZ5eXNoXy1zSktNVmw4anVwLXdxSWlRUW1ENXFGOXJxRjZnbzVnVUR0cmJaS21wQlgzTHczY2E5ZjlIcmhiTWh0QjEtYlAxckgtR3BvRHhiZXJUVlFpbWFDV0p6NU1qRFF6Zkk4Tl9TYUd3V2U2bFJITEtSTFM1eWxPc2VHSjBCZURabG1CaFRiVWdnZkdyMy1jczVtMFZvSWR3NE1zRFlfU2dTVnAzZGwtRHFzZDM2VXVrZTliN1hMa3ByU3RHaWR4Tm1sUlE0LTljWE5ocmNFRnQ0aWdpWXNsOUQtdw?oc=5"
+    },
+    {
+      "title": "美股前瞻 | 三大股指期貨漲跌不一 國際油價跌超3% 美國11月PCE今晚來襲",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDJseWxURHdDZHVtOGprZVhXa1N1UHZsVmh4TWQyV2x2cDB1akkzaWJ1SzFBSEJsd0owX0o3ZGNNVHpqOHNvWEIzSTd6ejY4WFRKd2pmRWdjLTVkY01xVjRVWHdBWDQ0aVBnSVFZMk1EQ3M1bHJCcWJiRlc3cC1zYzYtWVNuaHNJM0Yzag?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQX3VIMnFBRU4zZlMxNFl6T0liZnY0dnhsMGVUdDVESFYxN0xfcmFpaGJMSWZxeEJKZDBjaG1PVGRKbTJPU3dXd0JyWnhsRDh2cWMxN0s2QTZ0VUU0ZzhIZTVZZUk5OVpjRmpLbzRNaW1ZWkNNd2w2LV9OdUdHOF9QOHNJMUtwU215ak1qOXAySzFOYlZ6Z09qVUhSWXVHenZaSVJUZ2FTd0xRb2pTdnZaR1JJcXE1RHJjN1JWckp5MGF2WjcxMUFVcFF4TFVXTjY1bEJ1SmEweDJqZzFpLVhfeVFyTGdVekxhUU1aaWFaM3ZQZUl1b0lBM096TUx6U1lQY1E1QTlNNE5GVkltWk1IRUdSZTFETkp3aU93R1BpZFp4TDFRR0JMa1ZnWlM5LW40VFlqZERkTWJSeEdTSHZnX0dhNHVSMXZpZnEyalFmc280UEVnQmxuVg?oc=5"
-    },
-    {
-      "title": "“華爾街神算子”Tom Lee呼籲：別等市場穩定再進場，標普500未來六個月有望再漲15%",
+      "title": "美聯儲最青睞通脹指標今晚出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjJ4SGM4MVMwN29COUZRUTVMcFBZZ0NsTVZyZC12TGpfc2kwajh4NUFaZlQ1YjgxSnpCU1lWNmcyNlV2ck9tSER2d1J3dXlJb3puNDFpNDc4cy1SeDRDeGUxVlhBbS11M1ZMVmZEdkZHdmhyTElac195VFlPQlJwM1FWV2Q0ZzZIeEE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYl9KUDF3R2kyMmQ5NHZpcF9rVXZ1SU5zamhlNDlVVWt2YUNBamRDY2syTldUSC0wMEk2Q3VyMUtBX2l3bk9tVzJPWjRYcHE5UC14bDZQa0pnMzV5aFpkQlI1RTUyM1VoeTVQRmNRdnZ4SmxRei1Ja0FaYmRrX0VnNkFxZ0JKRXhwRkE?oc=5"
     },
     {
-      "title": "美股下跌，AI與戰爭擔憂再起",
-      "source": "华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON1dMMFlNSEExNWJJRE9fd1VFZEdoUG9EM2wxX1pjY3ZGZUtWbWFaR2F4dUY1R3JXS1pMWGFoRFdDNDBjYnlxTmJOMDVFdkg1YjNQRmpnSnA0TTVpeHZITFdMcmZzeDBtOU5LMGZGVXRoeTZ0Rlg1S1ZTc2pUbXdCX0d6cFNMZmpfYmdlTTVnTllOYlFTNERYZ1YyQnRTbGdsQmdGenhFU19VZzhsV25EQVRXaTRQd19mbndiWGtTUHJ4MWM1SjJXQzVhRDl3WjRBVUlzT05R?oc=5"
+      "title": "通脹數據來襲，標普500指數交易員聚焦7,300點支撐位與7,210點「最大痛苦」價位 | 期權市場統計",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUpMVzBIeE1FQ1NrVzcxVnBjTzcxTVZpc3BxNExOWjNacmo1VjhvY01sc2xKbTlkYzdGZlFPVTBlaFYtbi15VlZlOERzdmZXSzRHcWlZQzBiR250S0R4NG5WYi1xOGhnZ1ZOQkhIVEd1VEFFdGZOYUppUWp6Z3RLMURISFd2SVN6QkpyZlVzOEM0WVJreEZ0ak5aZUNUMW9PMmdKYThjVGtDZHNY?oc=5"
     },
     {
-      "title": "強勢反彈丨精選美股ETF 迎接反彈浪|香港經濟日報",
-      "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdjJoNXpqSHJ6T2s4ZWdLWTM3b2QzTHZjd1RtbVdZTVhrVktpUnhWN1RMZzNyU29PZ2hhNXdCbUFSZy1pemhNVkloT25TeE9SZk83MHpLVGZZUEpoNi1CcjdhaHlrOEhWMUhsYmhfOVZQa1BEcmJlc29EX2l4dzYzbmNEZFhWYks1QnZuWi0wcHdfSUcxMWpMbEM3eUQ3LVpTSExzQWQ3Z3lsRjd3TW9NbXZ0c0laYlBLcVRkNnF6eGlDQk5ITWE2RU94a0xmbk9zM1ZSWDBSS3pXdTIwR0JRbnVueXRtY0toMURvbXVHSzlDemEtemhseGFxWXo0OS1oZ3c?oc=5"
+      "title": "華爾街預測：現在投資買入Anthropic股票 未來18個月可能值多少？",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQODZ6TmlUV2c0ZDh0UnZyRWZRWFhXNTZFbl9mMk1aR0pnTjJidWJialB0eEtkMHM5b01zWG5BanV4MFpxd2JwUkJ0TUpKNVR5LWRpYzNXRndYQ0dFX2lqb0llc096eWc3ZVFFYlpHMFI4c2Nvd2R5SGgwTnJ1Um1MUzg5UnF3aUlRbVdnSF9Ebmt1MGZTRzc0aEdFUmhMa0U5bk5XcVJMVDFNNklNZUJoR0lNb2l5a0R1czlzN3F1V1JOZFRhdW5IS2h0a2pOT08xUW8yM0d0eHNsUFI0d1cwc0Q5VkY2a05XVkctMEJzYy1ySUh2WEJjMXRVUVBBQW9SMVhtdjA3QUdhWTN5a2xKdGhpRzlKa1hEdUV0OEltbFBTWUJ2eUpaYktHOEpLTlNVR0QtVTQwc1lXa09oTDUwMHFDbkl5VGw4NWVVUGpFcDZrQ01hcHk2cmowTmRwRmUyMUtUR3o3MFJoUEkwZ3hvbmVwWHdrWEU?oc=5"
     },
     {
-      "title": "美股走勢丨納指收市跌1.08% 輝達Anthropic捱沽",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRkR0dmVQeF91UVJXTVZaR1p5cHJxRkd0MTZDQk1XYUdHMU41d1MteE9KeFAwYXJIOHlkOFJVX0ZUaktqWG9jX1FhYU9jaThabi1QdzlYaldvS3hqNHhB?oc=5"
+      "title": "AI算力出現變天訊號？美股調整後 資金已重新投入？｜莊主",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOUUlBY3hHeE96dlhCaUU1S2ZGV0hzdGh1bVQ0UWs3Y1RlMU9uQ0lsdU15Z0tPTVZrVXEycUlxcjQ1S0hTZW1kMlpHSTJtM2JjY25RRmZkMW14c0ZDSG1OXzFsaWF2cFVvek9wbWRySGktZDMydkl4OEdVVUNVdTRSRW5YWVNKSDNzYzRzc2xfNl9ra1VrbG16T0xDVkkyWkYtR050UktUUFRHZ3J0bndVYl9yYVVPcnA1SHdsd09FWDN1UG53R2VKYk41Y3g0MDJ2Unh6UlMzS1lvWmtMcTBwek9Qa2lXUGltZHhsekFWMWRxRlNnbUtJLUdyRlp5MjVzN0dDUlFvNm8zMGxrZHlBNDVoRVFRU1JzdEV1VlI5LUdBUUkwVFUxVnlRc0kwbjRObDNabHRXNVpER25SaXFyVXRwYmxSS3FMVGJvS240dXE2aGxIaHU3M1NJZ1JIZTNqMVpQanFTUF9CbERvQ1pyckpITTJvU05RMEkzSjNMRUtIYUtX?oc=5"
     },
     {
-      "title": "美股期貨上漲特朗普據報對芯片出口管制法案持謹慎態度美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "一圖看懂 | 2027年美聯儲，加息降息到底誰說了算？",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXWlcyWWlYWjBkSEFyWDZZTm81SS1lTXVOUmJzZ3d1X1pOMDFqbEEyd001T3JkdnctS0dhdTBzX3dNQm5CUVcwanA2T2hrV1BIemdNaDA4bkdsWklmUVVVYk1la2EzeldHS21TMWpXbw?oc=5"
+    },
+    {
+      "title": "美股前瞻 | 三大股指期貨漲跌不一 國際油價跌超3% 美國11月PCE今晚來襲",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbGdHYjYyeFgtYUdVaHhYVE50b1ZFTW51d2F4andJNlJlU0hzc1FGRTVwc0Y1ZFQ4eUt3VXRVa1dzb2U0TjVDNVlGTkZweEVfbFd6SFBfVkszNWZwaEVVazlScUdVTkpyYjc3SlNwV25SaUtZeDMzZDBoamstRFJQc3NIV2ZuVUN5bEE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDJseWxURHdDZHVtOGprZVhXa1N1UHZsVmh4TWQyV2x2cDB1akkzaWJ1SzFBSEJsd0owX0o3ZGNNVHpqOHNvWEIzSTd6ejY4WFRKd2pmRWdjLTVkY01xVjRVWHdBWDQ0aVBnSVFZMk1EQ3M1bHJCcWJiRlc3cC1zYzYtWVNuaHNJM0Yzag?oc=5"
     }
   ],
   "events": {
