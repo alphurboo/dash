@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-24 07:15:29",
+  "updated_at": "2026-12-24 16:15:41",
   "gas": {
     "current_label": "12月24日 (現行油價)",
     "current_price": "147.9",
     "predict_label": "12月25日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_price": "147.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "俄烏聖誕停火生效 澤連斯基籲延長至明年1月7日",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQN3duRFJqWDlrUGVQLTBQOWQ4UVVmcEI4Vi1sUXItTW5TNTNMeVhGcDJWTWZ1eDZkdU1mbFpSc1JmNFNJTVdsYjZlVUw0TTN2SlpxWDFNaFZoc3Q0blE1SWxKeGhpLW1hWEc4TzVENWF1WVVmR1J1UzRnSlRtR1BneTAwYmdWMGkwV2RNcEhKZ25SdUo0dmtqYlp2dEJIaTNKLTVIcF9hRFl5cFpPb1RqWTJPUHdHVnFrU2Q5VG9paG9HVmViUkNMcWFaZm5EZ3RneFk4bEtfZzZlTkwzNVl1TUtWdFRnZnY0RjNhNmc2bWhKSndoNkxkZ3MxRzEyQlBlQmROTHZUQnlucTNaMTJ2Unl4c3JNa3B5aVJNVTlZb25XS3pxdTAwOGpoQ0x1MlBITXhLSGdTVmR3YVpCYmMwZjdKMVZxbUIxckc1ZVdlZWlnMmM?oc=5"
+      "title": "俄烏脆弱停火 聖誕片刻平靜 互指違規 基輔倡延長息戰遇冷 - 20261225 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNRGczdC1WNG9YS0ZkTXRJaldEcXVLQnBMZXNndGdHSWxaNThrTTR3c09sZW1DQXdBZG9fMDR4bG1Fakhlemp0RUR3UHZLOUhEVHZOSnctNHhqOEpTT2VyOHd1TldtYndLdWZySkZTZndjVlA2eloybVNvNFdMMlBPVlVoWFpRNkZMNkNCWXprV3Ryc1J4MFB0U1FIRXBaOGg4T3RxTFVXWUNRTWRmTnBfd1E5cFhzekdubEpBMkdWWmNTOGREcG53N3o0cF9CTWRrNmhHeXVDa2NpMThabzRkX2dMMXJjSW1qNUpLZzdyUjhGWEJqYnZqSGhkRHQ0TVJFLU5uV2w0YXUwRkx4VGU2OWxscWx5RzFVWGM3SDdEeS1wYk1rRzZsY2xtRXJycmJBRnVETnNaZXl2bnRQMzk4YnFjUk9jVEV3QzBlMDBBTUpaOG8xWURJTDFqVGt0RVBxS0pqWEVMeHFQVW9xZE84LVV6T0dMQ3RxOTlsOGZqSXJlVGx4aC1MQmxpdUVKS0R6bWpqeS13T3JUUmRDSHBXRUJGa2RydXhPckExTldtUHpXY2ZKMWp5bzduWVJRVlk?oc=5"
     },
     {
-      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pWnJDM05TUU9XazhsRjVPYjktUVlzLUxjSGNzMXBYU2xNZkFSak5NcHUxcjZkZnZqcUpvcHVhOWlBT0RLZXBQdTlaeWZHM196b0djc0hFdWJEQ005dkVVaElrS3VRYXPSAWxBVV95cUxPWWlYTnBFS3Q1NmtLdE91SlloaThxVjJRMWd4QlQ2eWJFSXhjd1RPcFZJVEFIVXpGY19DR2N4SmZQZ2UybzQ4TGhCenZXLWdiYmpuMkVXOHUxUmlaaVNJSXBibXJ1Mi1uMTJNVVE?oc=5"
-    },
-    {
-      "title": "招商證券(06099)已向招證國際首次增資25億港元財經新聞Financial News",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHlhR0h6U2lWRV90VWlXODc4T0lRYWYtV3VLOU5zRi1IcFlZZGZZNldMYmpCYUw2VGFEVXYzY2syM0dMRHc3RWpiVWJMc2NDcUJuaERSX09QaGQ3SURDT1dxbERYX19YMFRBZWJTUmJhYjFGa09uNVFqRWxRaURiWXFaSU0yWHJh?oc=5"
-    },
-    {
-      "title": "解密：日本曾以「中國核威脅」遊說美國不反對禁核試決議",
-      "source": "共同網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50ZllhYlRmMExSNTVkRHZkRHl0cFhMUl9mMjBBTk1OdUNUYnZwMG1tN0VzYmN6bS0tLUg3RXdpaVZuMnBzeGNEUjVVWkFsalZKV1ZMaVJ5YkU?oc=5"
-    },
-    {
-      "title": "調查報告：全球59%機構投資者看好中國長期前景",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXNDVOZWJ1bmk0QjY3RndPMDhIdm5vMFhmWWhQbTlOWk94TU1GR0FIaTlMcG9jN0RRYnhTYUU5M0VTUjZHemxvVDJ4LUxzc1NOTFF6QnNUakpYTmswaDdDZW1JLXdHTnAtUmhTakZFZw?oc=5"
-    },
-    {
-      "title": "國際騎術中心宣布結業留下兩匹馬無人接收 漁護署指未發現涉不當對待動物",
+      "title": "俄烏均指控對方有違反停火行為 澤連斯基指美國為監察設立通訊渠道",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPVTl0WHl4OFFHcVdFN05aWXE2WDRHNmJ4Y3lxTjc3RzFOYlJzeWRtMXFYOWxMYVViMXRVMGxIV1BWcXhPa21WZDhpdnVFX1hMY0MtVzI4cXZHVUwzQ3FLcHppT3pFVlBJWTV5empHeFBUUVdhNzROUTZHcXg2c3R2SmIzemlGbC1ndFpKdGZzXzFqWkxjam9qczVaZ0p2ZFVEUEY5N05fUk5ZZTJEck5YWUZJd050ODJsSGRudDBFeUxrczBDbFhTWk5LTEI0YTZoRGp2LW50N2xJTndFLXRnQVo0c0owcTNFT3FEZXlyVjVTU2Q1eXNSeXdrc2tfQjhiajItYXhOQXN5b0VpSTRQVGJFMU5nQlpES0hSbm1JU0VqZDVzdXF5Q2RfdHM3NzlTVDZXb3c5N2xEY29DYUhTb0hJSWFGSW9mU1FZTHdQaGJZS2JrTEg0a1dZdU52dld6VGdWS0xrSEtTYWhmb0Ftby1JUmhqN2h5Q0Y0NEQzR21LVWVURUZKeTNUbEJqd0diU3k2WndOWGYyMnE0bWV4bFN1cFNWZmlrei1MbVdoV2JXdjZIWGp5cFZzelFZR3lKLTQ1UHg5b29Ta05udnRKTjBGVQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOdjVBTV9tX05NYVFiazBKY1h0YTd5TDZRVXlCMVdhS2NRWHpWa0JicHV5WFJmNDNzVFoxSkFhd0YyNmRGUDl0SzY1TUdKbHNOMTNES3p5clBWLVc0VGZhOFNkYVRVZUVLYkpCNzU1ZFpGN2xVNUs4Ml9ySU5CeWF0N2xWU0dkWnVMU09DT1pDMjdzYlE0bGEzYTJEWEpveEx1Nl91a0tvc1o1R1VDdVNrU1VLZGw5MEdfdUk4WkVaTWNGTEl3Tm1zRElWbkxMOHhBSzdGWmZ6X1MtTC0yLTRkMHpISjV0MnFvTUVmc3JsV184YTdlY01ZWTRtekFMMlVOaFVzc1lYV2NLdWZUTHk5RkdEOUVhcWhfcFlCblVaclV5MGYxMUo4VEw4Z0Vxc3hEOE41cVZIUEo4OFpSYXRmS2NPLWE5VkFxdlpxel95bEVsUV8tYm14WHNQT2pCaC04TUYzVG1fNGpUMzU5T1Z6bGFyelRORU5ZUFRlZDBDYXRPeWJ3MzN4dEllUHR6QU5WTkZQTUo3NmlQek1sQUZXZ0p0cmxTZTY1bVg4UDBvcw?oc=5"
     },
     {
-      "title": "據報美國計劃未來13年向歐洲出售450億美元的液化天然氣財經新聞Financial News",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHVzbTVEQlFFcmdJbU8zbllDOVhpMmZjTzlEUkpicHpLbXhNekxvS2RRcy1NR1dlNzdUZTFvWkJVbEVRZ1RoVXBaVWVrbjg2Q0JEdjROSDNnNjlQUVlrSWxZUDZWVV9QV0otS1dtNzJZU25GNVZiZ2pmeC0zVkhtSU1oOUd3cS1r?oc=5"
+      "title": "美國收緊移民退稅資格 H-1B工作簽證受影響",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTFZINm0zanpzTk5RcWMzTUE2U3VMRVpzbjItTmtZS09WQ3JHUmg2Vk0yaVUxSGlOdklNUE42TGVLdk1DUEJUQXRZR2tOMjFFeXh3V0doaEpiR2tKUmZUeHNKMXBrSlNUd2w2UTBKMWFySEhvRFdDQ3VVSERSY242djFvTVZRSU1uNXlQdHlOdlp5ZmNVZ0RCeWVIY19oTTlnVC1LclVCWUdRQWgyN2tuc1dkS01GRUVfVVZpQjNRWnVYaDAybTdHUkxNNVVBb0JIcnc3VDVBOTh4Wkd1TC1OalZ5NTI2OS15Tmt4MDYxVWtoU0FFR3NzWXBxcFVYaURRdS1TRTRZbFpmZkFnZEptRUthSXI1SDlkcktNZ0dpQkFXZ3VTVHN6TzM1ZElCMzc1UkE?oc=5"
+    },
+    {
+      "title": "俄烏互相指控違反聖誕停火",
+      "source": "metrohk.com.hk",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcHduMVlyNW9zM1E0WmFFZl96TWxPYWNqU2tMU3YzTUVPbVdGTG01TUlTVm9LaGVpcS13VDdhMkdEbTh5MlNJUzcwQ3ZSQ19hZy1Ra0dVNE5SQ3dvWklVdTFhaW40blFzOF9TMDZ0UFpGUFJVZUpZaTBNQTBnZjA3TnlpNG9DWWIzWGVTb1V3WjNYek1ISVdkRUR2QXFDa0dKOVBjWlR5OWlGTjYxYURPMDducXRKVXJrdk1yU2p0VXNJZHFib0hfbWJLNHB1YVE1QUtkM3kyd0ZhdUg3Sm9mNElaanIwVWpLQms3UkRn?oc=5"
+    },
+    {
+      "title": "孟加拉判死流亡前總理預告闖關返國 - 20261225 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPa2lFQ0VUeFJyaUZYeDFEWktrWVpvZ25RNm9hSlJhamNlTDNTSkpXRkszbWkyd3JPRlpmRFlIcmpGeG5CZUlaVGZyLXpfZ2FLMlQybTVwcHZmc0FWZDBFX3Y3dFlOdS1EcEE2Wlp5NmhueFk5cEl5SFVfbDl4TkptQzhLX01Kdl9PTTg0a0RUWU5DY3RVczR3MFVPVW93dG9tZXlfVF9jM0pIZmlPWndTakY1X3FwNmsyUWtnNUJsaEtzUk9xZmVGeVM3VjI4dUJBTXllT0p6MF9qamdiSktpRTFuWjIyV24tQnl4ZHFpMkdQMHpQUkE1ZHlJLTBLcWpyTmx1VktSM1MtanFEY0s3SVpmZjFuQ2g0d3F2LUJTYVFtTk9oQzRqWUVIc0NHRXBqM1dvUXlWa0hZLTd6dG1EbWdXMDdlY0wtaHlaWTNJZw?oc=5"
+    },
+    {
+      "title": "俄烏首波為期兩日節日停火生效 俄方稱未談及延長安排",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY0pJcHpLd3JhQl9uc1dOMkZOZHoxdl96Y0hFY0x0djgxWjZ3a3AxOXRnc3NXYjFBVVRrUTNMMUpZcXdBYXJtSUtDZkxCUUVDcVFXUDlCSVl2UG9ETzNLYTVXOV9TYm5kTXdnWERLbHVpbFlzZGc?oc=5"
+    },
+    {
+      "title": "俄羅斯擴大禁止入境名單 反制歐盟新一輪制裁",
+      "source": "星島頭條",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPaUNsVHlsTjNLUU5GWE4zNlc0Yk1DaHIwaU5OZXg2RG1CYnlJcjF2ZE40VmN4eVZyaG9Za0NBTlJOaU4waWI1QXAta2s1bnlZaFZkLUNaV0FQRDJhSFhEdjRURUZ3WVA2MHVfUTBMUzNMbVN1VjJabGxaM19lVjhKbF9FMk41WTNkbGRIRUViSjQ3MWRIYXgybVdSbjZfdkI0UENRYndMTkhNcm9NVVJUUDlPRG5PVlNJSktfdEZNMGhaLWp4MHVCTXBwUDQxcmYwWjVKVG00RHNQbm83dERScGJrYVh4WEt0OHpOeHBjX2hNdEJIcnNwMU9OT3l0bTBsOTNlZjJrbVlqUHNoVF9MYWR3SXNXOUdzYWtxZlZ1TWY3Zi13alNYNzBCdDNnSE1GSWl5NTJXMGVHc2Z6eno0Nm1zQnhXa2hiZTQ2VU5xbk0?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股前瞻 | 三大股指期貨齊漲 Anthropic(ANT.US)股價或創新高 稀土礦商股普跌",
+      "title": "美股三大指數初段升近1%",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpRlRjMl9NcllxbGpWR3U2dHliSjZOdk13bWowbkpJNHktNW4xUFlHaUVXbFZXNGsyVDdmSTNXS1FfbmJpSzJXT0xJdU13Z1FNaUFJdExlc2ExZUxCV3EtSnhRblBxS1NNcGhBdDVOUQ?oc=5"
+    },
+    {
+      "title": "機構：美股聖誕節前小幅走高，有望迎來“聖誕老人行情” 美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkFNM29pdV9NeGRJVlpFT0gwVFAtcE5CRnV2VDZ3UVVrdUdhQjFzMmV1NDBIeHo1cFZXb21wTWFBa2NvUUpqMmJGci0tME5WVk1qdlA2N2QzMXJabFI4TXVmUEw2bVFNMWRWYUNXajYzZTZZSlhMOXhsZVdidC1vWTBEVnlsOUk3anlFbg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlra0lHMGllVDhXMW1mY0JJYWNseEJKX0k3X1BsX3FNVG1CSmhmR1RQbXpERjBIa1lMdTFjcUJYN0I3TmNLNTYxQlgzbUhvbVpmSVlPa0E4ZXhzblFtVG9vUFNBUmt0UExsVWw3RUlFQTBkWld4N2lxNzE5NHNOMzRvbVd5S1NmUlE?oc=5"
     },
     {
-      "title": "2026年標普500回購規模1.2兆美元 創歷史新高",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQUzlWMTdYTzJPQkJYdXhpeXpYUV9RNG5iMXFRYXRqOHFPM0FZSEtick05VDQ3ektDcnl5T2lta3Q1bzFmYS1nX0tMZWVwTEozNW5kXzdyRm05a2xOLWlqZFkwbkhGXzIwSHFuVXlsU21BSmZYekduMjBUQmkweDhRYTJzUDl6LXNZVEJGTnYxMWlsMXFzd0MtMEdDUXVjUzFrcHZUam5rOVZhMnlncGRKYzR2ZkU0OE9pV2xsN2wwTEpLRUpXaWhraWU2MW1YLVItaVdVcWFsMUd3bWdZZUtaODBXZnhDS2JJbmg0cS1EcEFhcVFrekxVeS1wQm01bWVvbXJNMEVQN2pPcUxMRi1BOThXazFlLVE3a05QNVFR?oc=5"
+      "title": "美股半日市道指升逾430點",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcnhlR1RzbHVheEFKMnRhdDNaYVNDNW0zQVduT2lKNWJMUDhEZGRhU0RRX3JfMHZObHlreWNFcloxY1dNakgyN3pqeUVId3dHUGVqZERmczV6OHhZUFExLVZFaWw5NEZBV1o5OFZPWDhGeVNhcVNZMDdLSEprc2tTV0cxblpMQnNYQUhwVDZyRzdGTkNuNmF2MGt4OXBJaHI1YlVkY2k5dDdMaGVjeXRhX3c3WjVuNTJsenZaUlZlVnRXakk?oc=5"
     },
     {
-      "title": "2027年展望｜AI掀起網安投資熱潮！華爾街八大機構首選股出爐，Palo Alto及CrowdStrike兩大龍頭獲力撐",
-      "source": "富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVU9rZTZ2RVhCWVU0TVZoczRGbkVLRzJLUzhuSy1GOGdvNDFoV2VwQ09PVnpsTklqbTdwWHZMQklDTWs4WFdERlc2aFhxVHRwODRtTnR5clVVb0Z6U0pmYkttYVJwWXJXY1owR255c185dGMyX3VzdXpYSkUtZE8wM1pB?oc=5"
+      "title": "美股三大指數齊升 連續兩周錄漲幅",
+      "source": "Singtaousa",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV29pRUY3M1pfRVdwcVBlTlpSeDFPX244T1VSbWItRFhOekh3dkNQckdrRWFCaEZVWk9WRFZ2dkdXeXBWZW5oRUJldEFrN1I1UUQ1aDhzR2M0QzZONWROV00zMGdhbFlKMG1Sb2R0TGdMUmpkYUNCMEljNnlLQTVMRHRSYXhWOVJjS2l3QmFyaGpxejBHZzktVzRCTk5UUG9qdWNoYXhSRlc2ZFViQnBicjk3OUswWUpUY003c1BWVURjVWxHUUFR?oc=5"
     },
     {
-      "title": "投資者關注美聯儲紀要 為動盪美股年末收官",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fVzZLM3JLZlJrMEViU2RjRzdqaEFRMGU2UXVKNktFUjEtUFROVVh1bDdvdmoxZzJQZ0ltRWMydGpnV1M2ckxxTXBvVHZPdHZUMmoyZUZRaTlVcmdpWmZvNHdIT1lQcFRrcFdnOGY5Q3NWTXlTMDBr?oc=5"
-    },
-    {
-      "title": "耶誕前夕科技股反彈亞股隨美股漲勢多收紅| 全球財經| 全球",
-      "source": "udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmSEdYbF9KajVhNzZOWTlqZ2s2SExtczM4R3JvVjNobHd1Zmp1VFVjSXlGeENBWG5obWVKZEtlVDM0Zlpaa0lTbkNFS2hmd1oy?oc=5"
-    },
-    {
-      "title": "【AI+回購潮】德銀稱今年美股回購總額1.2萬億美元 AI投資前景將左右回購潮",
+      "title": "【美股收市】特朗普確認將簽芯片出口管制法案芯片股即乏力市場仍憧憬「聖誕老人升市」（不斷更新）",
       "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNZXpLNVNVUEpvaV94bkJKSFBEMFpBQXp2bWNBTFJJOExjUkdQNnJqQzMxTHdBOWQ4SGw0OExsR1ZyM1FYdGZiLUEwU19Ddk0yM0xjYTRKel80aTZMOXh3NDU1eTBFSEZab2tncjNFYmtpR0lFbVptdEo0cFgtSDA2Y0R6cXhlVHZGTUZ1ZGVXbFZUSHBKV1ZjM1RsWHlGUWo2Q0xIQ1RZd00td3ZDc3kyamM0ZHA2VUZ5a0U3Z0djM3R4Nk1KeW5YV3ZCUXZLWGJWQTRUUTNUbVdhTENQQkJLSXgyeXRVYThjUE9tY3BUd0NBR2tLbnRHZ091QzI3R3FqMndyZEsxVVY0aGtSRkJoRGQ3eEp4eWZwMVhLWDZldVA0M3lpMXZZSi1Pckt4NTRLMHFDQzdZdFFMbWlHN050TDlPdFF6MW90QS1ZajZpNWdzQ21ha1FxSzFlNUJHVU9ReG5uNGNUN3lUTXRUQnBPak1sbV9DOGJaQUdyTGZCUUpYVGV5V3IwMWVGNmcxMzQwNW5oV1paYk8ya05hVW5tdzV6WGRXaGVtV29RMmVUNDc4SndRQ0pvc3I1c3RmSkd5WTEzd3pvWVU4LXdmXzBR?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNMFZJeGY5b2hRMU9JMXR3UzJ4cXFWSktXUmFmRkh5OVd5aS1UalNjWThCWkJqWVZ3eVBaS3VBZlhJNThWZDlNWkRYNTZ1c2tjTG9yUHY2ODROalRSdl9pWXlJODlqdy1XeXJpeTBHb2RHVEw0Um1PeDNOYzVXUXloc3dyVlhBcjJVS0xlTU1iRGVMZWp0WnNEdUh5Z1lyMFpfclQtNVpFS0VFaFI3SlZOeE5adi14SEdEZjZtNldySkxWNUYwcU90OTFjOW85R2kxYXhYczVSVnpfV19MOVZzVE5nQWNkYWdfX09hdXJFUlZNZF8tUWtuOXVwMTRlT2hoc2luRWNORFZlNnpyZGdocUwtbk1QQUV3TEVlcHlOWmZROUVaSkZsSjQ1Q3RlaEJ5OFhMZ0Q3YTVTTmlQeG9LQkJ5NjMtUGN4eDFQem5kNnJKNy1qOTdpMUhCS0pLSTZUWm5ucGJrSDFyeGVxZDFPU21CZDlva2tFbDNqS1lDNVd5UnVyZE5iRlFUNmpmV0RBUktva1JyS1VVZWlPSDRxQXRaRDg5RlN1R25zZmZGTjlkSGNEWkJZd3RFY0tvdWJwRXZWWEZGWEtUMWxCOE5xTWVINXBfV2h5MXRwekJjdWJjckRfYVdPQ0JWb0Myb2VsekZNcDgwelpfUEdrQnk0LWNJbUVaSVVmSG9rSTR5MTg1MDdNTkNIMEtDalZ1NXMxMGRWMmhyQXBaX0Ztby1JR2UycTZWRENFYldGXy02TUZCaXQxQVd4dHg4UVBXaUdmNGo3QktwR3d2aWp1S01oVGZEZTFOQ2UzNU03ZjFwSlhlUVgtNG5WeWt0c0ZQUWNY?oc=5"
+    },
+    {
+      "title": "美股｜中美貿易休戰延長 道指收市升432點",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeXNDeUZoLWNpREFUSkE3X2ZWTGx1OVhVOHVvMHp1eVlJM3hCaXlySmh1NjBTb2VySGlLN0pXaUVSaktEQVQtQlVER0dsTVR3WXR5RmNQTHlVR2lXQ0JDa2E4bUFpU1ZuZ0VzUnhkaEs5Z2dCT0FqcHVzV0lXRFNjd3dhUVAteldocHJXWWloeEtQbExtSm5WZ0NWQTdGdnFOYm1BTUk5cUtTVWJ6cm04dGozSEZVUVNlWFMtNFFHM1lBODh2OUJKSjRyTTQwR0VYa05oR3VRZzZEd1pnMXc4UHlnOHhQOUNTMk5WcWc3V2pQRkQyeXBHWW4wQmsxQlQwVWVFSFl4TWw1cGNVOW9PdVAwTDZRTWJydGRmUFJUczRhTzA1RXJJcG13SUthb0pYMk9TQTk0Mm9iVUVk?oc=5"
     }
   ],
   "events": {
