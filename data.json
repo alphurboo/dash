@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-24 21:08:17",
+  "updated_at": "2026-12-25 07:15:28",
   "gas": {
-    "current_label": "12月24日 (現行油價)",
+    "current_label": "12月25日 (現行油價)",
     "current_price": "147.9",
-    "predict_label": "12月25日 (明日預測)",
-    "predict_price": "147.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月26日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "「聖誕樹」星團：佳節當前NASA分享珍貴影像",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BN196TUJwV1pIZXhBOFRVTU1lUlFHZW52bGYzenVBeXE1Mk5VNmxraWpwR3hRcUxhQ1A0VjF0WVVqeUxId0JSUTkya3pLdXV5MFRkRW12aGR2Q0ZoZjEtM3g0aU9sSXfSAWxBVV95cUxQMlU3M2h3YmlGXzFGQmtoOFRibS05UXZvR3RGOVVJWUh6VDNUUW1WUzF0cW9pMTJIdDA0V3dKYUhsQzAxeHA0d3BSMDJBdkgzdEJjRlpBMmtCbUVGSW16cm9QZm5mVmFpYWtuR0o?oc=5"
+      "title": "一周市場回顧：美國晶片管制新法案；中美貿易休戰延期；古巴面臨威脅",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQNjZaOWlOZmJ3MjQ3LWxMMk5sc3dyLTFxdnVLUTl1V0NTYWJIYVZETkF0OENhSGxmTmZqRTJHbHZyUFJFRmRBUWY0SXNyS2dmSXFjaTc0UU5MWVR1VEJLTzhIZmwxRjYzdll0eDAtTktKaXhrVEp2cUhDaDJJVmtjM0VyeG5aeXlpemUwWl9aczBCUHFTaFkzY3Fmb0lxNUk0Uk93NFQ1bS12ckVyWlJlbGJ5SUFwZFB2TUcxMTJ2NnB1NExlZEJ0bkVXYks0eU5EMndhZ1l3eUs0cGxyanN5Z1I0QjFnQ0ZIbE5JWXhGQXllZHJZRXF3VWNFTWYyUEFvcmozTmRqb3dIWkQ1TWFBQmZWQzlrbjk1bElYbnc2SERVQy1XMTI3UTRvR014MGRmekRMb3RjZWlHRUlKZFZGLTZJUUZoY2o2b21HQjNhZy0zRkNUd1Q3dEVDdVJkTGxNSzQ0dHV6NWpyOVdJRVprVG8yQTBpalBDN1hnZlFYTWVMd016NDVIMVNXQzZybVZoOW4xQ1FjbnF5R1Rlc0dDTFZWckdDTGNRZEpBZG1Ob0tKdw?oc=5"
     },
     {
-      "title": "俄烏戰爭｜兩國互指責對方違聖誕停火協議 普京：僅輕微違規",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNWlFWaGRXTWVNVWVtUGVPMEo4cVFZcmQzZHhGYTBBOGJNTml3eXdiaVZCNTE2Z0JsNE5wN294UEJBSS1YcEQ1a0NfaXBScTQ4a2k4YmZoZm8xR0xEbjBtMlhYOWZlTncwLTZHUERMT3g4QzdyQUd6R202RHJTRmRPc2w2cE15OGF5UDUzUVk3YnJzb2dDWEJkejg4cTA5MGFUYzVLMS1pUEp6Wmh0ZjhUdmdsTVE0eHpzMW54SGJ6UExyaVl2Qy1NdTdzaENnVEhsaWgxVUVBNVdpZ05xalBsNDIxRWxKd2VkWTZiX19NX014MDZCcEhlblpWSnRrc2NQdlY5akRCdnlUV2NNeU4xSjNSaW5YRGd0bFJwZGFWRmlXcThuWFhvZUhOa2RyVlZ4MF9Qa1hoOUZVcTB4SS15bHFLYnd4U0lqNThkdnVxVnJnZXg0RlU0Z1YwdXJGYVpRcUJDam1GamNidw?oc=5"
+      "title": "俄烏節日停火第一階段接近尾聲 雙方互指對方違反停火協議",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPNkpZb0szamN3WGdPRkgyZzdIa01KZWxMLXBSOG1aSjBzRWd4MVVZcTNSSkxxZVBrUjRvLXNmN3VONjlQa0xra1JTZkRyRldESmZIVEJXbmVOM1NEYVNDZURBZllpeHVjNF9tNGJTVEUtMVRlQXM2T1ZoaXo3amhxZkU2RGJSY1psYTA5Nkx2RXhITU5JaFlHRWVrREZDVVJ3WUlFeUMycWcxT2NhVDJ4XzNUcF80UFB6QmZ6MTdCNGpyZUpzNVN6VEI2amIyc19aNmZmQ29aVDREM3A1UTZCcXdVVkZHRVpRSUpNb1VWTmlYY3diQTFYSl9pZGlFOFFlbUZ3SktfZWFOZ3dVWHJSSDNQbUtKbHFTTTZBZ0twSGtMQjNCdTdDWkpJb3VNdXpsTzNwR2czX21RMUdiNHpBNFU3Z2Z1ZHpXemp1NXRmYmdmenRSaWRYeEJuVHhkMHN3bmRyQnRrTHNaZWRoNW03MmRSZkhVRDhfX0VfM29zQ2ZOeGdNVkVRTTBLamllVHVTMnZ5dHFSUFM?oc=5"
     },
     {
-      "title": "美國多地平安夜落雪及暴雨 有網站指逾5100班機受延誤",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQWjhHTE5wR3BIb01ELXFaVmMwLWFqVHZfZm1JRndaQ3R4aDlUZURnSG5rTTdMNnAwY1p2VG9jTnRaR29zbDROSzJyU29ybDM1dmd3YWdwUUhKQmJlendOTDlFWDN1SDZtT3lqZFp5UG9PS3RsMXNJb0pIZlFoMEt4UUV3NjFOd2phYWhmU05tcjI1VlI1UlRhVy0yLUpEVUhpNjlUZjlMSU5UTHV1MTd3TGZoUkNCc2JFVzlLUUw1dzdIcGVBYUR4QWFGaWw1TURCQzF0dDJBa3h1R2REcE04QmkzSTRtNFJ1ZnRsSHNuZ0ROaUh1OXVGYkZEQUhDY1drMG9idU85SVA4VXRXYk5mbElQSi1LbmRNNXpqTS01OU45SlFCZkVDZG9GbjlDT1ZieG8yMmxfOUVNVmpVQmxsU1BrV1FxWl9zMGg0d2lrUDZld0Ut?oc=5"
+      "title": "俄烏聖誕停火首日 雙方互指多次違反停火協議",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04bFlRWGlxNDhQRFI5MnRwRDNQdEFTRFlYd1JDeXh3M3phZ19USmI2bktleFJnMDQ4MzVvVWxOYzFSWlFFYVZ2U1VFMXBsYXpka3pzZzhlT3RncmtkdmFCRl81VGE5Nm5ZMVJiZGJmSQ?oc=5"
     },
     {
-      "title": "俄烏脆弱停火 聖誕片刻平靜 互指違規 基輔倡延長息戰遇冷 - 20261225 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNRGczdC1WNG9YS0ZkTXRJaldEcXVLQnBMZXNndGdHSWxaNThrTTR3c09sZW1DQXdBZG9fMDR4bG1Fakhlemp0RUR3UHZLOUhEVHZOSnctNHhqOEpTT2VyOHd1TldtYndLdWZySkZTZndjVlA2eloybVNvNFdMMlBPVlVoWFpRNkZMNkNCWXprV3Ryc1J4MFB0U1FIRXBaOGg4T3RxTFVXWUNRTWRmTnBfd1E5cFhzekdubEpBMkdWWmNTOGREcG53N3o0cF9CTWRrNmhHeXVDa2NpMThabzRkX2dMMXJjSW1qNUpLZzdyUjhGWEJqYnZqSGhkRHQ0TVJFLU5uV2w0YXUwRkx4VGU2OWxscWx5RzFVWGM3SDdEeS1wYk1rRzZsY2xtRXJycmJBRnVETnNaZXl2bnRQMzk4YnFjUk9jVEV3QzBlMDBBTUpaOG8xWURJTDFqVGt0RVBxS0pqWEVMeHFQVW9xZE84LVV6T0dMQ3RxOTlsOGZqSXJlVGx4aC1MQmxpdUVKS0R6bWpqeS13T3JUUmRDSHBXRUJGa2RydXhPckExTldtUHpXY2ZKMWp5bzduWVJRVlk?oc=5"
+      "title": "蘭德：若美國大型上市公司每年向“特朗普賬户”注入0.3%股權，到2092年可為聯邦政府節省37.5萬億美元",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDM2STZJSjM5eXp5VDJKNEpPS1RyckgwSmRrblkteXo4LUlqTkh4YjJhSURDNmV6M2xoUGhwbWNrMG1vOFJNenNJTlU1Mk5fWlltQjRLNmdmaElGdG03LXZ0Y196LUFrZXJzLWV5bUlWbUNQVmtHSEJuaU9JbXVGbzd4WUwtZWQ5M3c?oc=5"
     },
     {
-      "title": "展望2027地緣政治大事：兩岸熱戰？伊朗重新升溫？",
-      "source": "端傳媒Initium Media",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWdyMWRYOE5MV2I0cl9xQlkxN2lSeXdyRkFGTzRlQTRYX0dES3dOeTFOU0Q4LVl1amFRZE0wNGFXajRNQ0lzOHBSMVctTlJJLWxpN1I0SUdZajJ1YVd5anFCRFc0U2ZtU2lxMWZ1WC1lS0NYUEFNb1NvNVh6Ml9pSnJB?oc=5"
+      "title": "中大三支團隊勇奪2026年iGEM國際大賽金獎 其中一支跨學科得獎隊伍研發長效生物防治方案 保護蜜蜂免受蟎害",
+      "source": "CUHK Communications and Public Relations Office",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVVdIanN5dHF0STYzTlVXYi1vWmt1LVpTcUtUQzBCWmtKQm95WlFsN2htUEZtU2FqYVdfUnJtMXVQUjUtRWE2UzhUc2d3SXZ0bUcwLTQ1T2dsdzg4OXN0RzhLQ0tSVTVFWnRxcVM5S3B1NVpkMHN4ZDU4ZkF6SWhIY0R3UVRYRnRQVVBHeW5qVnBPNkRMdkhfRk1DaHpNa3FueHFwcm8ySWxzMWp3WXFVc1p1UFpWQ2pJeEhvdjBuRlFlOVBKVmRZR1R4bGZhR0NRWFNpYkNHZ1E0R1Rrb1MwVjJWQlpEdHJoMmZTWE4yUnR3UG9LMXZNaklMTHBzRUhqYmhtZXV1dXl2RTQ5cnc?oc=5"
     },
     {
-      "title": "港股美國預託證券與本港收市比較 造價個別發展",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxORFpENGgtUmU3bkJQVzExNkZDdkFuamR4UTdOQ3k3bmgwNEhBNzh6VzFPX1RFR2hNSzh6eC1yOWJOeW9FOU11WUUzZDFJc09ieHowSm5TcTE4SE04cmFqLXBnbm1QNlRTRVEwcWVIM0dSdFU2UVZ2R2RRS1h5TF9xcmNnMXVvRkdNM3JGbWxQU0FGMHBNY1dYaWxvQ0pPUjNOX25DTjNvQmdDOUpjNTcwV0k2M0NxM04tbXlpZHB4cW9VSlVNSWw2cXYyX1dGNFFqMnRxXy1xM2F5QXV4X1BQajFqMF9rNzJiZ283TEtLZHJzM3lwWk51WlZtOFl2VHdvN25RcjdKUEl6YVhXNG9qUDZ5YlNKNnUzam1Ybl9XODhCaXZzeVZpRC1JNGJIQWM5WFVjSzhlelBLZmllNzBMV0o3Yw?oc=5"
+      "title": "美國專欄 - 美中關稅戰暫緩難解科技對抗",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPdUdyZDBmeGc3bUtFM2pWUUx6S3BDWHlmdm5pNEc2S1FucXdzTG5ZWm5UVHBoUFBlX0Y1cVRycUVxcGo5bWktZkxwSDhPQlRCd0kwb243NWZDTXJVbWQ4VWRSRkZ1XzZRV1NsVFRIcDVLOFM1blZKaU9SR2FXLW1WS0JZYzJ3R3RtOGlORk0yTS1jTFJPWThwLWwxTmhKZ2hKUk1wb2tib1ZPdDBhTE84RnN1ZVB4eDZENVIwc3FZRElBbjJGT2JFYlRnZXBXZ19hTUtyUzhTWHVQNmhvNks4THJJRGxJUHFxX0FKX09VdWZ5Mlg0VHdXZEpha1E5di0tck4yajB3cWYxckJQZExvblp2WVM2bkVWR3FGdWpJWVpHSFVHLXdUdFdFWnpfLXNwZWNxOWE5c0VULXgzbW1semYtZlY?oc=5"
     },
     {
-      "title": "八分鐘國際新聞重點｜內塔尼亞胡籲明日再示威／俄烏互指違反停火",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQWlNrOFZDZWZqMnZuaFRMdjkwdjlVN3hUT0VUX2F6c3M3bWtLbERmRGxCYUJqNjV5eTBfNVczV2JpZFhvZG4wVDdNZlM3QlFMcHNBc0s3ZEtrX2I2UG1ybzFnSXE2dEg2b1NFM3lpTGw5TFN3dVVKUktZMVNnekdxckpHYk9lNHBOanJzRGtrYjNiak4yOHBOd2J1RHNGSV9VdW92R0dkMG51VUtFMWl6WmM2YkdqRi05eXRMd1ZEVnFNY0k5TExwZFlKQzVKR0RuZVY4R3NWTmFNTjdFVHJaRnkzeUV1YzhhRGtUdmdZTThWT0VJckJfVmk4eC1rLVF1amlnb0lnVHhkS2JOWGlhcDV6cWNDMHVKMTBSZ1czZHphX2tJSFotLXpBTnA0WVdqNVdYbjEwUUlGbDM2Nkk1Mkhlek9nNVczdC1aTC1kTm41a0lMZlJkU200NVA4YXV3b19pS19xT2NMY0toSXgta3k4eldGSC1xdEhXM2ExdUZFQTBfazlEYktPTllUUkNqVFFuQUdkaw?oc=5"
+      "title": "豐田汽車11月全球銷量下滑7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcHpuazdnWTdiZDlhNlEyMVRwS1BMSUZmQ1NKZ21sUzJUX2lOSUF1SWFJSEswc3dQY1dYRTU0VXlKS2REa0tkSkxqdVNscDFTZ1hpLUNzZDdTZHI2RlJ1S0U5Z0Q4ZVZveEx3Mmk0Ump4TDlXZzhSRGlZaWJaSUNPUmF2bkwxS1VFRkE?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "市場經歷一年劇烈震盪 華爾街對2027年投資策略分歧顯著",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQWHdqZGJIZDZndjIzRUZ0WUl4Mi01eXZibWh6YWFBTlNTOWxvcnVqSHVRdWw3NVo1ZWktak1QcEhBb3RreGE0Zk0zdjgxUEtwc0xlcVZBVHlodDVlRVJmd3BpeTdMTEhpUW1xTUZBbVRNT0dhSU1la3BadnlaOWNZbE1OV0MweUpCMDR5V0lKd283VlQwUmM0OEhuR1JLNGtuaWVhR1psS05pT0dqX1N5dThOdzIzT29ZNThjT2FpZUlHczBmRWhpcHZmZWtLSG4tTW1XcG1EV2hESDVfUFRBQXJYWUpoMnhpeHNVZ0pTd0E2NmllRGRFRFhSYUtUMExWMXUzS05GNXBTSy15cEwyZVhaVE91Z2kydmtqelVuNWF6TjNnb2tSSVVlbDhRNTByNE1NanFfSFdpdHNJWTN6TXRoamxjX1JzM0dnYnNhZVgwSFU2aHllbmNVNy1aSjVMRlQwOFg2RXVISm9kLXc?oc=5"
-    },
-    {
-      "title": "華爾街對2027年美股前景嚴重分化！標普500目標位相差2000點",
+      "title": "日經指數收低，科技股追隨美國同業下跌美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckFXRFJKekpCWC1pbFJVeEpSTE5FWXFOQl9LNE04YmNhVUpCaVkxalpZSG9oVUp5ZWhyNjlwWEtsbmgwcUFfam9NOUxFdFdwdXZiNEtZcmk2YmtBanRDSXdBeEpDc0FzQ2dNNWNmLXdSckpibGw0UVBKY0F1d2FmeFd1aTFST1BHS2c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3lyYk5Qc0VzajFjeHI1U3k4R0pTX1VZUVVLNEpTSTJwTjd4Yzd5aFhOV1lGaGJqeEw3RHpfT3pLczF3WXlvekdKWFZxSzViWE43X0k1SUR1N1k2Nkc2ZjczaUpwVnFydHJaSHpyOEJfMkpiRnRiQWpuRERUaEtTcTV0dnpsRy1qUXc?oc=5"
     },
     {
-      "title": "市場憧憬出現「聖誕老人升市」 美股三大指數全線向上",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNYmQxMVlDNkJsQkU5ZlhXYVhGNE5Ub21MazN3NkY3NkpkTk00Y3BsRnI4V2V1SS1XWnhNMWx0T0xTZmE2VFJUdFdJek1GYlkxcGV2NkZZY3ZtYlVlZ0hoZ0pBVGpnYU1OZ0FGandtZTFKeFlWY3NiQkxhdkhya3dMWnFjRTJYbHpiME9GWWNBejNiVTU2bHBfSDdNSnh0SnJKLTFVT2wwemh3S3dnR3NXelJqYVI0Y1BfMkVDVGMxYWVRN3RfYmNuRDQ5clV6dU0zR3pCX3FnRkpmMVlyQzdiR0ZrNkVQS2pGazlTS292MWdraDhCN29JSWp1WmkwWThGQ3ZJbzdhVHdlOHJaQ2J1Vzd5d2pPNlpaMnJ3d0VHUmtxUW1aVTBOMmRuZF9IR2lOUE1ZQ0hraFpYR0ZjNDI5SzlHbkRwMUhjX1VWM3EyTQ?oc=5"
+      "title": "美通脹頑固中趨緩：“0.246%”讓華爾街分歧擴大",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWMFRMYU03dkVUTUdkMS1vX3VUNnpVdTlMdTkzQkxpQjVaSEhsdmwwZlRSeE5jY08ySnBMck1uNi02QkFvYkJ6cUpQS1g3aERIdEhnZXRfMmdRaXJxb0M1XzhhZmJ1TzFleDBROV91VQ?oc=5"
     },
     {
-      "title": "美股明年9,000還是7,000點？華爾街多空差近三成AI盛宴面臨兩大考驗| 全球財經| 全球",
-      "source": "udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Tnh4VG5seXNWSEJBOXU3ZVE1OG11WGtZYlQtWlRxVDlsejRRbUI5YWxsbzEwU1d6MVRnbWN6UmlBOHRvRUtYUUQxWFNUcEdm?oc=5"
+      "title": "90歲華爾街股神伊坎跌落神壇 身家曾逾2000億蒸發96% 沽空美股慘蝕858億 死敵阿克曼冷嘲 昔日企業狙擊手淪為獵物",
+      "source": "BusinessFocus",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQdU9KMXN2N3A3UXVJY0xZU0NXMGpQWVRiQVNVMjg2NnZfdHNrU0l2Q2s1bjJKRGt2aUVwRjR0bGRPaDlwM1h5RG83Y0syNno3eGJIUEI3S0lPT3Y5aUdfLXNRWTdHUFRkYTM2bTNWNU4yRFJJbUJhSWZOdlNTTUx2QkZPRGJZbWhNMUhlN0t6MTVIZDVaT0tkVkpXUnR2ZzVacFl5VkJOQ1FoVmV2N3IxV0V6WFpKcGFkUTdPMUhIMmpMVWFNbEtwck5QWW1PNGU4MXFPZWZKYThXQVAweEp5dTVCNHE5VWFldWoydHZWc1RpQWg1SG42MUx5T2ZYQ3FfT01xMHZFNHRBOExyNVhwbWc3T1dlS09QVlh6bUZwVENjUi1Wd1p3?oc=5"
     },
     {
-      "title": "美股上漲，聖誕行情窗口開啟",
-      "source": "华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1RPbmJTX21QVnVlTlF0aTRtRUN4Y0hTUlFuZGF1MERyOTQ1X2toeTJ0b3FhdzVTUXlWenBpWWpRck5BMzhOQ3Jsakg4cVNSYUF1enJheEtCeUM2NWw1U3gwaVRmSk91YW9SVC1GV2tteFBrQXRyT2FTd3BXYlRMU2tLN0tXaDhobUxIV0FYUXZxZi1lY1k5czFOc3RCQjVtNkFVNWhfd3pCOEJsM0VBN1IxX2hTZVB6SjRGQi1VZHlJc0ZfWlR4R1l2eHhpazE2OFpFODVTYzZESk5SNkZv?oc=5"
+      "title": "華爾街押注聯準會2027年利率走向分歧擴大！最鷹派與最鴿派預測差125個基點",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQOExrYm44a0kzM1N2b0IzOXo4TTRpZWZ0WGpiek9UR2lDcXlxcTBsdmNrM0Q3dkxBRWFQcV9mbEF0RmoyR0hyYlNyNU1PR0RZV1pQTkxlWmpNWThZUWdJeWpOVmI4QlV0UnZ5ai1NUGUwcFRWSm1QdG1qcEdWTlF6SVYzNjR5QW10SU9mZ0h4OXV4bWpNb3F0MTMzeUZfd3FFdnNsSjBMWHBjb1l0UTV1NmhvWUlUZE1MWG1HZGVDV2tmdEx3amMtQmlaMV9PcERlM2FTX0xPZGtkTllOWlBzRDBSbUs3N3ptWXFGa0FXN2NHYjVCRFhrN3hUWlZqa1VheVdEaERla1pPZ0dmcGw1R3J2Z1V0NHJqUk41bEdxbnNoYmNMenNiM2lfZXFiMkVVdzdJaXF0MjJCZld1RmUxanRFbUV3R0ViOUZ5bWNQZ0cyYkhrMGtSUkNYc3B4ZUhqOTBNeUJMcjFFNTVYRnEwNm9ic2t1VGM3Y2ZBdzRYVl8ySmVDRTQtMGxGejd5bGJZTUZxR3lTM2NJeWlIbmk1c3BzSDRELVZkSnpDbEs1R3hQMWZKaVVnN2x1aERwcHVNY1hLQmRrUWpLNTN6ay1TWA?oc=5"
     },
     {
-      "title": "美股經歷動盪一年 華爾街對2027展望出現明顯分歧",
-      "source": "自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tTFRSZUM4TjBPX0RLWkZHOFhHM1dIcG5USmlsVmNRM0lyYWFzcEExUy1GZjIxYTV4U1RYOThsS2ZUdW05ZTR5Y3RBTDhibjNqby1EQzlhc1hKRVpDMFpv0gFkQVVfeXFMT2ZMWW1KTUstOUw0UXFPNXdKeDQwbl91Z3M2RHBYSmFYemlUd1NZb3NNdXNLVV9TNzFGNW9RZEpWbnVyU2RxdTdEWVg1MnJZMkEwTU9rNUNLLTNTODgwUk5Tb0FRSA?oc=5"
+      "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5"
+    },
+    {
+      "title": "分析：科技股2027年开局或延续震荡，瑞穗建议回避英伟达等四只芯片股",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZaGYxVGowYmo2cmJhUnVrTkYydW1Zb0Z0WmpHb2trc1VlRUpJeUppcld0dVhvd2JCdXlFb1kwVWJyMWV6cVFJSzVjbUlXclFTamFZaHNMa2JQR29qWGp4U3RhZFVwQQ?oc=5"
     }
   ],
   "events": {
