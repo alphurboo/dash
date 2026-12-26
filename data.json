@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-25 16:15:25",
+  "updated_at": "2026-12-25 21:00:23",
   "gas": {
     "current_label": "12月25日 (現行油價)",
-    "current_price": "147.9",
+    "current_price": "144.9",
     "predict_label": "12月26日 (明日預測)",
     "predict_price": "144.9",
-    "trend": "↓ 明日預測跌 3.0 ¢",
-    "trend_class": "gas-down"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "俄烏聖誕停火 美軍：未見大規模遠程襲擊",
-      "source": "大紀元",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MYUhpeFBKZVpIQVNMWmhrZmpZd0FxM081Yk03d1hfOUxLMkFQQUJBSUVyQnlraEtUeFF6UTNGWlNBQ1FVcUJqQXo1VWE3V1ZuOUVuaGVhMjZMaTJLS0VCM0tB0gFnQVVfeXFMT3pBUVlmT0VENW5US2hDaElnYWdGQlN5TUhnakgxYW9BSW4yWEdNLW9YU0M0cS0tYzlkWHhPbnpjbFN5cmdvcjVreE00LUQ5LWp3UmxvUEt1aW03QzNJY2N3d2V0c3lwSQ?oc=5"
+      "title": "俄烏戰爭｜48小時停火結束 俄軍彈道導彈襲基輔 芬蘭稱領空疑遭俄軍機入侵",
+      "source": "i-CABLE",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWXc0M0pNVUtmenlXc3k3SlhhbmhiaW5leTJTbnh5bTZTdV9aSlZEb0N6bDlvaENELUtnUFNMaFBIV2tjRFVPaXhVZ1NrNkJ5S1ZIV3Z6Y3otYjh6eWtUakpSQ25BLTUwU1VLVHZaOXhFTXA1V3NvUW5QdlRxTzFvRmdhQ3ZKN0ZIbUcxV2JIMmllRExHNFRUZnVXdm8wV0VabE9iTDJpdHNwcC13MnR0bm9EMGJzOHZOaEFaUGFlQUFSRUFETHlSRktkQ3Bid2FxSTZQRFZqajVRNEYycW9wV1FSeHpRbU92cW9KQ3lnMzE2RlJaY2M4ZEM3TE84M0FweVd4b3JVMThhNWVUM2RoblU5NE0zZFhzUVFWclB2Zjl2akpJOEExNE9Ec3V4T0kyUHVZcFVBU28wUEl6LXZLOS1RUkhhbmhSUkRMeGVlTE1WY3pVUzBTZkdPSUJXVjUw?oc=5"
     },
     {
-      "title": "中方堅決反對美國在古巴周邊開展軍事演習",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CeG9TZm5idlhhX04zNExESVZXVjZPYjdZTDd3dGROZjhKSHhLajNmdXhhT3h2Xzd5NjRBUkNyUEdhVFFzZnJNcTdzLUJCeTdGdGFBRDZ2eUR0OEIwQnRTY05UUERMblFWbW5PbHZZYw?oc=5"
-    },
-    {
-      "title": "美國主導兩場軍演 排除加拿大參與",
-      "source": "東方日報",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPUjU4ZU1POFhjMWVSb0xlMWdKazFfMWVOTXVMc2Z5cGRpcUxpR2gzS0taenExRTIyWnd5dXRCQzBjZTdpMzVwQm5IaEo1OEtiSVdBTF9zcjNlaEhsY1RURldlUEk4VlFaR1pSb0ZpQ082YnUxYXVic2FOYXFmNk9XOTlxeEVpY3BCZ3BYdFpjUDBsa3NUMVRrWVZvSnVRclIxaDZWbXUxS2laUXJaTXdnOEtWUmxucHNzci1Gd1ItbmNmNVdlRDJoeUxLN1pTRHRNc3JpVDlxbmxmdFJPN09FaDd3TmFpX2dIblRVbDE3NVg3SGlkM205U19KS2pfNS1YY2pUM0o3VmF5NVhjV1pNZXhrMkVFODJ0NGlMVFBXRzB3cm5WZHRmS3hQaWZYV1RnUVgxbm5aamlkT19sNGk2VHBZaXUtQnYxRm1lNmZDSUR5dWo5dTFSOVhB?oc=5"
-    },
-    {
-      "title": "俄烏48小時聖誕停火進入尾聲 雙方互控違反協議",
-      "source": "世界新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWmZCcXM4N0Qxd3VhQjRJRE5mOFh5VzV4VGdjOV9BMHcyOTJYSTZUSy1scWRQSlhLakJ6VDVQbEZSbDZxa0FRN2JfLTBWWmFPbVZsNU8tSDBNR21kYWZTQ2pyMF9sYVHSAWdBVV95cUxNVVpmQnFzODdEMXd1YUI0SUROZjhYeVc1eFRnYzlfQTB3MjkyWEk2VEstbHFkUEpYS2pCelQ1UGxGUmw2cWtBUTdiXy0wVlphT21WbDVPLUgwTUdtZGFmU0NqcjBfbGFR?oc=5"
-    },
-    {
-      "title": "【時事金掃描】美國反制中共 北約戰機開火",
-      "source": "大紀元",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaQ05OQ19Lbk0wenN6UHZzMUk4MzRwNGp4ZVM1MVJBRm56Yk14bVRDWC0tdUtpRVd3SWNIMHd6enhNc01EdUdZbzM0ZmY0czYtSDluSWYyLUlSWThmQWN4Qm5R0gFnQVVfeXFMTzNDWVJsU29WUFVZWHdCN1hEY1d0ZFI3ZXA2bC1lVXdoSjdXZlJobXFqSFBfTzBDT0xsUnk0NldIZ0dQMUhSemNELVFfLW8wYkxUeEowVFVzMU5LVXRydWJHYUs3bWEwcw?oc=5"
-    },
-    {
-      "title": "美國專欄 - 美中關稅戰暫緩難解科技對抗",
+      "title": "美國發布新版網絡戰略：引入私營企業、強化人工智能應用並聚焦中國",
       "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPdUdyZDBmeGc3bUtFM2pWUUx6S3BDWHlmdm5pNEc2S1FucXdzTG5ZWm5UVHBoUFBlX0Y1cVRycUVxcGo5bWktZkxwSDhPQlRCd0kwb243NWZDTXJVbWQ4VWRSRkZ1XzZRV1NsVFRIcDVLOFM1blZKaU9SR2FXLW1WS0JZYzJ3R3RtOGlORk0yTS1jTFJPWThwLWwxTmhKZ2hKUk1wb2tib1ZPdDBhTE84RnN1ZVB4eDZENVIwc3FZRElBbjJGT2JFYlRnZXBXZ19hTUtyUzhTWHVQNmhvNks4THJJRGxJUHFxX0FKX09VdWZ5Mlg0VHdXZEpha1E5di0tck4yajB3cWYxckJQZExvblp2WVM2bkVWR3FGdWpJWVpHSFVHLXdUdFdFWnpfLXNwZWNxOWE5c0VULXgzbW1semYtZlY?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNcHRNM2tVLUFVWFhiNS1SbTItWF90TWhDMm00WFViYy15dUxYTzdFaFBfbHM0cnZvclctdlhYY0xfNDc5ekFLQ08tT09oYlYxRnNfWVRDUElWQjRjQ3ktdnkxcGpTNjJGMk9OdTZoNTB0WWlSTVBvOHpmZDQwREpyOEo1enpudF9oSTdrMlFBMWxJQVZjblRNb1BWT1YyNDJpTl9tUloyTXpyWXREZ3M1Nm00YV9PcEJGMmJ0Z2ZVTmpoS0MxRXhqcmZnRGItV1lRYW9DRkxGUFJGRURvNnpUQ1JmWjh1UTY2Mm1VbEMxdDFRdUtsV2QtMm1GQWQ3R2FVZkpCNjVReFNUOXZnTTE1Y0trUXpSZ1pIN2Q2NEMyZ08wM29BR1VaeUtpWVJYLUhRMFdxVU9BbHV6d0pJZGpQUlNQaE5PVldPd1RkcVVvMjFTcHVoTUJkNUNvRkNJQTRTc3hFU1lDQ0NKMXNqVklISDhjNVM1UUt6anZFakNzaUpBT0xPYlEzU3hIY2pmeXlidklxQ2dlNzdLQnBBSFNBVjlDZEktVGFuVmVzYUNsSnh1eXBXMU9RUjNZUjdwQQ?oc=5"
     },
     {
-      "title": "民間力量響應 助港企拓全球市場",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOamtIQzZTeWlidG43WktucUJFMVV1T1R1Mi1Qd3FyVGY2ZFdLR3hvTV9yOXNIeXpBMFk1N0dUT2dzVzVQTGF0UVlhd2ZsTkpnaFZBRWZ4cDR6ZlJRaWNXSDhEdHpXalRwWmhxZG5sMFdIMnNkdmRKVlpNemhqYzRnSEkzR0dVNWM1WnlDTklpZFEyTVNvdkxYR2tuVlBNQktKVGNKTUdVMDZYY2tfMjlTRWUxUXJpS3U1Yl9yQ2lQRlNqNzM4X3U4aDM2RjdHSWFzV2puTnFsOUdXVDNRUGEweHhuRGs4bnJXbHhaWlA2cmItc1Z1Vlp0NnQzRjFTRUdONUtOZjFHUQ?oc=5"
+      "title": "八分鐘國際新聞重點｜芬蘭稱遭疑似俄軍飛機侵略領空／特朗普稱華盛頓犯罪率大減",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPcHlMU3BsdjQ4MGkySGJES0tDclZHQW1ab1JmSllJV2o2UmNua2hpQUdzWTBkdEctMFRDMS1JYXFlRFd5QUUzelQyZzhicWlYcVZKVzdPay1LWk92MFRtY1lPLUk3VWNKLUIwRTFJdloxNDA4b05mSnNlcUZ3eFN3ekFVYU5XN1JXTFFJWWFEdXVHWEtTX2FZU0NFYjhmUGw3VkctU2xfLURtU3hsemtFNWNYdzFMdzNlNjFUWXhPLTBweHJ3UU1oOWN1cXZ5cDVLanJEbUJ3Qi1UTW1odDBDQ1dYN3hPeU5KYzdlVEduM1JELVpKMlN2YUtpNHk1dV92RGtLbDdRWkFGSzhWenR3UWhpMnlJQ1AzcVRpczZ6dzB0Y2Y3d0RyWU9sV21FaW1INjBEaVZXVnA1ZHBKaWRWenBJS3BDWDhzZ3VjcWM5LUd2WlhwOTg4VXV3LVJzV28za0RBc0I1RnF3WjlBOXQ0TW5SZlEyMURiMXFzbVJWdFhrVmNlZGtEOThQRDFIUUdPY1llZi0xNkNrMUZuRVpleEZJVTBienpCYThlX0ZQYldqQUVMWDdsc1BIc2VCM3VzYzBwSXdoUlZNU2wtVEVtRnNfWWdpYlFraVJmX3Z1RGZKZnVFaEZ3eUNWOA?oc=5"
+    },
+    {
+      "title": "美國擬削減駐中東兵力",
+      "source": "中國評論新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlM1VmUmNoRFI2eFd6LUFuSTRrLUp0YUVxWWg5dVFycHQwN1hUUXVCclVrZ2J5c1JWUmxiS2lHejlDT0ZObjYwUi15bTlscVhqaDdwZThYZ2wtVEJDOHRIZ0xn?oc=5"
+    },
+    {
+      "title": "美國稱中美貿易休戰延長至7月10日",
+      "source": "pathofdemocracy.hk",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLURfcDI0TDFId29TcC1xb19hTnFNTlU3SHBDZkhPa1hvQ2ZIeTNYZnJaeU5lZF81UUk2SlpaWjkxNEtTdW91S2MwTzI1S2ltb0FFS3F1b3Yydmo3UDl0OE9GcFBpWnkyR0g3VllfM01id3JFLU1kb19JX1ZDVGc3blpUbnNiRDQ0X01pVU1pYjFlMkI0OGRLanlYc2F4Rmx1Wks5UW1FR3pHRHlTdENXcFg2a2twNDdjRnpaZG1kM2U4MHkzU28xS1Fsa1JsbWFfVmlpcF9TaEFUamFKSUtQV1FJS1NjMVF3OTlCSWFB?oc=5"
+    },
+    {
+      "title": "暴雪強風洪水持續侵襲美國 聖誕假期出行嚴重受阻",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQak4tQ0x2NU9sOTlzaWhMcUNRMjBTejBObGdaV2ZtdTdETlVQb3Y5ZjFGRVNmVktpcDIxWnF0d0daYmtWWUZ6ZkZRaDNpT0RfR0FMS001Y3dtdHNtTFl5UTRLSDA3UnFIR0cyUVpwVll2Nkw0bUVyby1URFVLN3dDUFJ5SEluRE8ySFhlNEIyMk9TX2U4RXdnQ3YweUozcXJyNW5uYmhyT3BINFZQdEdkSll5Yk4xWFFCek1LY3BWaTJJbUJBV0JUWXlsdzRxSDdVU2FiT2F3dWlILUNnOUo5NnhZN1pTeUxhUEVXR09NazhIYzlMUDlYR2R1SlQ5UW1kZmhuNk9FZHZkQm1vQllzT3BfSk5YMThnS01uSElrV21mbjgzTUN0eE5LNm5wa2M2RWctOGJDR05QcERjX0JISF9FaFNERF90RGw3LVZYWXJEZkdBbGlndFFJOUxCMFNpZmhNWW5tb1Q?oc=5"
+    },
+    {
+      "title": "俄烏進行新一輪陣亡軍人遺體交換",
+      "source": "中國評論新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hNTJMVFdjVU56Yjg4TXAtdVAwMWdNLU5SWGFrR2JLUms5NS00UEhUQ0k2cXdDSDZTb3YyY0x6RXJCTmZIWGR5TFBsUXhMbVZtNkYtSUJkU1ZIMjlmV0oxS2VR?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "華爾街預計黃金2027年將迎來反彈年末金價預測中值為4500美元/盎司財經新聞Financial News",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMzhRRHZwWGRORXNscm5RVkdYSnRydjcwQ19mbW9IYXVST05WVE5ldUhUc3BuOXpHNmZ5UkUtaWRoTmxNYmx1N3dvSy1nV0ZFdFZ6SmhpcHZ3MWZCZ19yZUdWcllwUzBjNjJyc2tnRElRbnBtTGFJblpGSVFFVHZPYnFQTE0?oc=5"
-    },
-    {
-      "title": "通膨升溫引發升息震撼 華爾街對2027年佈局看法分歧",
+      "title": "美股百年數據出爐 九成主動型基金長期績效跑輸大盤",
       "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQbHkxdzhSU2hGT3pUbzBJYlFLbkVrYjJycHVJenBPSUJXVldjcmZLTmZPWVBxTklZNTBWZXA0Zm1UaUdNOFZHczI5eDdhNkhQbUxWQkxSN0ZLd2g5WXVQazRhMHJheTU1WXJxd1NNcEYtSVI0dW9MVkdHd3RpdlIxdnI3bC1zV0ZFR3V2N0tFSDdldnRDNFNZQVlWZ3BKNGNKWTMzckZna1dGWlFSYVotSU9nY0FPcjVJdC1FRXlzYTRuaEVYRXUxWUVzdTZWSkd3YUhmYUhIak5yczJQTlNzdmxXQ1A2NU9iNTZMcVZ3TTFLeWE4ZlJEMVNPQlFCWUZOODZaV1RSeXprUlVCU2xleFJmYXBMWjV2enJLcUlUYU1jZVZWd19FUzZpeXkxU1lpanpGNHIyNDROSkV1ekJrdVVtQTlhWGVSWnVaTHp6aWh0MVBTNTVmNE51NDE4UQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOcWxyakxIX3RkZ3ZEci0xdnVwTHhqSm1xXy1tME9xYms0TnZDazc3U1ZyVEJpY3dzZFU4WDFvT1gzbmtqTzBiQW55eXZRSDRGVzNZcXUxZWlyMnJqX2NwM3ItT2wzczI4angtVmpibk9oZTFtV01XSWdmcUJFNDAzaGpBZmNGU3VLTFAyQjAzazJMZHhSNkhHTmlMN0VTdWZ0WWMyR0ViS1FIMnloZUFScklaUmdUWGFGaEJoazVzaEZ3T3k0MGFkZHM4a2dPVmk1ZGw4TVFqTUlfOGZUOHo3WDlJR3NDQVZyTG1CLVU1X25rcWtnM2xOZm52VUk3Zno2MHp4VHJORzBWRjZkUi11TUN0Vlk0LTEyZVpubXhMM1dYS0liOGQwYm1aUUg2dHNDZ2l1SlVIcVpxSFVBY0Q5NmFZNF93SUE4MEtqWVBiemJsSDhsYjg5SXlXUVE4bmEwakxXa2gyV2tudUg5VW81WQ?oc=5"
     },
     {
-      "title": "華爾街看明年美股掀多空論戰 AI 交易仍面臨兩大考驗",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YTTN3MnpwVHhJQ2RtamducVJkWE90S3JYalNJdnAxbHUtUUdIeEtCLWhpMnZGRW5TQktYcEtYcUlNZU54d2lTb3BQdmRBa2NFWWRQUTcwRmw0ZVlw0gFiQVVfeXFMTWFZellHREgzTmgzVFo2V3hvQkF5b2VjMnBoUV9UeXB2eV9zM3h5bHJsLVVBWldCSFlZeTU0d3V5ZmJha21qeGdvQllHVVZmU2lkdmtZa3hENlU4aXNrZEtwaUE?oc=5"
+      "title": "NAB提前儲備銀行降息預測 下調房貸固定利率",
+      "source": "大紀元",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02enQ0c05rUlRHbDNLTVF3RXFCSWVsZ3dKTkF3VWhTbWpGazQ2S3ZrYy00WW5rb09sNkducDVRLUVLZW9YSDlPRXZRSElPOFg2M1RQZGdYRXpXUUJHU2pWSEtR0gFnQVVfeXFMUDJRQmdBYjRiTUUzNkdKR1pxU2gyNE5EeFZYSy05dXZadmNndlJjZ1RMZmRiSk5ReVVuRjgwQnZwcWxqaHk1Ykp0aE93dlhlVDczQzJrNWF4ZTBGMWx0ejFmZHBOVF9Icw?oc=5"
     },
     {
-      "title": "美股百年數據出爐 九成主動型基金長期績效跑輸大盤 - 商傳媒",
+      "title": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JNzdRYUxWZ2NsUjJwVXk0X2xzRmRUZXlRb2E3d3dDZTRibzlWQ2lvV3hvU0x4S1FzT0tWaGRwTzBPMk9lRzR0cHJ0RTZ0S2dE?oc=5"
+    },
+    {
+      "title": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6% - 商傳媒",
       "source": "商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxORllyY0h0eFlkQ0FKcVR0NVQ5MzVWWXBNakQ3ck1YOU9WZWNYeE5KMncwT0lzLVNKX0s0eUNFWW1yVGlHWFB3N240NUdaZXowWUdvb2lFdjVaMklvRW9OaGtOQlRLRjVEYXpUZ0Z0b1FQdEFrSE9ScTF3aVF0T3FRRW10TUUxRXdVTVBFdk5sZUE5Rm9VTHdZX1pXdkNzSHdFSDgzX0JXaXJYN1NsMGtjWElGcnNGTjVyWUVkWGZPeGVtTmVreHVobXNib19NN24yOEdwRF9jSEFLYXR3RnhDRGRnNlNBZU5JdUNfVGN2LXhJeS1sRlpsZ3FteGI2VzJYSEtfbU1xR2tpd3lKVHhHQTBERUVkNzdieklJNEp1cVVaSUFsaFF4ZnViZ1FQMTQ5YXM0NnhyRnFTS21LazVBTU05cFo5ZTF3UzJxUzJ5eU4xem5DaWpzTHB3b3czOEpVSG9Pcnd6dHJDZzV6UkRabV9xOWJza1k?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQcDR3RnJKd3BSMTBwZ1Ixd0l1ZlVoMlVCQVVPU2s2WnljdmNiLXRaTThON1YzcXpBUjBKQ044eXlRLXBQQXFocUZTa2lhVGYyU0xvOUh4Z1JGMjVSaWRiblR4dFpWN1ltX09CT25GclpMRnpidHZEbTM1cUhKc2JHalo3a1dSaV9YaThjd3FfUUo0ZW9YOWxIUkxWb3ZrWlNxazNtNEFJX09VMjZPMjZsVHQ5ZlZ6cTdwell0VG9KRjNyV1ZkNkVOdnFkU3JOT1Z6YkF4aDJSVW01R0VxdUtmTDlwVTZxSE12QUFLSGM1WER4NTdzX3VraHVpZzl2U2lnakliX2pEM0tySzQ4U2VJYkdiR0dGRUM3T1E1MUpiNFAwZ0Vac0tLVHR3bVdxcHlWLUpkNnR3U0F0VGt6Y0FURF8xS1I0NTd1dGVZcnNxTk5FQ2dlNDdOTUNwbGFoeFoyZXlqS2RvMjZUaVRQTXZsWk5sYmItRFdvbzFuRVlYZlo5TnNQMWdqSk5Pa0xkRDdLQ0xxVVZucw?oc=5"
     },
     {
-      "title": "金價將創13年來最大年度跌幅，華爾街預計明年底將回升至450",
-      "source": "群益期貨",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXE1YmJoNDNTT0FsNVI1UndObUxZaDRTMzdNTmhra2pEaXdHelNpeEsxQjlmRXNpTU5mN2dCdFJESDlWOUlRa0U2M2JybGlZdmZ2VWRRc3FXNUJxVW9PMERqalpwY3Z2UzhNejB0OFJsSGljNUpvelRMT0F4XzBmZkItU3ZsWl80U0l1VkpfNA?oc=5"
+      "title": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJVm9JTk1aUGlrV2JMVC1OYWpPYUl1WHZZR2JfMExCdVlFQTFCZ1M5VW9LQ3JMR1prNnRRdEoxanI1eTVvaDhlQ3dYOHV4X0k?oc=5"
     },
     {
-      "title": "烟台德邦科技股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
-      "source": "富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVBTdWVoMVBzZHBNUHBwek8xLUJpeTRtTE16bWItYmdILVJKcGtoSWt4UzI4NWtoVkk3aWxnSWdTbWRzSmtYcmRzX2VIbGVXQTdmeEZjOXhTUS04TE1FRFlPWVFCbFJBckQzSDlvaHpROGNIeXBuT0JJNER5N2hyMXFUT1hJMEs3RzFZand4dF9Kemp6X3RNS0JhV2hCQUpnVHRlTGNMUQ?oc=5"
+      "title": "1.1 萬億美元！加密交易所開始搶華爾街的生意",
+      "source": "PANews",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVZKMnZwbDcxOHZQR3R4OTJPWUF2QnItSWtEZnBuX25RTzV5UGRNOGVKQW1PaWhQU0lVWTFLdC1pTGNHUzJZWlZOcXdfaVJwbmRjeE5RREgzQUdHcXZyV3l1dHJ5NjhPSEY3UElVaWRzbHh1MWJzNFpna001ai1nQVU1NnlWQQ?oc=5"
     }
   ],
   "events": {
