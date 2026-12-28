@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-27 20:55:58",
+  "updated_at": "2026-12-28 07:15:30",
   "gas": {
-    "current_label": "12月27日 (現行油價)",
+    "current_label": "12月28日 (現行油價)",
     "current_price": "144.9",
-    "predict_label": "12月28日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
+    "predict_label": "12月29日 (明日預測)",
+    "predict_price": "144.9",
+    "trend": "→ 油價平穩",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "凝聚多邊共識，攜手應對全球性挑戰（國際論壇） --新聞報道-中國共產黨新聞網",
-      "source": "中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IbTBHdmpsYV9yNGU0UE5sVm90NXdNVXhqVktLbDNQcS1EdFFqTDVYb2xFTnVnTFdGdUVmZV9fZUxVc29tZzg4RmFCa0hFRXM1dUhQR3JIWE5qVE9ma1dEQzhLb212b3d1Q2ZNbzBtTi0?oc=5"
+      "title": "美國突襲古巴 特朗普：美軍投32枚精準導彈 古巴譴責侵略 (17:42) - 20261228 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPckxYMllSZlRBbkxrbE1wdXBlV2pkbVVOTGRJV25MVkJZelE1ckM4cUdqVVlsdzY2VWNoMnpNb0luQzJaOHl3MVdqZjQzemRZb2VfTkt0blBEak5GRjlJUDRqN2NqY3lRWWVVSklRcUViX1VSMG5wOUw5eGl6dmFCS0dxbW1iaGZ5TjdPeVhkamRZOTFYWXJJR0d5aWNtZVVPWGI3enlXNDdqQ3RpX3UydGZtZjN0UXp6dUJxY3lHRjZSdnVVNkZWa3JKbEM0VmpLUFFIdEk2UGhISl9uZ19KaERiTkt5aVFVeWU5UFZya2UxMDhMdUtCd0FUREdRTlhJQnVkNEM1SDczb2JXSU9Jd0hyd3RaWjZpRDktZWZyamNRSGx2NXF6WGt0bHRmQk15bTFnaThZdGNSc25NRmFuWHVweEpWVXM5QUZpeVZhMm16ZlRXT2VZWExvNEdCOVdZVExJN3pjWnlvMU43d3pUYjVUVlJfcXlHdEl3TzJKTFdjMUZ0bHJ4WC1iTGpoZ1lsMkZBRkZmWDZONkhSWkEwV2dqOEpkUFBMcFE?oc=5"
     },
     {
-      "title": "川普對福克斯稱美國有機會解放古巴 認為古巴無人機和飛彈構成威脅",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNRVU0QXRyVjB2RlZmS3c4NkVOSl9BUFk5Y2E4dXlzR0Z3ekFIX1V5N3NfdEhndXU0dEZsdndqUXQ1SHlQVjVkYUEyV0kyVVVPUURPcmV0RGFCNlZOMWJBOWRBemlpYy1UY2xkUG1YLWdBLVJqUnZZY2RJNFZGM3FXQTZSbUdTUk53YW1FZ1pKelRHdlVLMUxFQWRjX2JOTkFnVGVWekljdGdROEs0RjBwSDNKOGVzSkN1WFJhQmlNNF80eHREbU85SGVhTDAtUWpYUWx5NFllY1ExZF96ekdESkJWUkF6aHM5QjdERmNoUHhHMVR6ZFdQMWhicVBqaGFNQlFrb3hhYnp4MUI3QktGWEExTFZDNkpMVkc3NEl0OERabk5ON3p0LWhRc05DaGtHbW9LT3hjSTIyWUtrdFN4MllIOFdWM2V4cldrdmVpVWFHSW56Uk5UUlRzVUNiOHo4dHI5SkJmeHZ1ZHhaRWZpeDlwdDB0V2FxWGlja0tTQU4yd3JhelBJeW9acnp2dGJYZlZzMkxEMWxoZWVFOVBYaG9xTUFHOGNpbldhcVdVYUNHWEYxbjFmVEtpbDF2d0lvcXFkbm5HZw?oc=5"
+      "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴斥「違反國際法」",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZGZySktXWXFIclp1TXRBZXR2RkdGRFRua1drZ3ZnMF8yUVZJUC10c1RvRFI3MERWbmVUbURGbG92OEVLYTA3ZWd1aXJqN0ptYTZHSjJpM29yYlY3dGhqcEpWMjZaaWfSAWxBVV95cUxOMkNNTkRjSVcyeUhKa1J6SDZaVzQyLUlPTTJoVExMeUs5SlB6RVoxUWhJa04ybDllYzlfc2Y1NVpzNjFZRVBCOW51MUZ3SDY0eHRmUTlxak5vNjlyRWN0Qy1aWWx1Ukx2TXp3cEk?oc=5"
     },
     {
-      "title": "帶著不安情緒迎接2027年 美國民眾大量搶購槍支彈葯",
-      "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVb2xwWFRiUU5ZaWxzbVhScC05NF9UVG1JeS1kTlhjeWVVZVpKaVo3R1JJejlJTVR1T2hPbWFndTJfOTQ3OVEtRUZMMnFWX1FxUl9mNFNqZW80UW1uRlpjbHdOWWxrVEpiRWNQa01uQQ?oc=5"
+      "title": "川普稱美國已對古巴發動軍事打擊- 紐約時報中文網",
+      "source": "纽约时报中文网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RlhTOFFFdm5Kck1SSnRlRFUzSnQ1YkFnenAtaUduZmx1LXNqZ0NZLTc2ZWNjOC1waTY1VjF3M1JLbG92ZmU2aERQYXhmcWxyS21nb3REZTViNXdnX3VfS2poakdRWjR3QVJ5RHE1Y3o?oc=5"
     },
     {
-      "title": "2026全球百大美女排行榜最新出爐！最美星二代首次登上冠軍 呢位女神成唯一港產女星入圍",
-      "source": "UHK 港生活",
-      "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOZ3BTYl92TFRBVm5Jd1hNdXFBdUY2ZndvRTZTSE1tWjAwcnNKTm1xYVhrbURVTklQX1E5MWxZZmFITE1KTldLZTdyMHR5YjZPT1RXbzFrMVNtclJnbWdnQmt1YnJYYkZid3o2OERlWjhRcktWV1c1Ri0ybnFiZ0s2UlhzbDJkWnFveTN6bmtKMm9RdGVrZkd4YUhWZXI4WVc4UkF2WUs5RUZfVWFVQ3lsUFByWTJ5eHIxQ2dfY3E0QjhBa3FOUjE1LTBNU0ZWd3hCZXhmX1Y5bWJwR3lrOFFtQ2hCLWdVeTFiUkE4RkNHMEwyY3pNcWw5TlpqNmRtUkJkUkxzTkw3akhreVBySnlDZ2xJS1ZITTdhel9scVcySjVmbTZWRFVvV2c0SnRCZTN4eXdGa2UtUTdXbmtfVnhjcHBtTVBYUkc2alQxSk1oZklFOTVPRVZmWnFrenlOSnNpRjdGdWhnSVZKTVdQREJIY24xYTdsNUluZml0N0Q2LWJHNjlqUHJSem1WVWMxcmVwUkw1Mml0bGRDYmpVemEtREdKdDlKRUk0eklERS1WeWlkcGc5bmtNVTVDMlphemFCX1F4U2ZwRlU2QXc2aTlDMktaRVV2X2U5d21LWmMxVVkzVldTbzdDSEZPOGlsYmxNdTFwZVprWHFOT05jaVhISmE4cEpseHJXaGllXzVrWEdZczhoQVA3RHhlQjlnRGc?oc=5"
+      "title": "宣佈襲擊古巴 川普稱美軍隨時準備再出擊",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ3hROTE0OVViU1FSb2hJekplWE53MENseGp4bzYteFRFQTBlX0xTZkxrRnA2UG9YemlsaC1fRTU1RGUzZzVCcEZWMENTbHI3WXAxVUpOckhkaGl6LWYwTFBGNC1PcVAxQTYxYXN3QmV0ZVFBUXRyWkVoc19YZWszWGtjQkg1MU5zRW9ZWlprTzRRUGt4TUdOLVRiV3Rvekk1WG54VWJFLWZjR2xfNV9jLWRLSkxhOFB2RWxESjZYa2xNejRGWEFLZmpwQ2hyUjgtbmZaZ3BKMzktXzVKbFFLZGxUVU9CWXhqNDJxbnh2eGhmRTVxbmMxU2dYUDYzLWVFQVhSeTVLTWI2M0RfaE9vT2FxcUgzaEJXY2tYT2xOZ1hoNmNSeTJCanNlRVpCZUliNWxN0gGzAkFVX3lxTFBGMllUdkR1ZC1ONDlxZVNtdjg2QWJpQ0x4MEtLUVFoUWxERE0yUVRvdGJ4TEl5OHVCTkNOWmpfYTVyUDBpdHA3a2plS2lnaG5DeFlucDJNUzZBU3laT2o5VTZpaXdYcEZDSFVEbW83Rzl1akc4OUgtTWllaVdYMk5iMk80dGdHNDhURjVFUTUwal9KR1RIMlVMbkd1WHdDOFJmdTd4RmdYT0pPT3ljb3lDMDJwYi12YWtaakdzWnJnV1haRXg2U2szQnJBWFJVaXhqVjNpTXRKTzB4djk3OE9nOTNNRUZjdE9qcDBfYjh3SUVDSlBQWHFxVExRYjI3WGFPVnhKdlF3SFNVejNuazFZenZldFhpMGhrUmlVVl9SSnYxUExfYlZMRm1yMERtRFI3Q3M?oc=5"
     },
     {
-      "title": "古巴外長：找藉口是美國政府骯髒政治的一部分",
-      "source": "中國評論新聞",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13dWZkLURLbDBMRlNlVGpGaFpFSmJrM29rMk9hQ2oyT1NBb25DVnZwMXBUY2lSeGFkMXdRbF9wVHh4SUJCWm04M3RmWk5NanIwMlhWZFBIT3FPODV5Qk85SWZB?oc=5"
+      "title": "美國襲古巴｜伊朗予以最強烈譴責 俄羅斯斥「無端侵略」或影響俄美關係",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11eDZUMzhVaE5tVTZxeHdVUV9hd0JpQk41cUNMc2ZrVXlJS1VrdXhsY1J4RlBNS3hTWVZXREdmbDZRN1ZJbjRmZHBZeTRfSi1qM01IVERjbUdLajRESE5hNlNua1hNTk0?oc=5"
     },
     {
-      "title": "特朗普稱「聯儲局是美國最危險敵人」 不是中國、俄羅斯或其他人",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQa1kxTmFkT19mVkFYRzRYWXk0TGNtMVJHeC0yNVRUbVoxVl8zeFhQaWNYLUs4NEpRcnFMOVluRFpSMTBzaVJvZ05GeW5lbjZGWGoxRmlJa1Bjbk1hUnRRV1ZhYUpNYVg2aHZCa3B3Q0NHR0pGR0tnV1ZEYTdFb1Z5OUNQRmV4ZDBxOXVFbWJGc1VhVDZQQmNSVHp0alRROEFKanhPazFrM3NGemoyb0xIaEpicklScGJzdUhkOEZzQXdyTC0tUkc4Tk5XN3k4OFFMXzlma2NuYjhDOFc4OE55VEd1aEExQm1yQmxYZW9aR3lJNVUtUnY2VkJXT01PaHRaRjBVNzlpUzVWdTZSWDdSRVQ0V1hqR29JT1IwZUNyOHJJNnN4bEJNdTdjb2dRWkp1OXIxQ25DdkwxMmZHRWVsT0U2MU9uUFhIcDh0UjBjVXpudXNUSzZFQkdOVVpTV3lUOEtjZUVKaHNjOF9xN0p3Q2pJU25xUjlGR2Y5cDlCRWRhcm00SnlSNERWRURhQ2puZVZIYVJ3SDJWb2JwV3M4REowMDI3cjA5UTJzUVB0SGpzME01QVBrMzR6dFU?oc=5"
+      "title": "時事通識｜中東呼吸綜合症",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlQxazRPUi0wRTRhOTBJS3ZQdzZRdzhIcnZkNGhIdjQxeHA5U0w5RV9WU2loV0k5eTFXZEFBaDhyVEQ3UDVCblVtUVlZTFlxVnZmZUtKQnlXVjJNM054dWVYTWVyYm40NXJPODh1RmxRWHR2RHRFVi1XNlNUOFRWUktuSkVLZ1hVanIyNXBlZWlCQm9Jc3E0ekNMVHhvS1BrVXktbDg3eWxkSlkxb245SEhwRDQxT0JacXZsYW5WVTVMV3VZUmdnclBtRQ?oc=5"
     },
     {
-      "title": "日股下跌0.3%，投資者權衡美國芯片出口立法美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlBGc3BzWlVWc0JsUXBRUzZuSjN2MHhNYkdRTDZUMG9GV0s0MVRONWxja2U3aUF6aHUyd2dBRm43cmxhZ1poTkx2Ym9hMlI4NExHc0VvWjBKOUxuWU90NDZWWnktNG8waVI3V3N3T3pJVFdXNWJKTUNUeWNWUzYwSGhibllPeDRDSXc?oc=5"
+      "title": "中大研究揭示全球流行的食道癌類型因地區而異",
+      "source": "CUHK Communications and Public Relations Office",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNd2tldTdQV0JVWGU4VXAxamxmNDZDM3Y4RlNycmNCY3hobUFvWF8xTDBsWnU2MG9MbTdLaVpCdjFBd1R3Tm1RT25SRXdfdXFWVjR4dDBtLTVsQWtzekM2VERXQ1BxV1dJODF5Zm1rZEdrVGltR3pxdFJPVnJxTFA3akFKXzlZRElzamV0WEhGWWpaRHRjVzdlVnJNd3E4aGtMNi1KRGE4NkMwYnNVVU8zSW1Ncko5YS1HcDhCRWVrVXBuemg4MGxrRnB6ZmdKYTZpUENuWFM4dW5zZnk0WU4wekpxVTBIWk1JQ2huaUJRZnVscElxVGdtQk1lVTJreHlrMGo1QzZ0NnJTUGFVOFJQWWJZOW82MTFDTlI0RlBQWVFGdjdwcks0UENhQlBLTVNrZVI1WDM0QUg2RVowRmpKVEFoRnJCVVQwSlNpc3cxc2JXS2E3?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
-    },
-    {
-      "title": "聯儲局本周發布12月議息會議紀錄",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLSGgtWGNUSXdYYWt3eEpkMlRmSXVyVGFHX01OaVVNRjFGQVl1ZlR0MlQ2dzRYR2FuVElvN3BJM2lxQ2VQSUozSEVvTF9lWlpMd0tJNlB5SU1BM21hdmxhQWJRTkZ5Ym8?oc=5"
-    },
-    {
-      "title": "報告：美光(MU.US)今年超越英偉達(NVDA.US)成標普500指數增長最大貢獻者料英偉達明年重奪榜首",
+      "title": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應財經新聞Financial News",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXBIWklWM2EtNTROWFNIR0xDOGhuYTBtSlNhRTR6SjhJV1IyYV9HSTN5SHV1Y1NLNHZuWnJ5a3hKZ3VPdWEyUktLamQyRVlEVlNxMDJLUTBkUlNlV09WRGU3N2hMWUVCNTNJRUw5VkR4T2dHRVVUMG14NVlVYWlTNTVvTjFVYk9iWGNxdDRMUW92dw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHE0RDJ6MzhjMC1uN2xkaE90a1BVUDJHRF82TlVCQmhHR2plZHp3NlNwX1pFWFZZTHVLZ0tJUnQweEJlUEhRTWpzWVA5TVNSdWEwMkoxVjl3bjhSckh0ajMtZG5UWndjeVl5X1NoWWhPdDlLbndFZXdBMEw4am1MMTlsSWg0UQ?oc=5"
     },
     {
-      "title": "特朗普指聯儲局為美國最大最危險頭號敵人",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMUtVY2dWRmM3VF9mZGtsUkMzN0xCT3FVXzFJRXBiVVNwUVJhMXZWUk1VRUNtaU9rREhZWUVMM1JpanBTM3NXUDRrZzJOVk04bUhpSE1BZmFlcHZkRm5OWmNyeDhtcXJLd1VaRU1JYWxJZVRIODZUVUNoaVpHRkVUTkdvM19yV19rendDWDZsM0JnUTdYcVlzc05TbUpmMmIzeGRGcFRCd2NPcW5iWUdSbnBMYU9BaDlHUlEtUVRGX2RDdzB1SjUycWE1U21xbW9fZjZmZ3h4R05uUGxTT25YZllKbjd6UU5vZFZQNVJTZFNoV3h0alhvcnZMSUZQQXhKdV8yWlBFdnZhdXpYUm5Ba0phaWNwQkx2WXVWWkZSN3VON0VGaE5kVkFmZw?oc=5"
+      "title": "【01智勝投資講座 - 開局篇】2027最新港美股布局、ETF及輪證攻防",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQR29LQklwa2FsbVc1b0NFbDh4V2JURWNyN0JhZS0xYm02YnpIcHhaa0pkNUJhV3RlVlpuWEZPLUVteUVMOXVHelNNZFhiM1dKQUlNTHFPUHE5c2Q2UWxDeTFzUGRCa2RvNUtjS2lvQV9MRW1FUUNwXzRrVm9ZdHFLMG44RmFpMTlpYnhtMHNORkxzQW9FRXBGbl80VTB5WFdvV1N2eERtVnZhT1N1aWpGRTgtdnpQb1E3WEpneE1BaEVqZHVXNUdRM3dxa04xbmxEQzZZWG5ncWFoSmRRLUVYelVwcGx1RTVoaDE4UFlMVHhWbVZTaXhqdENhYXgwcWpoTFZnWGVVOWpDU3BOTjA3VDhIbThDQnlZZm9uaWVuVG5aZlAzZ1dCM3J6bkprOFZyMHY1N2E2aFJBR1Zxd1BISU1CejV1WnNhVV9TNzNiQmt3a2kydWlZVzduZDV6blFDcVNRQ1hXYmZCdXg4eGdPVVNwNjhsVHJ3ajVZU2dPbUlwdw?oc=5"
     },
     {
-      "title": "特朗普稱「聯儲局是美國最危險敵人」 不是中國、俄羅斯或其他人",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQa1kxTmFkT19mVkFYRzRYWXk0TGNtMVJHeC0yNVRUbVoxVl8zeFhQaWNYLUs4NEpRcnFMOVluRFpSMTBzaVJvZ05GeW5lbjZGWGoxRmlJa1Bjbk1hUnRRV1ZhYUpNYVg2aHZCa3B3Q0NHR0pGR0tnV1ZEYTdFb1Z5OUNQRmV4ZDBxOXVFbWJGc1VhVDZQQmNSVHp0alRROEFKanhPazFrM3NGemoyb0xIaEpicklScGJzdUhkOEZzQXdyTC0tUkc4Tk5XN3k4OFFMXzlma2NuYjhDOFc4OE55VEd1aEExQm1yQmxYZW9aR3lJNVUtUnY2VkJXT01PaHRaRjBVNzlpUzVWdTZSWDdSRVQ0V1hqR29JT1IwZUNyOHJJNnN4bEJNdTdjb2dRWkp1OXIxQ25DdkwxMmZHRWVsT0U2MU9uUFhIcDh0UjBjVXpudXNUSzZFQkdOVVpTV3lUOEtjZUVKaHNjOF9xN0p3Q2pJU25xUjlGR2Y5cDlCRWRhcm00SnlSNERWRURhQ2puZVZIYVJ3SDJWb2JwV3M4REowMDI3cjA5UTJzUVB0SGpzME01QVBrMzR6dFU?oc=5"
+      "title": "瑞穗分析師Jordan Klein點名2027年科技股最愛與最不看好標的 作者 Investing.com - Investing.com 香港",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEcXN0TTFHOGRhQV9tYWY2cGJyZWRfX3J0eHV1d2NVYnV1UVp5Yk9TbWh0LUJqbFpqY1NLaVRCOUVxWDcyTjlHSE5lRmVMUWt6bDBjeXV5bGdmVU5JQjJ4bzVPZUJ4V0ZFRDRQMjBieUY?oc=5"
     },
     {
-      "title": "【美國息口】特朗普發炮 稱聯儲局為美國最大兼最危險敵人 重申美國利率應全球最低",
+      "title": "【美股期貨】特朗普稱美軍對古巴發動精準打擊 道指期貨跌129點、納指期貨跌1.2%（不斷更新）",
       "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxPSy01bVhoX1NuYXFFMUdQUTFlRXVaemoxVDlvMGlFemJjcWx5dVpKQW5mVXFaSXhHMTdXNXl3RnFKSVhjLXF0aS1HWC10SjVOaUo4bVBkYXJRWkpZTDdPbmUwTTFON2RZVEdaeF9LaHpUajdib1R2UFhxamlpcUdlYmRJT0oySEtwa2ppWW1jdFNSN1FhVmcwM0NmUThQNGtDbXNxVFp1Y2lSbmUzWDM0M2hRVThTQlZRVDJwanFhU1ZDczM1bjJCem13cnBIVElrdHRkN21oaGtXZm44aWdmOTlDOWowY3h2R0FfbExJZmNLc21WSmZhZkVHOFhmenBEbUtEa1gzbjJELU9qV05pYWt0WkhRajlpQ191RzU2NTQ1OFFnQTZUYzlEYlZPNE5mTTRGakVFQXdTZzF6VDBJVkhEanRzZnB4d3UtSTZHZzNuci10T2RLNTNZd0ZtNTlUNnhMMVNpYWhSVkdGZmpwVHpqR3RCWnA1NlFXVGxHMGhsZ1Y4SFNZOUpka3l0OVVYQTY1TjNmTnViNzJzOUcwTWtoMngtclpuS2R0Y0dHUXBxZktDeEhwa0k0ZUo3d3V4UUlZSjhRZXpZMVgxM0xKRWJ5SzN5VDhxOWFaQWhSTlVZSXZIc3B3bzE0dFdvR05sODNBZGY5OThtaDhWV2R4NXUwX3BEUFgwQVN3cnNnTVhsdDFtVWR3Y1cwaEoxcGxRZlZwQg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPQ21nQS1OU3dvQlk4T1dUdVVhc21rYjI2ZFZwNUxFMC1fQTh3VkxUUUlFWWJfSXJZUDc3LW9ZNlRrRDg2X2hybE4xR2lEUnF6aUNJV3hYV2R3Z2E2V1BGZFJYMUxhdDJ0b1FWeFd0MDdOcV9qSXAtQU9seE56cmhHeHFnUTRqVElVVUFhX1d1YWZPTzVHdlNiWXBSc3RVZ05hdy1JNEwyS3NwaUxvd3l1YUF0V1p3QXV4NUZIUzdudDVCdE54cEU1cU9ISUdfYWFabWxFZnl3QzU0Qm5sa3ZYY3hjUFZQMWY5NGRSVG55ZzRNMEhOcXZIZVNRNGZpOU1IOUhUUEhVekJnUlJiZi1CZDlDeS1LN2NicGVZRUJjcjk4VFFzTklPd3RBcmV1ZFhKU3p0M2taeXRKUk1VMzhEUFRoNnVTV0owN3d5YS1lRjBaRkcwV05CTkZKOXhnNGtrZzRUazI3R1dlanNVWFZPVWxJSW56bGpkUElVdVBSUWtMOGtaNE1FdW9vNXRiUjNrSFZtcjFvcXp4NE1FV0N1cjNsbEgxRHNaZU41VWdWWEdUdF9NTHZqMEVHWDdNOHM3VHRKcFU0LUZFMkpuTEF5UVZWMlhvVl9CcFJnenNFOExYYWRtSktFbi1ZX01VUHp2U3ZPNnl2ZGcwSnRhMjRuelBocm04aWRHXzJNMmVBZzU5bDJ5dlR3czMybFJSTjdhSDJtUmJuaVpaRnNMRl9CbXptdFFYeVhpMWc?oc=5"
+    },
+    {
+      "title": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWc5eGlxelJlR0h5VHhrb2xNNFo1TnJOZVh0ZDR4a1V6b1dYZl83dTdJeXFKeUhOOEJLU05GN1hSbkN5YWNuM2dYcTR2cktyd2N1akJuN09tVzNfbW8tZnpOZTQ5ejNBSm5QWGdEemxzbUtmY1Z5UktKaFRCRWk5S3BlUE1OYmhSWnZZ?oc=5"
+    },
+    {
+      "title": "美股前瞻 | 三大股指期貨齊跌 美軍打擊古巴引發避險 OpenAI被曝營收增速已放緩",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbF9ZLV82bHZRNzR4VXFjVHYwMS1EcTRVZlZRYUlqWFRtME1CZVA3V2N0d3JWd0pKaGJMVlhzSWwzOTUzTTA5ZEwzSnRPY0szMzBsdWtJYmRnejRoWGtkR18wNTI2bnpST0wyZThOMjhlamN0X19URUFwbE5DS1ZETV9OdUw5WkFjRmJKVQ?oc=5"
     }
   ],
   "events": {
