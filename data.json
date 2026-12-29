@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-28 23:07:11",
+  "updated_at": "2026-12-29 07:15:30",
   "gas": {
-    "current_label": "12月28日 (現行油價)",
+    "current_label": "12月29日 (現行油價)",
     "current_price": "144.9",
-    "predict_label": "12月29日 (明日預測)",
-    "predict_price": "144.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "12月30日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "川普對古巴的襲擊考驗美國在西半球的霸主地位",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSURiLVQ4aWFxOHRuRzRsX2hBaE5ldXZ2bkJZcWttT3J3S013WTk1amNMTHNPR29XUnhRdUlQdUVmSllEUlJuWkgyQWF1RlNaeXk1Z0xRYnIteng5UHgyNzluTG84U2l4cWNYYWd3elVJSGdVZ3dpZ1RKejF6U0Y3MFRNaHNvNkhXc0k2Y3VuOU12SmlhNmpWdDh3blZEZmNqY0xfMXh3TmlBM0tBOVZPQzd0dWhESVNGZ1ByYy00VU5iUFB5Rm1HQ0RodVVvV1hNMXBUVWhyeUhxVTJlYzhoUFNxbEFueDc0SGdETEtfWUh3SDlMeEVfQVFmZE9GTDFwM1FnN01xT2lxSEF5NExDVHJUQTRPek12aXV6X2NYSDZHWm01Smw5bGZaU2tfM20tYTZpTDlvNFhlNlVlTXVmM2NiYWM1bEVnMHQyYTUycVJMM1QzcFdFWWx3?oc=5"
+      "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUeGRWQnZ1UlFhVTZBUlI5WWJRT2QtWVVzY2lsMmtrVEtBRDVxMFBoQ0RxQjI0b1NMVjBnN0tlc096RUZFQ0hDbFZIQ01DVGtBNjFVNml6UkRqMy1xNzVvWUlQY205cTDSAWxBVV95cUxPQV9Za2VjNTg0RmNJVWlabUhlV0ctT3BfajVlTFNBMnhlc0NWVDdKZzNRSzlsdkNYR0dwSmJYdmp0WnFweWo3T2c3SW43eFdpSXJ4ZFBBRDVPTW1Ibl85WmZOZ0hJSG1hWGE0XzE?oc=5"
     },
     {
-      "title": "美國突襲古巴｜古巴國家主席：永不攻擊美國 拒壓力脅迫下與美對話 (09:33) - 20261229 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQZWFqcU9qbGttSUJaZDU4UUZaYmZmaEpfRW9reUtMbV9sV0dqem9qZ1lFWk9UV19CZ24tS3lTbUNIUGt2d2poeW81RXNLblFGcVI3LThDWG1NcmN2Q0psVndrMG9OU2FaWFhBekVaSGlyU1pXbHdCYnVlVDJGSTFfTnhxQ3dxUGdKT0hXc1ZNbXRGREtWRmdUUjR6OTFXVFNUaFI3cTFIbkJieTVhdjV6dV8zb1R2N1NqU1hGSTJSTXh0Wk1oem53MjVmY0pEb1FrNXpKQ0ZaQkU4dmZOLUdPTDdHckUtTDc3bERWUkEyX29uQUFDM1pSRmg4alFtdzJ4dlluV1pmQldCNEZXOEIxQWYyX0RrMDdVUUlLUGdSZ1hyRF9yTER4WHI0V2lvM0dQQlRoVHlqZGhnWURWNmVJODFSTHJLMWpOZ1dKSlJFSTFpSFcyXzZKdjRJZUNNdmlnNl94Rm5VOEh0S21HWklkTmp3Nm1vTUk4SjBPaG16TGhEbm15Tk5Ia29GUEFpSUc0YURfTEh2TFROMVBUZ0ozSk5OaXRFaS1mRlJwYzRGVXhKZ3BHb0x1T3A5LTFJUy05d0VsMl9ScDhVQ2doWF9CbW5wTFZLeGxqc0ZLNkJHc1VxZkk?oc=5"
-    },
-    {
-      "title": "古巴與美國斷交否認正進行積極談判美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWwtOFFXX3BQNE0zbDI3UTh6T2pJU2wyVXN0X0d2bW5udUtaXzJGWFdiZVk0MDVFZk9qcS1tRC1nN0JEM05QUElRWWhmZXZqVFBFblpuN1hKdHZjVks4UFpNWEdLYzIwS3BwZDZRblVvZVpxMTBqZHBrbHRmSnBfTEEycEhsVEZheXA4?oc=5"
-    },
-    {
-      "title": "美國此次襲擊古巴目的是什麼？後續又將如何？",
+      "title": "美國為何沒對古巴領導人動手？",
       "source": "www.hkcna.hk",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GOWJxbEo3eWoxWDNyQ2cyenFqbzFHMjZDbF9VbU9wQ0ZTVTNKb1Fwc1YwSURwY29pNW4tMlpMMjRFblliRE1DcU5wR0JtYVRhSE02WnpWN3B5ZGwwZWg5NEN0bmFydkVISk1OcjNydw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WNkhuU0FVb2ljdmJJVXQ0LWtsU3hLRDZiSHdpTzU4U1IyeDVESjEwYnJBQjBFYXFPSV9rbnJBSGxKVXVfZzJ6V2UzUXJuWVRPVGoxSjV2bDNiRGJqWFlTZFVSdWMtMjBqVlo5TmR3dw?oc=5"
     },
     {
-      "title": "字節跳動推短劇 App 進軍美國 PineDrama 全球下載估計達 1.44 億次",
-      "source": "unwire",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WRzg3cGd5eHBfOGJUSmdfNEZRclNSSmU2cjBiS0VGd2l5cWwtM2RFOHZiTU9NYmpkMnltdkVhejJWVkU0SGdhcXcwSnZCMnQ4WUhsSk5aYlFsOUpZdDd1cTN0WXNPd19EWm55enduWXJxZUtqZVE?oc=5"
+      "title": "美國突襲古巴之後：川普國會政治攻防開打，古巴下一步如何反應？",
+      "source": "轉角國際udn Global",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XR3lBLXpkRy1VV2JSSEdTWlFScUFhTU1mRkN4QlBqMDFpUHgyeVlGUGtIMGQyZDZXazB2NWNMeFd5ckJXend5VnpyR08tWUd1a0VrSDlFRmZfaFZ5cDJaTE9EQWxnd9IBa0FVX3lxTE1tanBvMTRlelJ4RTd0MkVOTlRJME5YU3ZYR0s4QVVSZmRYdEZvM2g4Z3dnVHFPaXpqWEdXeGM2SENHdTBLdzZkU0xGNS1iSU1WVEU1eFdlVVpDM0tCZDNNUHpzRW9fcV9KMm80?oc=5"
     },
     {
-      "title": "美國突襲古巴｜王毅稱中方反對美國任意動武 譴責公然違反國際法行徑",
+      "title": "法國報紙摘要 - 美國打擊古巴 特朗普期望的勝利",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOSjlxbHItMnBVQ2xlSEUzR3o1Z2huU21fT3dfNk16STRsV2pXNWlWclNnNFdaS2lVSjM3SzRtcFlTUjhodTBDSGhDSUdpYnl3RUZadXBvSHphSlp0WEdDLVd4LWRzN2xqM3B6dmk1YUg4aWpWRy1nNUFxRTBKX1dDQVRfZENoVTYwYjN1Q1RaZ1EwdjlLM0pVZEQwVGIzd3hNVWlsdk9KdWdHM1JhYnFCLUdVdDV1RUtucS1kZWZXaG9UTm00UnM5WTZFNG9aQnJQMUZPd3RiNjlhOHZjalJrclBFTmZFT0Z3MmU2dHY4cDNqbm5MamVrVFFUb2ZhSTJNRTVLdXNtVXhYRWYyeW56WWx1RjFwYlVTemFBd2JsaFctLVMyOTQyLTYybERmdUpUUHUwdEJCT3lkTlY0V09ZOFV2SVZuV3JJZC1NV3pmc3RCR2dpak0zLWVsdXdKeXFOQm4tbHZmTzRBdw?oc=5"
+    },
+    {
+      "title": "世界觀｜古巴無人機威脅美國安全？專家揭電線外露、接縫粗糙",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNd0p3aTF2R2JIdTN2MUEwOEd5cUZGczlXbFVPbTdQQ0hORWxEN01FWG5NODhYTVVyakkwVnBhR3ZoSTBKSTVsZHZfU01yaWdqYm9jU1JRNGZUbV8tZHBLRHJNLUxtNnhVX2tTSjZsanNlV3gzMDBOckEyaHZ4RmRJdzQ0S3BKdGxvQWJvRG5SSW5TRFFrMlhYbXlSRnpGZ2FlSVI0V2U4LXM1ZjN0LVVaaW1MRXhpU1FoUTV6em9iQU5QaDhhTUFqSEhBcUdxSWJVcWxNMDI0RFdlSW1ZVFM4UTZ1VHhmaWYwRDBFclY1dnBDWU5OZkF5UG5EYWxzSDZ0SzdTWURkVTZnZ0ZTaWJGT2VscFdvTF9kbzI5a09BRUdDTkt2b2IybHZFRG5BR2VyWVhXV19wUVY3eVM1UVNkVE9QWmEtYTRlajNjQTR2UWhlWTgtRkxhZ1kzOWVlTzdOMlhVblg4c05ERUVTWTBlaFNNRjVIMUkxTTBTUlc1alFuRGxIUllaQjVDZndQMm9abGFMQ2FKUDlKc1VPWHRPRlU4WTVIcnFweUN6VVlTZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNZDlBaGIwZ2pVYXludWUxeExYaE90aWFxekpUMElyOUV6RVA5X285b0ZSTzJfTzZ5Qm9FMUZxNXVYUlpMdmtqQnpCeGdRYkFUTUZsdnNvSTNBb1ZqMVpTSlM0dHlMdjdfMnpLTkpyTFdkV2hPSEp6ZXUxMW5tLTZTMUhqSEJ0X2QxYUw0dkhUR2NiVGRfeHlnTWdVbjZoTXhTSWdadE1VdkpuNkg4QUpXQUUtTUU3YWFodGgwLTd5VGMweHIyaG1WRDRIWHpUdndYbXU4Wkx0YldPbWZNTWhzMFNCWDlZSGdrWEM1LTNqak1lVDRtTWQwZnAtNVYxbzJYN2JpaHRQR3VRNklHTWtDWFgyNnplVGVfQVRKRjF0RGgxY1hmUmhvMlJ2MXFfTnk3QVAzZEpCSjNxZE5PSUdCTE1sYjNjaExNYnFGV0k0cm5wQUVCY19LQVR2U1NBSDJwSUh3c3NsaE04TTZwc0EyTFU2bw?oc=5"
     },
     {
-      "title": "世界領導人紛紛譴責美國空襲古巴",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWEhobFB6VHlEeDR6TUozemkzZUoyTjgweWlHUnJMME1fVjZiYV9CbXpXSXB0OFRNZUN6NG5Pa0Vka3FBdEsycEprVThJTmRkTXR4akFOOGhXYkl4R2JpN1o4cGY4bF9ZMlRNd3JUaUdfb1dTcDIyS3FfRUVFS3lKWmNtQThjc3kwUjl3YkFSSlV2RlRHaDlvZU9uNTY5bHpVTUZuVVMxbjhDOW5sRTl6ZVN0QzZ6NlJSM0RUcGNnUjlYc2ttZkFKcHRhYXRJd00xaTYtLVRIWVNJcnd5c3VUdG1kTW1BSmlLU0ZLQldCTEpKZzdKV3BtUnFpSWd2RzE2V1lJUDNiOXZEX0ZxU2NleXln?oc=5"
+      "title": "美國突襲古巴｜王毅譴責公然違反國際法行徑 北京再促立即停止軍事行動",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPU0hlQldlSzVneGlQMlE4azF6WDV5Y0x1VFZJUVh2MTEtQmNKOFo0WFBvcGlBZFlDTm1obzJoRlF6WFhOczgyb2NIaTlpT2JGSE1uR2V0UW1NeGdpODBlck50ZkFUaEJ4Y1ZKN0dSRkhTbVBxSnJjVm9rNlByUktnOEpjeENQeDctOFNsaDZyNGJ3RDdvOTNzSHlIXzl5NU9jbDF3emtYRGdCVlRWazY3SGdNY1ExYUZ3NUg4ZHRDektYVGg2RmJYZVpjZXNMREVGNVhKOXRKU3ZIc0VWLUw0SGlDTHdaTHdQamFhWnk3MGEtaE9MUVltSEZaMjNoOHVaaU9KQnFlVzJHbDRHai1kaHFMMzdWS2I4UHRyenBUUTFlbjRPaVhETVBsUENFYlk0TWRGdDZqaGVxZ09PVExLckxKelJWc3B4bHhEaEp5bG9aUVM3YzBaeVRWMTBRX0FZc3B1UFN2bGx0NDU1U0VWZlNmUENQbTZsUTE2UktoOFljeDI0cWJOdEl0djB1anotdVJqTk5PWFZHZC1FMV9BMzZHZUt6YVFoZWE0YUV2YThxX2dDcjB3Z3F5TQ?oc=5"
+    },
+    {
+      "title": "美國突襲古巴｜民主黨領袖揚言新一屆國會限制特朗普權力 華府發旅遊警示",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOU2QtYWt5QXdpbTRLc2NlbHlTamRpVHZCMlQ3UmRWZ1JJbFZidWI0UXlJclhlSUZNdUw2SndZZ2RYQW1lTHlsRi1nZmdSYkpqOHNtclctNXJCdHlfLUNqWDVacUh1cExEazhseGJnTlQ4eDZUM0E0akptVjdXSTlJZS1FajAwRVhxbDBfZjg3ejFnTXBSc3NsWTJCZ28yUlJkU0t6U015UmhqYzZhMTM4U2VNOTBVUnVqcHNuR3FsRDBXZW5WcGhkbUsxSzVvbXZ4dzJRSUhZcERiSndnMWRrb3dtaUMxS0lfaldNWWJrSmdLTldsQUxZM2NYRGdONFdDd25fWDhhN0VvRFhxUVNncnNnVDhQSlg1V0x2b0l3a2ZYR3BCR0dKN1hteG5qMW1LSXlYVC1FVjRRMW9SUmtwR1VGdWV5SDNCZnBmSjFyMlg4UnJpSndSemZHaDdZOUpydWFpQXdDRkFQUHZ3cWFONnpZeDFadk9FTWV0LTVTczcxanFpU3dpYzFPNzl4d1JWelp4djBVeGJhZlNuWnJjTjNjT0cwRU9NSzlCa05tMEZWc2dkeEktWTE1c0VvTzU2amctSWp5Yw?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "美股異動｜偉創力盤前漲2.5% 分拆公司Axiom納入標普500指數",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0tRYkR3Z3B2MzdJWGM4eENvbG1GQ3pfUWhfV1dNMXBqblNNUWROdUo3UmJqU25MZHJGSlllQ1dmWFNZU3N3VzdSOFFNZ1JOM2hQOF93YmdMNHdPa05ydEFsWXpaMTNpVy1QbzRnRC1KdVM1MW5NOUVRRkFOcENNWFpENUU3eldSMWxR?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOVh2dXNiUXQzaDVCdmRGLUsxTjk0WnJTWG83TU52eDJ1V1JKMHlxUTFWT1BlUmhXQVZmS0o3RGs5TlBGOTI4QmVWRXYtZ2g5b3FnRXU3YkNMQVA0Vmt2VE5PZ2NrRXBVaDA2VVhIUDZDQzJrNGQ1anFNMDF1ampKOGFjZ1pCWEZjV0E?oc=5"
     },
     {
-      "title": "「政治正確」的晶片禁令狂歡 為何震碎美股又惹怒盟友？｜楊華勇",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQV0hkQzZIVVRYT3c3S25Dd0VNSExKczNMVmx1czNzb2dqdzN6cUlFR0NUdnNrOXF6Vy1Tbm5BY2JMOEc1aHZqTUJ1eTBxY0xQaXg1QXVEd2VvZGUtUXI0NVB4b08yMXEyS2doQm5BYjFxdVpDTUVGX3hyODRPcEI4MnN3NDJTNS1YMEhUX0tIOGxRZ3lvVWZQT2w5UF9JRklrN0w5R0VGd1Azb0pEVFowX2NTajBHQUc3Q3NYd0MtbTRRZDJ1WWkzQ3VnTUJfS3U1WURTM2dMN3A4OElhNFFweVZnU0pENEtVVUx1S2FhV3J6dDY3MjBDdUg1ZDdVYm1zMGpaS1ZXemJpQmNSRDh6Ry1hOGtVUlNhcmMtTWNxQW1sZzEzWDZRdkdDUlJvd3FBMnJ5ZnpjSWdmcXNBVk1rZy00MDNwdnBpaEZHcktaRHFKQjFCU0N6TEF4VzBNYnUxcTNSWlA5UGtqVGFnLTRQYjNnU0xiUWFBRkRPTlpmN294ZERwNWxvRHBwR0RTR1pp?oc=5"
+      "title": "富達觀點｜不只美股、不只股債，打造新一代多元資產配置",
+      "source": "鉅亨買基金",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVS1XZnN3OVZEYlllLWRVVzI1dUhCS3lTeTBhb2RVTGJsUzdRby14bGdWRDhtTkMxSmxQamg3eXFGbVNIVGJKN0prSkVsSDVLOFFJWnF4bEVwbGRZX0JaUkhGekJTMHMzUzlMdjlsME93UGZYRUR6RFdPdVFGenU5UkFsN0xabTVBZTQ5VERwdUhGem54OU9fZFBB?oc=5"
     },
     {
-      "title": "美科技股噩夢未完 拋售潮恐變本加厲",
-      "source": "中國評論新聞",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Yamk1Qnk4TjZUcHdXQXV2cDF3YmhxMlR4cFRhYWdnZm92Uk1RUnZqRXlJRTE2TGx4ck80MzdaWlVxZGZaSzVGOG9peU9ILWYtQXlSLTBKSzB0cG5iRVdRbWtR?oc=5"
+      "title": "科技股 | 市監總局部署明年深入整治內捲式競爭，科技股弱勢持續應如何部署？ | 專題透視 - 新聞",
+      "source": "etnet 經濟通",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZDVGa2t5MVFZdnJESUUzQS1sdU1hLWlyQ1R4ZWxnVnQwV2w1VW9qd0NaUnlhZ2M2dXR1VUFHUnlTcnhTZDM4X1dxNEpLdUQ2a3Z6cU1HZlhZbDhidzJGLUtKaHBsNzdIZ2lfQ3Y2X01JVFVwSHc?oc=5"
     },
     {
-      "title": "美股盤後｜地緣政治、晶片科技管制雙重干擾，美股四大指數漲跌互見1229｜豐雲學堂2026 年 12 月",
-      "source": "永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPZzB0dDVrOERJVFBlVnptdzVmOHJLWkZlem5pWEx4NHg5OWE2Mld2bml4aDZfdzUxWjVjQXQtdWVkNnJYZE9PSXNLNnRqZTEydTIxdGhVUVVoTV9zcjBfZHItRFFVR0lNNEkyU2MwYnpTRWs4RnVHbjRENFJnZ3BGbkxwYWhYdXBEOFJBb1BoU2R3emlXa2htZ2dta0QxNXBrWjhRclg1SVhZdGRpZGhuUWNjX0VhRm5lQW5ORnd6REh1VmhjSWdwb3dIaW42Z3h0enAxYXU0MXByQnRJa0Z0eGFjZVVyeG0yTjZVSVV2aWFVdjFUTGR3SUgzeEZtaTE3YkZRTEZaeHhaUGJKNW1ZcXZiWFZPRWYwU3d2ajBMNW9hY1FuQVlNc0U0Z1dGRmMxWnVBVFBrOTExa1JESUx4WDJoaWhPN2lDOGlHOEtDU0poYnRYdzZ3N3o4d0pYQ3h2RTV3ZlpFcEM3SzdVLWR1UUY1SGNDOEdlS2ZMSmVTUXZZekZJb19PNFppeU9JR0ZURTIxVk83ak5NTk5GRmNRUzl6ZHhuQTN1VEljVFBkUXFXb01iUWlVc1gzVzZVcnNmNWN0clo5alZGSE9ta2MzWTI5SVd4Yy1uSXJlakZQOA?oc=5"
+      "title": "美股異動｜偉創力盤前升2.5% 分拆公司Axiom納入標普500指數",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PVzgtOXN5TFJJWkpxejRRYVBrbmRmNWVZYndjRXU5QjJlMmF5TVlHZHN5Z2U4MERHLUNQRWcxVGMxbzlTTGprUXQzRnMzcXlweVZQSmFjSHdZVEF1aHVPd0tTenJmLUNrQkE?oc=5"
     },
     {
-      "title": "古巴遇襲後美股小幅走低",
-      "source": "华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0cwMzRmM2dxLUFSQmducXBzSjM1S1c0SGxvQnBvRk1vaW5sQmtya1lSQ2U0Q0VOT3l4eXZGUHhLQVBRMXVUMTdfRk80N0NJQUo0M1cyTnp0VzFlTzV6RGJHWkhrR3p5N05zNEFDaHNqRDhyUlh4ZlN4OWRCUEZFcDZoZ2xsaHNhSFlXdGp1NktNbkpuTFVCWS1kMVZJYTVYXzk5MGZMMjY0MzhKY2VYRW11MEVOZnI1OGZzQ3daRnBScV85YjNjUkxXb0xrb3pDbHc?oc=5"
+      "title": "2027年美股面臨五大考驗！高利率與AI投資成關鍵",
+      "source": "群益期貨",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNjF3ZUFqbzJhLTBwTXZ3dTZ6X2ZGb3UyR1dpc3JtU0FPdExESmdkd3dHMWVsSzV1Z1gxXzdIWHdlQ3ZESnJuSEdVcVFkVnNpQkE1UkE3a2p6aXItTTkwZ2RpcWtyVkNhc3VMTVZZT2lhZnNPRTBIbHdZR3NiTWVGakZvYy1UVE92cnVHblVsbw?oc=5"
     },
     {
-      "title": "四家華爾街銀行的2027年展望——是什麼將推動下一輪上漲？",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEdKOUhnUXJxMWRvZEpvUVV1bUpVRl8yTTFTdThzbFYzRTg3cHNSUWx6U042cXB5M1lJR3FOcVFqY1Z5M01Xd09BYmJMWG9mbk13d2hkalh6WmUzVWluM000Q1I2MVo0Zmx0WjFSOTBTUThfZWFzNUJTcmxhVVFjZEJ1X3ktaW9FbjVFaF9ZNzAxQmZQZHlMWmNsNXZkWVo1b2dGTWJrc0NQX0EtYTN5UUdYcFFuZ1k?oc=5"
+      "title": "美股異動丨CoreWeave盤前續漲超1%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbzdKVjlBVktGUXJqZmpJMDlRdk5QNWRuUFA3Sk12eEtUS3dmYXJNM1Y3X2NNWFdNRmVwbTliVldBd2k0VnlzVmJ0LTVGazJUQURBTHU0T3BfT19mTkdPSWNQM29MUzVlSTQySGtaRDl4aGVqWHFSTlB4TGpidFpiRmYwYmVJOUEtckE?oc=5"
     }
   ],
   "events": {
