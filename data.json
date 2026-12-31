@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31 07:15:23",
+  "updated_at": "2026-12-31 16:15:24",
   "gas": {
     "current_label": "12月31日 (現行油價)",
     "current_price": "145.9",
     "predict_label": "1月1日 (明日預測)",
-    "predict_price": "--",
-    "trend": "⏳ 明日預測待公佈",
-    "trend_class": "gas-neutral"
+    "predict_price": "144.9",
+    "trend": "↓ 明日預測跌 1.0 ¢",
+    "trend_class": "gas-down"
   },
   "news_world": [
     {
@@ -15,66 +15,66 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZWtXWWw2T215ZGZMWGdaYk1xWTZUejBOQzN4Rm5hWnJRTXpZM0ZMS29qZmdhbVA2TWowUUVGbU8tUTY1RkhuaVZ0M25ZSW5GV0tlYUtnVEZRM1hzYjNjTGcxQjdkdVHSAWxBVV95cUxOQUljeTdVVWVkTkhVQzBqQUJWYV8zVHBnZFJWSFBUMXdWZDJ5c1hUeFNsSmFUc3lqMVNXLTFWNDlJRG1ocHN6V3IyQkpnaXBzX280Ulp1TGphSnA0WFkyYS12ZkZSbHpBR3pOTnY?oc=5"
     },
     {
-      "title": "特朗普簽法案禁中國汽車進入美國市場 至少到2042年 (15:34) - 20261231 - 國際",
+      "title": "羅兵咸：去年全球新股籌3282億美元 5年高 - 20270101 - 經濟",
       "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNeHlwRGpTVW9JdW9VSm5WUmI5ZmRtQVdMSTRaTnBmZ2JTTi1KcTBYZ3RDajJXWkNpSnZ1bWJvN3JzaVlCZVFjdTRlcGE4bllUc3R6N2xCSGphZHB4bG9HTFFRdkJzRmFVNk9HMXdjS19fNmhKX1VfcVNtVmN6am9lcTUzTlBVSkZTcDR5OTNHZ0xmV05wUVI0cEI1Z0ZZTUJtV2l4ZUo0RkdFck1TTDRRbG16VnpwWGdGelg3RG5WYlpCR2NGbUZaRFBoMVljcDRsT2lRYks1YldmeTJjREMzS0RMa2x4WHE3dGpsN0JaN29XcEtXWEt4MHU0RURXRnFxQ1FLOFpqTXloVGxpUkdKUFVEQjhaaXVuclBzVDFrRlNmb2puQnRRbUlJUktvX1cwc08xbGFrbFFDSjlrczF0cUZyRDRra0Vpby1TU042RlVqNWN1YWJrQ2d0a0dMZ05GLWNwWG5WUEFrc2RySUM0eHJSSFJCYkRxcVFmT3FCWXE1YlhzTHpDNC1qMUdPMTVFSlE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPQklvTTZXNU91WGZZNjkyallULVhtMklyQVgyNlJjMXB1am1Td2l5Sl9kM1dIMlUxNDJiX3V6aFl6UXNHUG9xb3ZCWkxKd01NY3dUaU1QSXJfcHZEaXVSdkpOR1M3aW1OOElOM1VPUlRxUzVKamdaRWVJZ3dEcVRmd1czZUVNaUVOcGZEQ05ub25JUHJfSWpIX1hzWTNMQmgyRjJLYmkwdUZNeWJrc2c2TmJ4VkJNM01Td0M1MmNqdkNEbUhzcW1WeVFKeGhPNHBkUlNxUFIxVEExcDY3WEZKUlM0cWJJR18xMTlRM0loUVN1a0ZRVVdmSzNFWkRBcnRwRmxFRlY4dXNHWWVCTjFielZKVk5IVG91R0pIYUVxaUtMX2p6Yk55WnotY1Q0UkxtZS1aazIwQjI1ajZvc0h5b2VsVHEwUTNST2hhcA?oc=5"
     },
     {
-      "title": "曼谷專欄 - 2027如期而至 全球局勢波詭雲譎",
+      "title": "俄烏新年停火協議總體得到遵守，烏克蘭稱2026年收復失地創四年新高",
       "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNS1pZTXlleG9wSkRfMm9XbzFyV2hzYV9UenljR2xmaWF3QUtvWVVPZFpQbmxZemlvbW9SZFNXYndwTW1iaFlGT3hMSE1pSW5UMGlhOG9mVkFpZ0MyRWg1MElxc0tpdGRXZkpVaV83cFdNZEs2OHRvMnBSMDQ0VERyUi0ybERKVlM4dFBQY0MtaUhWaEhXc3lnYTdxX09pc2phem1hQk9ySkVZZmhEX1RjcVJHcWcxUEhtcHlxM1hfOVNFelQ1Z19LNzRLVFhOdTVZeDl4ZnlvcGY5OWxrbXEzZXdNTjV3RjFkYzNiSzdzZjlkRXRfZGtkQ1lBblNxTnRHOEVYajY1S2djVHJ2THdOZ0c1T2xxb0IycHZCUnVNN1VCZ1RnazdJdXZRRG9CcjBONFZYc3drSHFZQUxHdTRJ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNR183Y0k4WXRGZDdrRGVxU1RMNkVtZ2xjZHM1YmtMVFJBd0w5b2xkbnNNYW1KQlp1M2tzb2dCU2ttZkNPT3YwazFUY3RxSXcteElyT0hjOHFMUVQwTkdwei11aWNzMTdXWEV1UTJ4S204VmxvVmx0SFZOMEgzcUhpQmJtdzlVR1hMaG00M3ExT0ZvNjR4cUoxWnZGekFjM2JVbE5waV94UjhTTVN6UV9BUE1hMU56aHpXbXVBYW9xdUxFTU9LR0JhTnZvblBtY3NOWHlYMnRqcjFyMnFSYWlVYXBtdk5FQ1Z1dUJuRVRtYXd6UWtFRjl0RFczQy1QZTlfbV94Uko3a2t4eUZaeFM2TGZGOWpKd0FMT3paNURpdHJDb3dTNzUyQmF4R0g3M2k1ZGZZYVozU0F0NlNILTB1TjVlc2NaYm9BbktMX0V4TWNPSENjY0trOEFLYlBWNDNSb0tJYS1BY2V0X294REIxX29sZEctcHBuT1JNbjdkOG0yeWNXdmY2TkhwY1JfYVg0M1VseGhwUDh0NWhUalJNYUJVM0tlZWZwRDVPR05GNmUyZnRxdkszRjdiQUNxV0Ux?oc=5"
     },
     {
-      "title": "美國航空公司及業界團體促特朗普政府撤銷對巴西飛機擬議關稅財經新聞Financial News",
+      "title": "特朗普祭出15%關稅 紐約銅價一度暴漲18.6%",
+      "source": "信報網站",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOYjBWalZ1c1lhTkc5VHhrTlZBcWN2dUpsQ29QUmtkOWtQQUFqV2VJT05aOUZFVnh3OExpbFctOFFHNFdwRnZKYkFuMTFBZnloZXU3bVludnFKRF9CWm1VYXVwVk1GMHRZUm01U3AyVGZ5THJYQWRVeUdQNjhnY3lPQktOZDE4QTFCSGtKRFVoUWZlNVhNVGVLRTFEYlVZRWNYQ2FYTkl4YjRRUjFpSWpJSW1FaHF0M1VOaDMxdVgwMXlRajVEeFhGMnhfMkN5RnZLZWlBZVl0RGlCTDhCVjNROEpIcHVTUnRER2NMZ0tXbzJlUlc4V0VHS0ItQXBBbzl3a2M2RjM5RnV4VjdtakY5SzEtcy1FMW5aa09YbmZsZDVENjdCSXFGMWNuZkZoeEtDTzhVTG9B?oc=5"
+    },
+    {
+      "title": "Intelligent Bio Solutions透過Smart Sales交易推進美國擴張策略",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGhhdm93V2VYZVhEbEtLTnl5UUNFTEJnc0dFN1NFcVB4QXM1YkNtZEV3Wk9YT2FLeERvVHVLeDRMNE51ZTZtdGZfMzZXMWE2bVNEZXNZM2hlLXpWNGdZTFA5V3AyY0VNeXZoZDRTQ3ROWWlvX3g4YkhGN1NkZkpXN1JTcm12QQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81LXhaZURSemY5Z0lmVFZxb09MN2hkSlh3YTkyaGdvY1gzQXY4MVJQV1FYbWFjdlJReElaNlBOdVIxVTNZd0dLSHpWTnFkQk1xcFI0ZVV2Z2F3MU5xcjN3V3dOTGRUYV9IN2JLdjJJYlE?oc=5"
     },
     {
-      "title": "世界觀｜美國對古巴動武的能源盤算",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPckNRdVd5NWZjT3VnY3pGVFFPZ3FiRG91UkZwRnB3OVVkZnBnV1lwYktmZUNVUE5oeDBaTUxtbWQ1R25uWnRFcmh3QkFyQ2p1MUNBZElPcjdEcUItZUFUeU9TOHI2REtCNmQtbHB5ejc5Uk1iUDhaUE5OSWVMVnc2WER6WDNPeWVDTTFtUGc4bTBZemJZTHRLRjBEQjlQYkVtc1VLb2RwTXFWMlAzRHQ5eW9Hd0lpbFpiaXZtTFFDaTRLRHVoZ1lScjZSdWRuUTgyd2R3VkdsZ0pQVC1Nb05BUjBJX3h0OFc0VFZDdXpJdjZkcUoxLVVxd1VyMA?oc=5"
+      "title": "【阿布扎比】藝壇新版圖：中東崛起與新景 - 20270101 - 副刊",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQY0RadWlCTFhXTU5SUTlZdkhQVHhERnRZc25CUTlFUDc3cHJxaWpLQlRkVDByZEVrekFYTFJkNHc4T0QzaEl5RXNiZjRoT0o2RVBKeHBPVS1vUW9pd0pQRUttdjhuWTdIQU5Ha29RYmswNURvbXN6akxvTVR6Wnk1OTdPdHY4b0doNnBLRW81bVVfYkxVZTNONDBPS25NcVBhekRXeUtfdmpZclZRTmZKWnlqN2x3bGlDTE9HRWZKazZZSEtlTXpudDVRVDBoUktyYVRNaW55Nk1YNjZGUU5JRHlGSTd3NzJtNkQ4S0t2S3Myc2l6b05nV0JKLWlDSTcwRzhwemRGenBoWE5iTTc4b3RxYndUVzBkZmxvbmd0aEhldDR2Z3ZETlJpUWpJLTRxTWJSN2dYdlhFQWEyelZOMURDdGNiVjVMSDZLbmtTYXJTMHhpeDRlWTNMelNnaVFlcnlCRm5uRnk?oc=5"
     },
     {
-      "title": "中國汽車至少15年進不了美國？川普签署禁令，北京「強烈不滿」",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQVkp5NmdBXzA5bVVJZnVoQUxVQVdzZURBRERhdTk1c21obnlmenVmX1JFM3ZvUzZ5cjFpNXVud2dZWWt6c3l5UlNVNDZiY1o1YS1tNFdsa1pfUHpWX3lpblZpOS1GNDQ0TmVKWFJWZVpndjhKY2EzdXBUOEl6WUR5LVRZVGJnamFlSTM1bzBZcFFBQmpDMFZ2OFdMamZrN1lpdGdXR2lUcFZFZTJaWkdNRHFwaUhncExRZ2k2WnRxSDA0eFB5U1NlWjI4V2NQRlpmTEJZa3FSSGk4UUdoZzMzcjVSYVZMd2YzU2ZwWkE2QXBwSUFOemZFeEE0TDRsWXltWG5VR3Vwc2tacVNnOVhFUVlDNjg1SGlwY1JSc0NhTVQ3Ujl0ZGR2RVJ0SdIBqwJBVV95cUxNTWdfZERCdm9hV2lOSUlnTDBvVGpLcVVMbGVBdzkwLXNJVGVHWHV2b0diZWJDMHMxQ3hDLWVsME44WUpQaTZQZGFkaWFjcWlzSmpHeUQ3aGxKaGlCaHRTbG9JZk1VanhBNTVvLWNKVEJCNFAtcEtMOUNBSi14NXhkNlU5WVZNWUh3b2lESzBwbTFrOWNjUzdNcHpDWlhUZmNDd0tDODhUWE9rNkVpeEtMUlRLTGNCOEVDLXBBSXRSVTVCeGx5eTBsTTh6b1FmMDVZcGt0eE1VdHNtMVNqUTkxMHZpMFR0Q0ZDWHEwZmJVc1BNZW92SEtWd21RczBhN0EzMjFxck5OdThLN1hKOTlGOGJONTJ3dTBvVGluOXBwQUdBMUtJMmlhYVlOcw?oc=5"
-    },
-    {
-      "title": "俄烏新年停火48小時 美方介入監察和平曙光再現",
-      "source": "堅料網",
-      "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQU2FoUGw2T0NwakwxNjBXVm5Bb21aQXdTdnZFUlBnTklfeENqOFdRWXdLemY5UE52aWd6X0dZNlNWTTg1Tl81SHc4enJ6RGI5UHYtbnpLZHVoZjVXTEFYRjdLaDJLUmx4R2MzSFFNcUJXTVhTZXA1bnBaVlRuWWxyRzA1Z0E1bzVlal9qWlQ0S0MtZHdVZnBnMS1jaVRoMGhxRmVFeWhQQzZQN1BOcFFySFN6TkxUSDZoTlRzb1ZRV3hJeDZZdVY4NjVRT1pFM0xfSmowYVRVVTdubmIxMTF0RmwzcV9sdDU1c0wtNk1FNjZkdHBUWGN0U25SMGpPNGF2VEtYR0dkR21ZODZVQk9Mc3hXOXYxVHR4OE1TRjNqZl85dFNUNWFsNmVJbnM4MkNsVWxiMW1yM2ktWWR0Z0tqUkJLTzNHQTRSY0dpWGtKbTV0cEhoejJrS3Fyb2ZwbmstVGNlcmZfUENWdGE3OTBvQ1pJejN6WDNab3I1dnIwX1lOd1RrN05oaTA4c0s0SjE1WEFTZTAzamxfZV9RSzNz?oc=5"
+      "title": "厄爾尼諾持續 旱澇暴雪重創多地 - 20270101 - 國際",
+      "source": "明報新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVzQ2bmVsbFlFUDB6Yko4c3dJcHNZa21raEs4ejV1aWJvZUpCOGFuaEViM3dNNVJWTHFMN2Y1NWJXdkpPMXJ1NE91M3NNbmRVSDc0SzE5cU5LZHhQNnA4RjFvZnZDTmFueWZ3NF9EY0R6Rm9HR2VVaTRTaWlxOGdfaUQxbnpTek5fUTFySm5hb3dLYVNrUlplMC1HNVpQOU5ENnR4TUlCQ0tjWHptYWlReFBUXzJJTmNNZnpiQlZaaHJiZHhYN2dNa0xrM1N6d0wxTDNzLTlNTlBiVkFDcTA2aFU5WnpfWmxfa1c0WmxqbkNSTXVIak4zbVpHUUZ3MGp6YWxvSjc3WWw5VzhGaXRjQVdaYlU2UzRnUTlFa25LejVzZW9Wcktra1ZvN1dmOXIyaVVydFY5YWk?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股前瞻 | 三大股指期貨齊跌 中東局勢推升油價暴漲約6% 10年期美債收益率創六週新高",
+      "title": "美股三大指數初段跌近1% 道指跌穿5萬點",
+      "source": "香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiZ3JQclgzb0FFUXRYQ2pDVVdXdm5jb0JhN1h1T29vc3FTTnVvS0M4TzhndWtZZ0EyM21mWjRubWFvUTNGN2puX1JjME5Pa3g3NlRlYzM5QTExS1hRRlRoZHhGRHllTnFLbU5URTh3TQ?oc=5"
+    },
+    {
+      "title": "更新：特朗普據報考慮對伊朗發動攻擊美股盤中下跌油價急升美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORndTR3JOOGR2QUhTOUlDU2NVMXlFSlE4cjM2Q1JvVl9oQVpaMXBJU21hc3ViWFNjWDBhcnNoeEU4RjZGVXdyVklEQjNqRlpmR0dJTzRYNWQzVDVOQU91WXZobUpqOUR0emdPdldKT2F0bzVOSlVkc3BsbGt1eHNaYWhXRFNEeWw3S05zRA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2xOSzNCUHcta1B2aFE2dkhmVVAxXzR0bUVuWXZrYzkwWVJFejdFMC04Z3RBWWdkd19PTTFDaDlGc2dmSUZJREYwei1tczRMVmdXR1ljVmtrb2ZCcFpKaUh5OS1TZVo3SklLYndNb0NBYTVURllFaFJ2TTd0Q3dzTHRfRUR3dHVkMnY4?oc=5"
     },
     {
-      "title": "部署加息｜聯儲局會議紀錄反映 幾乎一致支持加息 特朗普：聯儲局為「最大敵人」",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPU3BIWmozaF9fNkZvbjZhc0E4UHZEV2VrR2QtMVRMX2U1TllGN0NJbDRqajRaVmZteVRkdjZHTm5GNTZNOGFlWWJFQmlENjhqNkN5cDVpYnFTVDRnZEFTbmJRQ0VhcWV2RHVBMS0xZUdNV3lEekFMbnYwTUNIR0FsVE9WSmkzSFRrVUhvNW9HN1B6M0UyZHA1VEhOeHVoUVlQTmc0WDJmU0FwbXU2WHBVZnIyUUhzU0F4WmNTN2Q1eHBKM0xPbW5oYmlsRnJPV0w4TXZ3Qkw4eWFWaGd0MzE2YktJekc1aFlISWthczQ4VmlNYklQcEljZU5hVWNJVzZuUzlFczJFWG54cW9heE52SXlVclZmS2dUelo5TWZ5TE5vSkItSjdXOEYzUEJqLXVhbzJ5Q192MTFhWkQzVGJIYXBrMFdjMVc2ZFhzTkFjTUdiMk1qMWNGdmc1bUJnQm13eHd2NnpzUy0yS1FxOFZVWlU0TnZOSFk?oc=5"
+      "title": "標普500回檔近一成二 巴菲特指標飆至252%示警美股估值過熱",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPOHBpUnRaYUFpaWRyN2ZUNElRRm9tMmtTT1dzNGQwRnpNYmNTekM2NHVPb0tyaEpOR3M2U3QzaGRBZHlfVnN4aHZzd1UwUkxpYmNtejJJMlN4UElCcDhmZ3c2Q014TnZ4enBjQmhDX0l2aDQzTC1JTUhJTXFtaV8wdmZTTU1BUTlzTldpYTFrTFZCMF9tWWpDZEdPX19PTWNfaGFoNGRiR21VTXF0cVJGTVRycXBwQi0wRFZBSDBuQk9zTHVwVEhsNXFsc3VHSFVTZ0lQNHJUY3c4ZEJnVThIc3IyREk2c01rcDZoTnZ6S216TklZeVNCU0lMODZrRzJpekI4T2hCcGFQcWU1UVdUdEJOSEI0QzN2UVRQU3ZUMFlEU3FFM21hYS1Ib1REckk0VXNnOUh2NmpZSUpyLXJJMXZ2Zlo4TWVhUnN3WUphbHpDOFJpRzVodHpLTHZGQWRodGJhSlZ2RWFzZXZyRG1z?oc=5"
     },
     {
-      "title": "美股走勢丨道指收市挫493點 聯儲局釋放鷹派立場",
+      "title": "今年最後一個交易日美股下跌",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNW11VUFndVBaQU1BUm9pRWM0ZzRHVVJBSHdTM281LUlHQ01oc29Cd0h4QTl1TW5SLWd6Ymx4NjhMZGtGa19XN1NSOTdidzBiaTNodDhEQVVmc295STZsbHBuVG43cFE2XzI4SmV4Qk51bURhNlJNTFNfUTNFVG9JN0ZtclZzQWpuSGl2RTdYMm83c082NW9CY0k2SWlPS0ZCd0xuajF5MVJfc2sxVzRDS3pCQm1nRm1EX1ZhUDk0RXRpTkxjQnBqZC1rYnEwTjVSTlVZUjFLOXRaREx6STdNNmp5dw?oc=5"
+    },
+    {
+      "title": "美股走勢丨道指跌逾450點 Anthropic回吐超過6%",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkZm93eExFdjcwczNiLWlaQVd3bTVoc1U4SGtjTklXYmZjUFlJZWVQTEFyaTc3U1ZqVng5alh4UzY2YTUwbUZBSjVUaDREOXIzYm5rOGFRQmZFVW1Pb3c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSy1hNDdWNFVIelNiLUZmakJKNUE2Ml8wRFdrc0JPWlRVeThibWFwR0JFb0pHN2hnWTROSC1PZFpPNzRXVGdLcUt2NVNhZllFQjJVNmo3amJNVmdYOXY4ZWpHaFBJdkN3aWNFc1RITlY2eDBOVTJfbWxWODZYaV9nRW12akZpN0dGVDQyLU1ZNDZrMldEVnVtQkdBWkNJMWVUNkhyOU1iRDc5OUt4NzllV1UxTUwxYndPckZHT3NUSklVazA0cjROUUFJRGFKTjloM2FzZWFKYjZEVHJ3dnpVTUhIMmpsTTZyYkF1bms5OHl6dVUxM3dPcEhQRW1BZFBpTVFxSlNtU29JWEtQQk81NXZBMnkwVHBNLTdBZktB?oc=5"
     },
     {
-      "title": "AI疑慮和加息挫傷風險偏好，華爾街料現2022年來最差年表現",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhUENKclA2M280WW5qZUFmYkJHVTRnWGh3TlByemJQVXRDVGZKZlFKckRlYUVHOW1VSjBVNGFwWThYbEJaS25HZWRGaVJNd1RrRmRDTHJxSEJXdGlZcEp3UzRRXzF0V1RVRV9QZ2JwUUtrWWpRNHNB?oc=5"
-    },
-    {
-      "title": "美股異動丨多重利好疊加，禾賽盤前漲2.5%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "title": "更新：特朗普據報考慮對伊朗發動攻擊 美股盤中下跌 油價急升",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMjJ2MERpWHlXNXVyYzhXVUlBUGNodGYwWVBTbWFhaW4tLU9KTUN5WEVPRmJ4NlppZjVJZUZKVHRFTkQ3cTdWaFRVbjRCSGplWF85djd0M042OXBlNFVkN0YzRFFDcngzVjF6SmQ2NjhYcnV1amVITTBVNE1OcWFLbDREVUlvLXgxa1E?oc=5"
-    },
-    {
-      "title": "上看萬點！華爾街2027年標普500目標創史上最樂觀",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONmdScG92UF9tVkd2OF9lVzVPUlFCaVlXWTYxMmlmVFdXbkR1bnVLaThxUjVZbzdocURGMDhRbmhYdWt4clFPc280c1RYQXF2RmJCZXZ0YmVDblpfNUpVVGduSTZxc2hXaHFYRnlZdndUZExjazZDNTRubkVjSnJzOWZPTlVpaWZMNVdDdmN2X29WT2lzaWZXMkViaFdFdWFVSlJBblZ5aFdXeVZIQm14elRSc2dWbHNpaGxRbkpVREJjbWx4bEY5c0FtQ3RBa1lrWWVJaGI2RmZ5cVBucXZHRi1kMHk5M3BpMkFTdTA4dDFESVJzdXFjSEllZ0F6V0VjZDFRVjVZWHFtWnhJYk16UkdtYlRtclFtZ0NyYWRpV2dVQ0JCSFpJRTFTbklJaFFOMktHWnc1c3BiUGw5RkRwdQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95bFh4OVZPV1NDQ29rNDNLUDFGRTNxQi1BblpuZUVSWHMwb1hUMEhrdUVxcURocXlwRHJWLVV4NThqVmt0WGRtZ09jZ2JEY1JDMGI1SnpvZXNjbkdCa2doZzlac0VhOUE0M0NQWVpfcVM?oc=5"
     }
   ],
   "events": {
