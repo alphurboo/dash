@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-30 16:15:30",
+  "updated_at": "2026-12-30 21:07:47",
   "gas": {
     "current_label": "12月30日 (現行油價)",
-    "current_price": "144.9",
+    "current_price": "145.9",
     "predict_label": "12月31日 (明日預測)",
     "predict_price": "145.9",
-    "trend": "↑ 明日預測升 1.0 ¢",
-    "trend_class": "gas-up"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "俄烏元旦前交換1404 戰俘 (22:47) - 20261230 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUTRxYnQ3WTBEaDM5VkN3cXIxOGJYRDNBQUZ1SWR5V29ZX2Jhd3gzWFRUR04ySUY1ZEdhUmduNUN2NGdjYkdwSEx0MmFVV0Q1WTAzY05YQnRHY2NaUXlCaFpQRTh2aW1raHVvSE1pZnJqZmJMd1BxZTFUdHY0S2NIbmJoOFpTVV9WZF9sTHZhMkI4bmM3WUc2T0ZGcTFHMnJ6RzNEdU9vanplQkdJQ05FM0dLX1QxNVhIYmMyRF9NdUp2R1AtdnpvQW1aa29kaER1Z2xlYUk1NklvbXJyWWFZLS1IeTE2TkUzMVFoMkh5VHg5VHdaRUVNd2ZJTU1fMWVXaFE?oc=5"
+      "title": "俄烏第二次節日停火前仍在交戰 新一輪談判料下月阿聯酋舉行",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNNU55MUJJSXE2eTdwNy1LSERCS0tLV3J4ZElnQUoyTFBYWm5feDRRLU56OGcyVy00TUxrWWREcHN3bXpTeUlUWmtCTnNtbEpnNUxEMHg5Znl0aV80MG1SWEdRRmd5Rm1sWFFzbU9EcEhuak1zb296ZUpFWGl4NGdBWDVicko1M1hGVm1KQUhfX2l6QzM0SnZkUGRsUFFfNHhjVTRLUU9tb1FNbXRYN3l0d1Y5TWd2eVRBNE9Mb1ZYV3FsYW12cFQyTGRfTnhxQmNocGRoWWpRQzlXLWU3VjB1VjdKY05CQjJYRC1GR1BhT3hMQlRuWE9Xd01GWGliY3hkWkJsWjlDUmFETFZWRzh2UFZES205R2l5SFNIUzZuQjFzMTRoTnpVckU0aXBESEdIX2RpaktYQU1IVVpEWGExYjhVcXctSEVfZnJQVUZZcWQ5RUx4MF9sc0xuYndxRHpiMi1lZElaTEpoWEtkMXp3WUtjRmM2eVVGem9FY1dvWmljQmhjcVhVSkViRQ?oc=5"
+    },
+    {
+      "title": "俄烏戰爭｜俄總統助理：美俄烏最快明年1月舉行三方會談",
+      "source": "i-CABLE",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQWDhoS1ZnckVZUk1adXc4TUF0T0kwa3VSaVlTRTlXc2syeDJNNkdkUEtXVmoyRC1McHV4bDdpSGs1Q2FrQlpjVGc3Q0RBcjQydFI5bUJFTTVwOHY0MEtXZ3JVLU4wRndVai1yRms0d0RBSFF2TENSdUNUM0dOY0FZUmFCQzRVMHdHNy1jSjEtbnRjaFBKbTVFYzRjSHlpbWRxMlU4R3l5VDJFSFhhaUtmUk9Jc2pXSmFXcjR6TzF5ZmtURkRscTRfUHZONDFOeWo0QTBlUVgyN0VjeGRIVWpWckRmSWt1M0VheGFmV3NVcHpZMU9CR3JkVHBEbHhWeFJWZVJVMXh5eTUwWU0zc0hRYzNLTEZqaHlEOXJ2a1ZZZWFrdmdDLV94VzQ4Y3NPRklNYktKcEpOcV9FTWh1NHVyZ2NBY3o1T2NIRmFwU3N1cFBOUE9kbUJwVzZXcEw4X1VrRW5YMU51QmFobGs?oc=5"
+    },
+    {
+      "title": "2026，國際機構民調裡的中國印象",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94Mjk0d0NHNVY0VEltQkFXMjZkQ0JxOU9BYTEwM2J6aEJTT3ZGeW5fUGN4SDJGY1ZRMnU0bDJSMVNyUzlsRFlxM19UZmJXSjFoVzBYWmVPTmpPUy1aRGQ5aHJ0aEJlWXc0SkRUTkpQbw?oc=5"
+    },
+    {
+      "title": "「極度失望」還是「充滿期待」：美國民眾如何看待特朗普轟炸古巴？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41QnlGQkZ3YlBEbE4zUWs3UTFvS2ZzX1JfYXpTQmZMb1JhU0tvaXhIT0VRbF9ua0xRanRsMzMxMGFyZmpHclQwNVdCRGVTTXpjdW9WZzd3Q3hZUzE1clZZVTI5N1FFekHSAWxBVV95cUxQdTFSUzloQUxfTkc5N1ZacFBGeW5KQkpYUG9LQXJBVFJTelFrR0JDNWd5RkJiUUxpSUlORko0SDNNeXhGQ2M0R0JxeXFoYlRUN1BKNk83dGlpZjc5Vkx4aVhBckwydmt1d0VLamQ?oc=5"
+    },
+    {
+      "title": "首11月酒店入住90.9% 國際客升8.3%",
+      "source": "国务院港澳事务办公室",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qQUhkNmZzUkZxWVYwcV9wZWFraUREa2prMkFLTWpSYWVDc2xxNU40SW9jTzVweVZzLTF6Yk1XXzlMNVlRc293M2ZZTWEwNjh3TzdTOXZMbldKWlptUWR4MkxHYmk4cmJpX01YNFVlVm1RR25ud19XRDR3?oc=5"
+    },
+    {
+      "title": "美國加州遭遇強風暴超十萬用户斷電多趟航班延誤美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTHM2cUhvTkgyVHhPZ0Jwc0RGTGRTN016QXBtVlVPMVN1a0xUZm0zZlY1N1d6aEdnR0VvRUJFSE1yRXlOeWxuX0JzcDN5ZTJDMnl4dUVFS2F4QzRVajNmaDFhZ3dlUTNIemN1XzJZaHRnX19UaUpkaW55aF9XZzVwOW55NlBfRnlxQXc?oc=5"
     },
     {
       "title": "白宮：美襲古巴不只為無人機 也因中俄伊朗在古巴展開情報活動",
       "source": "RFI",
       "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQV3JtYm9mUUpfZm5uTmFaeGIzNGpNdWVFQkVkVXItS08waTVlMFRhM24xMzV3UkMyR2RZbzZ0ZVNwVVdFTE5VUnNYNEprU3hCY1NXZXNEQzFLeFRMaUpLVTl1cFN5REMwSXcyZDM2SHZhWG1JZlJEWGdtTzlDTE4tU1d6VTdHamtwUzFwVEdZbFVqYzlKNzVOOVFSc1gtXzRPYTRLbkdNalRMLTd6VnFySHBHMi1fdHFtX19YaDNVdlhYLVRWVE8yd1U5ZFN0Q0JDcWc4TlhHbGRLNUdhVlZsVm0wM2FReDdnQmVxQkJqN1BGRFNmNm1BM1MtRFpkNk9DdHdkNnJqZ3lBbWpJdXRTWXNSTTNwbXpHQ3haOUlCckNia3JLUnl0NGZDTnJ2ZUpNSjVYazhHaERQM3lONFRDeGVZc3ZhRXNXWlEyMENiSW90NDZPWXNiejZLR0gwdzkzWWJLeGozVVRENEFHblQxMGN4VWJpYXp0VkFfSVhONnFHdTJRa1lwS3hlVGVpS3E0OERyTGozVTk0anUtd1d5bzBZeno2QQ?oc=5"
-    },
-    {
-      "title": "特莊園「美洲之盾」峰會 變「測盟友忠誠」 - 20261231 - 國際",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPVVFDZWN3NEVUR3ZaV0JONGJfTUJMTDdVNFpLRW9jaEhqT2l1S1UxRDFVQzBMVHNtREwxMHI1QVNGZktlQTdWTWZLTHJDczJBVmQ5VUFDR2M2V2tYRk1ORk9UYUFEcS1pcG44eTRmNjNhc193ZU9HQjF1R1NMSFlSLVFDODRtU0duWkIwNU9lTS1oQnR4SzJqOEVYMktIMnhtYTFFbjVFVTFfMDNySnAzTmVYa2gwZ1ZDVDVobmxGS1VveDYzeHVuR2NwazFRV1VLcVhsTnc5d19MZU9BY3ZxcUdCbFJBSGx5d3NhTmM2X2xPWlpfZDhTUWMtaEw3bl9GaWNtaDR2WFBYQmdTcDgxNEdHWXUxX0cyMGFNQUhldXZ3bTdHUzIxMVhIdGJ4dVctVHBzM19qcWloRVEzaW1OcGhqZndCZ3dzZmt5ZWlOVURwU1dyU2JOZjdKcVhpcVlXZy1aNEtDN0lBbzVrbzdLN1c4Q3E?oc=5"
-    },
-    {
-      "title": "俄烏再交換700名戰俘 俄停火前大規模空襲烏克蘭",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQdXNmSzBOaWxXaUZZdnFoM095eEp2aWVyS1AxRUh1ZXZFaDZ4Rm1TMjZUcS1rM2FFSHU3NW1hZ3plWHBkQUxoN2JFbmJjMlhjV2hXM0tQTmhQdUVxU3k1RHJFZTJYVDZnYTR5UFRqcGRkNWV0RzN0UlFPejY3NjVFd3FaS3pmU1dKV3VXRUZzUVFlSHZUb3Y2c1RKOFljT0szdzBUUmlUZTJXOGxFalJNakF1VUhNNEJielBSbkY4b1A5Zk9NTUIxakFndUxXbkRVNVlMejN0N1dYc01ScVhndUNDNmE1cEJjNHh0S2VLdmQ2YmJ6VkRndEUyX2gwMENQRExFTEJWd2hlWTBMOUNvTVV0SXpsb1RtbHh4ZUtzX01BNnRtRmc0eHA1RjAtVlozTEpzVUh5X0xaN1dLWFhRSUJmSU1sZEktTFYtWTBfOWtCdFpQ?oc=5"
-    },
-    {
-      "title": "美國擬明年一月推動俄烏新一輪和談",
-      "source": "metrohk.com.hk",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPYmxhbE9NWUJrVGdlNlBZM19Na2U1RXFtQ3k4LTVacDFSVTRiTGk3RTNib2RpNFdBN1JlS010SzlVUFJ2eG1HV1VOamNCa0JFTk5oM1ZwT2FLbk1ZSnY3WXZETzBtNmxYSEFxTFNrNGEtSkVxd0dPMlU2Nm5DbFpNdUgxSncwb0l4T24xeDBuWWJndHBqMl9FTW5jQm9GRENLOWZkTjNJUkxkVFBOOVk4alBNbHZVSkFnbVFTdDFQeFh0UUZscGkxY2xvMDU1SC1tb0ZTQTVhdGVfUmI5WEx6R3dkV1JKeHFUQ0xSVVZWSVZkdU5oRklMajRxMUpReTUtdEwxb3A4QU53VzZDcVRPQVFORTd3aUhZUUVKOHBR?oc=5"
-    },
-    {
-      "title": "古巴領袖會接受美國安排流亡海外嗎？",
-      "source": "am730",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPaUtQdUFHUW1qcWhrR2pISTltRFRnWXFfLW9QX0lweVFNZ1J5ZnRRQnZWbFc0eFdRS3UtTE12dTdNTlQtdXptN3lhSUlXZWVXUGRUS05GXzliZmhYanJfcXlTNVF3LU5QampyUFRDTWNXMzBJcVlRT1VrWWNidWtMR00wYmRiTzJoMkY2MU9kWWV4d1JUamk5cXNLTFAzNTliNnlKZll6a0g3ZkVfZ1VXSTJqMXduQVFEeVFxNUJqWWtocEpxOHdmZ0pTVEtzdEh2RUVHNEZSUXJhZDlpU3hqZGNpUklrOWtxZ1A0ZWFsZkpiSmNpOXk1dlBhLUdfRTFWNzZVbU11VVk5cFh1NTFHU2U0NXlHQmpqbFU2TFltdXR4NHhuMDdhWkZuTzU?oc=5"
-    },
-    {
-      "title": "古巴局勢｜安理會中俄強烈譴責美國襲古巴 傅聰：立即停止對古巴軍事行動",
-      "source": "am730",
-      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOZ1RBUkEybHcySmRjQ3ZsdFd3WE05dG1zQmJ5ejIweXhBWTJIOXRPQVJlMzJibHI4Ty1wdGpGZ3I1alB1YktyaXlXSzZQVDRaN0R3eXBVdnBJSDllaXNCY0lIQ2FEWU5qTFY1QkF5ZGk2RXNlYWVsRl9DNGpHUDJ1WmtCUFYxaWxlb280c3FKZFc4dWxfc2VMeWtmZFlHand4MUc0dlMtZjljNmcwdWU4RkFsWlNtdV9QaVBKTjZSYVM1OVpOazFhTFpCekN3MUh1ZmFCRHRJMWp2ZXdpbUNCUzZ6Z01OQmNHZk5zaEFDOUp2SUJzVFliVm5SUU9yeU80RWNYUzNYbDBpX29LSWdfdDhMb2hkTFhLMzNFNWo0cTRSZDUxcjFlUjV6Tm5BVHNnYl9xazhSUHA0YXZVblBzbVljcVV2ck1QdGNNbzFLNUc1UlRuQmF2emNUejFjRHdlakpvdWtONldYUDYtSDZHSDJ4UU1rSF8xSHgxZWE0cWNKZTVJMUtvSEF6WUpQUEJMUGJLNGVVLVdsY0toRXBfNnlrYlJKcHZ1bmVoU0ljRkVhRUN2UHA2enl0MzI0UFBBZGNVLUdxTGx4RnpiSVVFYlZMalc3T3NmNlE?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "聯儲局會議紀錄顯示 幾乎所有官員支持進一步加息以應對頑固通脹",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJRNFJPVzJHclVwcmRNNGpGWUg3dnFjNUJja1V2U3hJNVZWWkxnVVJvM05GRERXRmRzdkIzQXJpMXMyVWxLaHZfT09vSnZWZWVyTlpUbmVnbEtualhlSFMweHJwN2ltQjRiRVRvekZqc3NEYTJjRndadHNFNnJKbTNsaVdjZzVNNTg0?oc=5"
+      "title": "今日焦點丨美聯儲“放鷹”，美股全線下跌；英偉達跌超2%，網絡安全股逆市普漲",
+      "source": "东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RaU1vQmZpWTJUVGI1REN5Ym1jV08wUXMwc3h1TU4zZlRjallxWmR4Y3NNWkNHY1h1WUxIV0N2NmJRYktsMnpSYUhIUG1femJDVUxIMXczZ2VIVjZ0TURtaEtaeHpkZw?oc=5"
     },
     {
-      "title": "美股初段變動不大",
+      "title": "美元指數曾突破107水平 聯儲局會議紀錄發放鷹派信號",
       "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9seDhJVFZuTm1WUjdGU2R0WEJXbnBabnROVm80S0tKV29yamRzQnhIbGlQdUFpbnZhdFl2OGZNWWZjYi03a1htQkcxdjMzaS1SYmlrQWRmSEZ5R213d1dzTGw2Umc1RXZhRHpoeG5oQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45cWxtM2RDNnpFSUhacHIwbl9fWUVSRVNJQURhSzkwaHV0MlJacnRpejhNNU5aVWFmR2loVnVzM0Y3SnpzU0NFREE3eGVZTEhkdElpZlZqNGRBS01SLXR4VzNBZzg3QXhBeUF3MnFDVQ?oc=5"
     },
     {
-      "title": "美股走勢丨道指跌逾500點 失守5萬關",
+      "title": "隔夜美股 | 三大股指齊跌 網絡安全股逆勢走高 美聯儲12月會議紀要再放鷹聲 國際油價五連跌",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWhxcW1CR29iNmhqTGdKVTA1MTdfSWNnZlVPRVhpUEFHYkw4UURzQlhlUmllY05FWXZkaDAwMURDQy1JM0lUeVF6MWZxSmFONG5UZlhsT1lMRkxlaWlaSUZNMlJpaTVUbFJCLUlraXloQmRQZlRmT3BPS3UwMHIzX0ZLVlUxeE14TFN2VA?oc=5"
+    },
+    {
+      "title": "聯儲局12月議息會議紀錄：幾乎所有官員支持進一步加息",
+      "source": "香港01",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbXBmM3FsM0l2SU5CRUZGb09ZVVpyXzZxYi05cVZubEtLU3hHLW1yNkdBNVdsNEFyYjFqejQtMm5aOUwzNlpNeVktemY3NFpHVlhQSXU1ZGhtaHZrTTg2MXFlZnJKZ0hMZ0wzNFBvYXdoSDFxajhtdjlOVU12ME4tcjN4MGRPZ3RiRm9RSE9ucnAyeUFaSmVTa2RvcGlDd2JDSlhKTnFBenNMcUNmX05JUWxvM216Vm41WnJfM2dNd1B4Z256cTFGWGN2aWtPSVdKSDVnb0pxS3Zoa3c3djZldFZxYUZFM1lKRjducFM1RERzT1NfRjQxbzg3RUdlLU56YlNFUGtQMmd4NktKZUJYTnd0eUtFSXdoTnAzMzNkeDE3VkFWLVkzLVNWRUVUejE5X01sc1J0SGVVa1JkdFNySjJKNFlHZ0pRUzZ2QkZ2T2ZmcUpSdGhReDc0THU3UjVDN3I5c1NUUVo2UTZXSHpkMFB2b3NwajJmWFdHTzExYlhQZ2ZHUzlRUjB5SnpVdw?oc=5"
+    },
+    {
+      "title": "美債殖利率升破 5% 壓抑美股 市場緊盯聯準會議事錄",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMUNHRTRrdlRBUFY5SXJsbWgySmtqVFVIaXhWNl9yVjJCcVg0Wml6R0ptblNBNUhrRlVFZEdLTWJTT180WVAxamlTaktiMUg0QlU0ZE5YNnJlM0VLTjNmNFpFcTB5bEhGZ1lGRWFya1gxWGFDN1NPQkRpRloyRUwtcTJaWEtvSHZmcUNvZmxObHRXS2hzdWlvN2NKaWVNTXExbGVtRU5QM2xKVHFzMkx0QTRBbHExeUdlMzVuOU12YnpMV1NZNHN1Y05lS0kwb0dxQzFoclVZejQtUmhfd3VmazFHcjQyUXBzX2tmc2x5OGpuWjg1Wm5WekkxLU5LSFRjZFQ4M2d1bmRTOGdtSkQ2QUxGOUdiUFhwRUNLNmd4YnBiRWN3NjdxQmVsMEtpc0hnYzUzZUNBRW5tSXlxbVZYZWtYcTJ3dHFFbkRBUG5Rd2laWHRuZW0ySzVIY0I?oc=5"
+    },
+    {
+      "title": "美股走勢丨道指收市挫493點 聯儲局釋放鷹派立場",
       "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMUJvU0xaRzh2SktDOU4xaEhmUTlJR05YX1ZidGs0Zl9ZM2J0RWxqNGZMWXRPZXpFZm9IcktZSGsyeFdnZVNuUkRYNndRTTZBUWJSbjVaLW5ETEJBSGZQdUtEU1JCQ293ZUhQWWtHV2FIQUoyXzN3NWVTT2ZCWTdDeFJRTmYyVEtMSmhPRHhDYTFoeE5RV1Bpdl9uMmVKd1llbUpnRWFWYTNiYkxKVXNBYm1VUFMtaEdyOFJuQmhza1ZIcWpLMjN6cnVlbFFUNF8xaXR6ZnNZX3k1NzAtV3JHb2tiUWx5RXZZR2cyaXVOQzI3NmwwSUNqVXlpTHR1cVdGTVZIZVFLNlRoNjY1LWdPMA?oc=5"
-    },
-    {
-      "title": "AI 股回穩 美股標普500、那指開高 Fed 會議紀錄公布前投資人態度仍審慎",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtQi1vOG1ZWGo1MjU5Zk9CX2l2bS1xS2h2SWpUVkNESDVGZ1dnUGZfNEd3WUpDQVpsRXQ1RFBXV0RHbzZ5TDBiOFRzRTlsSDFsRHdNYkhZaGVwc0ZY0gFiQVVfeXFMT204amlqUDJTQllScjlBQ3BiLWM0S09BdzNCTW9UT3NnbzdWcHFnNkk4R1ZwT2hCc2lGTXZNcmw4RHdYZ0VXNGd6Y0owNHl2WVBEU2ZyRkdkOXljRlVuN1NKOXc?oc=5"
-    },
-    {
-      "title": "聯儲局會議紀錄放鷹 AI投資熱潮推高通脹 不排除下次加息逾25點子",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQUnF2RG5ieWJIM0FVS2hqSlZNdDloZHR2TWMxRjFJSjFrbEJYWm41X3lzVUtqN3I2RHplYW4yZTdIUWJlRkpFLWtBTzZzMm00MUg1OHA4WkZlSDRMU0dnTEVZTUlZcHZ6clJIc2p6TVdFLURpWjlVdDFrSnRWRGFCWGRkY0toUHVteFJkQmNFaWR6Vlh4ZjI2NWY0Ump0WG9XOVZXUF92Ny1IVk1yYnFxa2RTeGowS3RSRk9aWmVOc3E4NjFmck9pR2Y1MVQ1THNKbTVRaFNGQTk1dlBmd2JTZ0Z2Snp3Z0dlejk0QlNEMzFUMVRzMWlVRGpUSkt3Uk1Da3pTd0JqcjBVNmZZa04wU29xZkd0cU5GV2ZnOVZ1MUJHR1FTN0tDYnVMa0dqcEJaWERaMFR1a0hyTVVTOU5RT0RVRGFPcnVEVUFMUUZzajRHMVp4VGQ5bHdON2p5bjdITk9PWkJscFlpaXota0xKQ0dTZmp0SDBPVmtYUG93TXFIMVF0MDRJa05jNU1mbURqZXA1TWRGWFJSVEVqWjdiMlV2Nk85YVRFYkow?oc=5"
-    },
-    {
-      "title": "美股三大指數個別發展 科技股帶動納指上升",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNV25NX3ZmV3JqX2pmR2RjS2VNdlFXMlpjUjhsNG9USWZ0YzZkMmFiYzNNYV9oMEd3dmlIQUtDVjM1UjlTbTFyNDRLXzU5TGU5TF9MVGpYV2dZSGZtMU8yY09EeDZUd2lZUnEzNElhc2lGcVZmY1hlcnQ1LUdzUEZjQnFOX2hUeVlfa2dJLXpxcU1jV2p6SVNiblpTSGdDRUFVZF9YWUpzR1lHVTFMT3FiYXc2OXI0dVMtLUxPa0Z1cE1qWUZ4R1RiMFEtb1FzOXRIeDZPSDdGM2hlQWxycDNMZm9wZUJrblh4ZEFlZG5iMzhSOHltb3k4ZUNhTXdaQXE2NmVINVZQd0t3SjJpWHVRSmdUVGlKRTBfZWw1M0dPUU1UOFVxOE93cndtNA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxORktoTlRLZTJoV3hpUDBHbGFyMlp4MnAwbndkeUFseFlCQmhNOFZSemZrdXRqbXljRVFkbmJFOEFTSm1CandDM25pX3hTYk4yajBNQWVkM0tuaE9PanMxWGUwX3VReG5qYmVwZ0RybEVCN3pkdlJzMzJ6amx4bU8tWWVXSG16QXdod1ZQSzNtYWxZMkJhT2tvbzZuLXV1ZWlOajRWQzY1a0FlREszSV9OcDFHQXltczVrUmFfVVYzMTJTSDR4eWNtSFdRWnNYSS1rX2hfN2hKTXIxaU8wNHduczAwRTZsV1RyZXhoZERuVTVTTEZqMEgtYWQxRXJjZTN2bXo5R192b1ZMaGNUVTNzRXkwbFlCVEpTLVZQamt4YTJSN1pCM3R4OTNoei1lcUk3eXpvSEhzWXFvWkc4T0pJT0JwZGJnY2NuWXY3THJLdkV6T1Ztenpz?oc=5"
     }
   ],
   "events": {
