@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-31 21:24:37",
+  "updated_at": "2027-01-01 07:15:23",
   "gas": {
-    "current_label": "12月31日 (現行油價)",
+    "current_label": "1月1日 (現行油價)",
     "current_price": "144.9",
-    "predict_label": "1月1日 (明日預測)",
-    "predict_price": "144.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "1月2日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "俄烏新年停火生效前互襲 雙方各再移交350名戰俘",
+      "title": "美國為何禁止銷售中國汽車？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTG9tTmQzYmVuSVVxT1BhWXFJaExQUmVoOE5NVUxiY0NmR3ZYc1djekVISF9vUkhXc2ZQYS0wei1XS2dwTURGQk9uREZEYlluM3ZpVTgzWHMweXhuQnZua2wyZElMZ1XSAWxBVV95cUxNQkwyU2FzSC0yVkZKeFhESnpPNjZ2VVZTV09reDJna0p2N1lGY3N6RXVPekZObFdmb19OOG9FLTh3WEt0R0Nick1xaWJqRExvUHdhYV9JMDd2eUhhQmc1LWZFQmZCZER4dFg3aHA?oc=5"
+    },
+    {
+      "title": "法國報紙摘要 - 習近平2026年的年終講話，法媒從地緣政治與宏觀經濟的視角解讀... ...",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOX3FQMGdJeV9hUEtDTmFhVzhMMTFLR0p3Zi0tbFVHSW1pM1Fuek1SWE15aVFIX1ZKbEQxSnpaV05wNWFiZ2xXQ1dfYWNLRXIzcTdXY1p2STJ5X01RcnVFUzVEajZNbEg1VnVUb05wakRYSXpoLXIyd2N0SXdwOEdyYUNYX1ZzMGpIRUVZYnctaWJ4MHNkbF9iQ3BHdkQ1TThNUThycjhSUFpIRlhxYVBzN2hrSWRkdkNFalpHUUo3NXhMX25YTG1XcVRhVWc0RGFadk9UTWZ6a0FKZHNjUVBSbTJwX3RNLUVETVNqa0c0QVd3VExDRmUxZGk5MXROcjZ1dmdaOG9ZeTFlcDBFYzg1ZXE0bnFoQ2RhNmlGLWV1RU8tcDVkRm93RERzWGhBWE83Nm96bEZ5N25QVkxLcXJZakZBZDVVRTMzV01MbUlVcHQzQWVrbnI5U2JBLUEyOGVScGcyR0FPRnJMa3c2VG1lX0NIal9mekdSUlZwN1V4dUZiWDVSMjlxRGZZaUQ0bzR2QUZaem53bzBUdDNMbGVDU3ZSS2xoaVNGeW82VVhlRFdyYlc5b0U4OV9ZMU1naWlHZ2Z6VE5xMWZSVGt5VDk2YnRpQ0htMFloeXI2VTNpRXREeVQ0Qm1FNmRFVVNaUExPTzdPYzJHNDdIZDc5SDlOOGtJZ0U1Y0txcEE?oc=5"
+    },
+    {
+      "title": "商務部堅決反對美國對華汽車禁令 將適時反制保護中國企業正當權益",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPZVE3U3E4Z2dVRW5GZktEWUJsdDluWXhtcVF6c1VJY2pZc0c5VnB0akxraGtpeHdyWVNvQUFoV19QaHctenpqYVFNQ1U3RmN1UDZnWmpxUVBva3J0MVFFTFBxejZGZy1BbGtTN1RRZjBqT2g1T0FralMxb25fb2ZTTnNpcVJYT0ZGNF93NnAycndqeE1JWjctOFdfMEg3c3I4MkRITHBBbm9hcHhLLWpRT3M5Z0E4VVczSHMxcmZsc3NvdVQ5RlI2OWhadXhBZ3NKOEV1TEYycW5hTnowTkpWS2ZnQmlCVE0wZ2RaWkMzcGIycGlrd2RyTkQ0WkZyS0dqdi1LSWtzd091bXM1RzFQaWM1RFpuVUtEZFRTam9sU1NiVkJUbHpDTmk5N2lEWXlud0NEWC1zdDZYVjQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQN3plV1Y3U3hjd01GMWc3U2JiNzFnWFczem05NWk5SmpuV05WY2pkd3liRGZhWTdyMXZkWExOdU1ub0I1OFNrSnRMNXI3V2gycVdLaDROUUZIdlBkOEFBOGlzc3NPWC1FUWRKX055b3ZFTnBMSFFlc3JvY2VoUHk1UUNhbzR0WHNGWXJkMzRrMFZfeDg3d3BDVnE4Rkc1N2dHWGNCZ1NEQlF3MUNwTmRQZnIwX0l4RnR6dnFwM2YyMnZlZ2JRYUlNVVlubHhneXUzYUxxUmxIaVFrVnpqSlFvX0JYMkdrTmptS2RsZV8wOWNTb2U0MEdrNUJfekptaUJOTDdoaHRXZ09ZZ210RG42ZVlCb1gzbU5GM0c2X0w4bjBkWmFwUVpYUWtQc1R6OXpuUmsxdUp1UTBfbGZ2Zk5zSlJteGtONDZRNU1qVk13WHFyVmREMlJyTjJ3TWlxRjFCX1RvN3BkWDV1OFpLY01BNXFwb2hENjgwVmtvMW5PVXY2MXhWTDJGV3QtRi1FWmhLRXA0UHZpN2RISUROQlU0NWczdGRqVEJkWFZUUUwwRQ?oc=5"
     },
     {
-      "title": "新年致辭提俄烏戰事 澤連斯基：戰時成就引以為傲 普京：團結會得勝",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNUThSbDhDcUlFRUhPS0h0MGdPUFBGQnBlZEFGYkJpVnJvWGFNQTJCbVRHbmowOEw1X3l6cUVlazVaRy1iWE9JaUVXVXVxMlFkQ1MtbFZXeGxPdjhZTFdYYlB5TnFiNl9xb3RyaHNyQXRBVUZ1QmVnRjUtSUg5MnctRWlhUWs4YWlvMGhRYmhmUTA5Z0lhWktQQ2RmaVljTFcwMDlHSWx2WTBBeDBSTzBrUGFRSHhaNWcyN0hua3UwR0xlQWhWazQ0QTBkaExKRXg1X292UnVXRzBGNFp1cWs4MjZFT1BHaWtVRjFVUzFzQTduay1fSGpoMzBua1pBZkl6eklDTnA3YkZmZktzR2ZhOFd1bENvOWJlbjJUd1Q0TVhCT3hnMUFQd0o0SGpOUlROdHZWRFQ1QS1FcVEwY3lHVDgyenB2UXZfUWRhUmVTOHlXMTBFbU50OGhvck1Wc25MSkJSRDRHa01tUQ?oc=5"
+      "title": "加總理：美國加徵汽車關稅毫無正當理由",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9obi15aGVBU1FaRFhDX3FLWUpsSVhfelEtc2REeU1XckFQR0xzUnlhUGNOemdIdlFuRlJBMTRNWU5wTFlGcWhDaW9zbG1lSThxak9pM2N0MHczNXQxZnl4TGJwVVBlM29UNmJZeV9PQQ?oc=5"
     },
     {
-      "title": "美國發佈2026年度“中國軍力報告”還是“兩張皮”",
-      "source": "中國評論新聞",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01SUt1T3d6UVFONzAtZVVtMnNsTlRlcmRKcVZXLXhCWVc4TWFkaEloNkdNWXIyRVdsTkVlT0JSQ0tLdXNESDVJM2VGeG1JQW5JZnRTNXNnVkVEQlkxeWZuWWh3?oc=5"
+      "title": "川普宣布美國環保署長Zeldin兼任駐聯合國代理大使",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPMjhnazVWMG1NZDdwQkJoV2NLcFJaNU5jdVFGcDhCVWpwa09wb2QxVVludW1LaVBESzEyNFZOZUhnbG01LU1mUVMzaGsxVExJSGhRTVBOQkJaSTBmaU9SNnNEWi1uNHNNS1ZLcVJVLThPRTA1eW1LUjRERFJRN0c0SktkSjlteTJ3NUxSSmw5LUZILTM2RlYxai1CcEVlemJvSERJZ2lzaTRLbzBpYjRjdWRQQWt6Mmc0dE9meW1LcmlVUUlBNkNQeXREeUMwaU9uSWs4b0l2VFRoY184YlQzd214NjBrS2Y5UVRQSE9ySTFzSFQ3VlJzTGtDbGJtb0ZKMmJmOXZzdjhTTlgyTlh1dUJfcFRpQzJiWGJOWTh6eGZlWEl4MjMxTEhSM1pPMHV4QmRLWmdRUUhyVEFtb3NtdWVnNDZ1eW9xUXEzNGN4UThJNTdVZ3c?oc=5"
     },
     {
-      "title": "美國明年起對進口精煉銅徵收15%關稅",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeW5vaWVjb2dOTlZwZGctSXRFTi0zMEVWRGhuS1RuSGJiWEUzZ1lZUHpZNzVOeWV3ZkVvMDQ0Q0ppVEhqWWtvZ0xoQTA0WWdLZkRyMkFTN1ZEd0xSWWU3SlJLUGVhZ3Mza29qUV9HRC1wVGtfOWc0emZvTzU1aUxqa0xwdWhBS2dRb0FGZG1yX2RsTXJOTmVrdDdmU1QwNGM3dm9YM2NmcGI5MVZ0YVNBbFgybTA2UTFIakE0eFZmUE9WWU5lV1FDU2Y2LTdObEpvQ3JLZThSU1pDQWx0Y0tYeXByLUhud2R1OGdGZVZ0SkxlYTRYMnlmcm1NYnJIcmpXOVhoMXFYSzVvU0NNcy0zWkFFOWNvXzBGdll6WDQ0dTBMY3N2OHRJeXZsZVU?oc=5"
+      "title": "全球如何迎接2027",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReVY0ZHJtOHVkRHR2TUt1N2kzU3JsX3ltZFdvU1VjcmYzd2k5WGdTQy01dk1oelAxSGFwaGpacVhvMGxsTTRxTFREUGlHa09JczJwSU1zbWhPc0QwY3ZaMy0wdGRhbDDSAWxBVV95cUxNWE5WRk1Bbi12LWRVb2lZUVlnZHo2YU1RUjM0bUZhMHljQVlLQ214ZXlkWl82eUE3dkJOZmpGQWw1enhzZWhaaDl0R2FVQ2ctRVgxV1pwX0hGSnpXWGpwdFNXM1QtMHF0S3NkZDU?oc=5"
     },
     {
-      "title": "八分鐘國際新聞重點｜俄烏交換戰俘／盧拉批特朗普以假訊息作襲古巴理據",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQeURYaWRBVWlyNmo5bUhkZmNhbV9oUmp3WTFMWHNCR1R6ZjFsenN5NnRDMFZpWTNEWHFac0dCYUplaHJ4MTFweFh3akNfZV9obWoyeGNfNkhJX19McWN0YVdDRndpX1J3VGlxVEtPZ2dEZmR5cWEweWhMRVF6SVRwOU1XQzNNY1otYUNkd2JqaFdIdFVVYV9oY1ZidzZUWF9MaGVhR3ZrY01ZLW90Q2V3MWNkbTVoUFNwTWpQN2hwWkhrMFB0R2k2aXQwaHJTUVNJX3hHQTFfREtDbGdWUllHZXBVbDIzbWkwLUJZVDJ5UHB2UXVzX3RQUGVyVlhxYkRYaEU0YjlXYm9pSUVkTkJQZG5pMmRWc3YyT1pNR1dUNFBFRkdmR1VSd2hvdU1Bc3lHalhhbzhMN2xQbjdvZDZsSXRRUU5abTIwQkZVTlpSQXR4NDlFLU5jX0NvZXdfMTkzQ2h1NV9TVnNlQmRzNFozcTBCc1p4TTFaaDZlYjl2dzR5Q1RxV180N1lwSzk0U0dsWWVFMGpGZU9nNkUzazF4REYwb1N3N21oakstUWdua2pmb25EaWZXMnMtYw?oc=5"
-    },
-    {
-      "title": "八分鐘國際新聞重點｜亞洲除夕慶祝活動／傳特朗普商是否再打擊伊朗",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPY0IzQTZIa1dUc2F5cmhGUFk3UkdPWG0zUE1Ddm5uSEZvbUJQMzBNMVlOVEJaZ3ZSc1c2MjJiZS00bFgxZWhwT0pJT3BIOEJoa1EwU0tjcnpVVTI2YnQ1MUNfdjhEbXg4alN2SnczQms2MTJ4NW9IUlhWUWVoZTdkNzBjSGVPYUp3c2xmRWZFSTJBZE5RV3N1SXhRTlFVRmZ4bjdmNVdGRWlHbllXamoxQjFCTUZqQTVmSHVmakJBbWVZdlJ2QjlITjJpVEYwWk5Wc1A3UklBRXV4akljTF9HSDdnYTlkcThQYVZtcWVXcldoZlBZSkp3OVJlbGhqRDk3aDRqOXJjYndjSmhHSmdYYzQ1SmJTUkJQcU5tTEdoYm9NTzYxanctNHN3RWNsMkh3dy1SYVVKTUtaZWpScE9YUzZ6VnpaNXZjLUVjZXlNd2pTTENPeHUtZ1VRZW8tdTlOcWg3MEtyNXdRb3JycmoyenZKQWktUnFwZThVZ2dCUWxrVHBkMDBEQjJOdW84cWFLUkViS3BhLUhLSU43eEs2Uy1pcw?oc=5"
-    },
-    {
-      "title": "元旦｜中東、歐洲陸續踏入新一年 「倫敦眼」煙花約10萬人觀看",
-      "source": "i-CABLE",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOS2psWEJtdEZENGJjOFAwdUZXYk5McnRPcV9UOThZd3RPMGswRFJ5a3RhMWtCMWZpanFBVXJFOURNaW1YbTVUcE1GU0FPQndxQlRfamhqTGlvWENmQWpKZkRZVjZYclVmUDkzMzJkSFQzWFZrcGMteUt5dEhDSkEzYmlJYTRfZzY3dlhCb21HTWtodVZ3NzNNUUtLTUNVU3VkcVJmVkVYbTIwYnpkZG91RjhCdmVYWkk2Q2I3bmhSUXdKbk5KQVNpdFI0Mmg0ZUNYaWZHZDFEY04xc0J3SXdNTTFmR2phQnM5MTUxSllSTVk3QUNSX2l1ZVJfc05fMTgxUW44T1hNMTJGZFNobmhWOWtpdk9aV3BzSXMtMEx5aGxVRVhwTzJQSkZmcjhuOFRLR0hTckFkOVNzQlctcm9iZkhWMlh1akVN?oc=5"
+      "title": "美駐古巴使館再次建議在古美國人考慮離境",
+      "source": "www.hkcna.hk",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIcExQX0lHbF9iMllmeDFHaDNuTHVYbHJmbVJ2NkhRYkg5RVlIS1dlMzJ1QUtGQUJwdmYxQzlXUk5NWEU1MTJhdEY3LW0wSER3TUtPd2h6T2xEc2E0WmRiMjdmMU4tcVkzRE5ZcnJqZw?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股低收約1%",
-      "source": "香港電台新聞網",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45VEp5ZnJMTXY2MWhySEk3YjZZZVQ4NXNMLTg3WURTTTNocU9pSXFOWjdsSFBMZnhXbUp3TXRYSnd1NTRwWUlCVEo1a0Nqb2J0bE93c2t2YXhQcDJKNHdtYUExOUZrR3BsWDljQkgzOA?oc=5"
+      "title": "預測：這3隻股票將在2027年跑贏標普500",
+      "source": "Yahoo 財經",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOVhkU1BNdGJSaXQ0UkdKOURocnJDZ1UxMnBpSURzSnk4Q0VIWFoyZDNhR0tCVHRvV3g5eTFfaVQwWDlSLXpvYl9WN1ZIMDRIQWVUUWszWUpNZGdjZjdVUGF1d1QzdjV3X0RwQ2R0NC1LRkNVYTJMU3pxNWRoSVhseTlXUFlhRVhHeEstN2dJREJMbXFrTFhCMVg3Y2QtQzBabnJVTTJBSWpJWlVFTjZOb1FMci1oVGpySzU5UUJTTzZ0dzAtRFR6aHRwa1dJVi1VV3U1czdta1hrZ2VsZ1N5b3k1OHBRY3pJQTcyNkViZjVkMFNOd3FGSExHQzd5MWpUS3Y2b0ZB?oc=5"
     },
     {
-      "title": "隔夜美股 | 通脹猛獸扼殺“聖誕行情”? 三大股指四連跌收官2026 美銅狂飆10% 布油暴漲7%",
+      "title": "輝達創2022年來最差年度表現華爾街看好2027年強勢反彈美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGhuQ1ZVcDRWc1JJbk1ROTBHb1Z6TTZYQ2N0TVk4TjhhaUhYeHdlVm5RMlV3YUN6c212YllaT0JZWnBpRDNzcTN1MHp2Z2pZbW1PMzFjWlRoakw4LUp1NGlyblA5NTFBN21EZkYtT3NmRXdlSzZaQTVkcE0yZmh1TmQ2WGhINlNabDB2Yw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT283TW5XWlFNWDRMa0lzUzVXUjNDdF9kbEpRM3NGMTJKRjZYcHZTYmUyaHVmYVV4aTJrNWRqcFlyWkdDX2FhSENhWW9WMGF3MDJVTGJtbUJTZ1VBREJ0TUdYOW1vWDdvZHZMWDU3X1hyUzRoOWxaWG40NWZyXzRRWGlKVjZ5bVYx?oc=5"
     },
     {
-      "title": "美股四連跌收官2026 標普500全年仍漲6% 連續第四年上漲",
-      "source": "香港01",
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPczA4U0pFVEd6UU9XTllnUkVLdk9uczc3MERocmxpWTh2LXJBWHVNUG8xY1VBUXg2SnRIdm92UXpTZ0k2MU1YZFMwX2pRanNsd3RiOE5vN1RwejF5MWZEUXZBQkFtbEI3UHJoWVdHdXNBbFdZTlFBQmJBV0k4SzdkVXVEYW5YVy1mN2JCQUU0dy1CYWNSdGVYSWV6aU5oM1d3alNwVm8yNTNoaG1USV9wQjREMGZweHlwcVJlYk15RFVZeGRwVHNSWTZKRjE2akhfWnBCS2FvVllUT3pHRXhQZnNCTkxvRkVnenlKSUxEcHJMSlVvcTVpa2lrSmNjQXZCNEYzN3pUSl9TOTA4QkhGaHJOZGRxa1AzZE1pMUw4d0dIUEY2VkMyQV9FbHp4cDJwYlluYy14Qlo0SElUaW1IUUoxcHJNUWNkS0ZycmQzUWRpT1dvNVRmcXdUb0VTR3Y2RmF1b3hnSWg2VFRLLVdjVGlkZw?oc=5"
+      "title": "美股盤後｜市場關注輝達聽證案進展，費半漲勢暫歇，道瓊連7漲 1203｜豐雲學堂2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZF91aEdrSU84MzJUaTR2Q2NhODNvVWpYM1UxRW1vRW1yakVoVEV5LXppWXlqXzhKcjFGNDFWSlBxaXlORzVJdDR0b0d0UFFtdUdYMnlxSlRZQjBkSHBOQmRLamY3b21iekFzdzUxeXFkVkV2d29NVHBPZjN2ZGhXU3lvNS1CYmxHc3NsVTdTQzAwX29NMmh2WWtzbjgwV2pFRGlZalk5S3I5QVJMRG9nVnpUa2NYWVFpMTRrTW10d21mamVMX1daeFh4LVpzVlNDVnZGVXYyZVByRl9WRFA0MFZHMU8wclVoM1VrWm54bWdLWjZnX3RZcGM2cGxyTTVxc0FBSXZncEZqX1JoYTZ6dVBGekZ6V2x1TkVWT1pOWVkyQnFoUS1sZE5pQzN5UkprWEtCaWpKbEVreHVMYS12M0g5ODNQQk9YUWNrQ05SdFp1aWhMbUFoalBaWlc0Q0ZNekVnX0ZXRjVhbXgtbV9wbktZQWFFRWxXcG92aDJYeXRCZ1FaXzEtMmpRLXlmWVFMSEEtVkNTMjlUVVlLWFVzRzJqd2FfYzgxaFJyQTVxWjlPc0VmUjhmRjNvb0o?oc=5"
     },
     {
-      "title": "美股跌足一個星期 全年計保持升幅",
-      "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPV3BzN0diLTdzcVhRWWo0X0Z6RWZLV1pzeWVfNEl1WWc4TkQyZmdFZGFOOVVteFNfTHVES05WZHY5VjR6V2gwcnMtbU9OckpMamVSRW9jRUdxcUJrTmJ2QmRKMjFZSG9MNGUyWnVodHRWWTVmTE1XVkgzX2FVNUczQnFkMjBITVJNc1ZfUmdvZjRTb0otb3Jvb3FfOTBkTHJEc0N5aGg1QTFockFCWXVfRjNGTURUeTJnNU9BZWJIY3ZDaHdHM09oVE1iSkRpa083SWhHa3RNbkFodUdnMXY1NmZNcnBWakU5N3RQTG5sTHRRcFZZX1M1OHFPUQ?oc=5"
+      "title": "27年初聯儲局最🦅之時，大概率就是美股的底部區間。",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2YxMG04MUZ1QnB1WEdWQzFJLVhfVl9zNjlrSTh1anJhLWtienhEeW1lOEtaNHJpQXVVNXB6b1dhMFNrdldHbGIyWE8xdmV6S2VxNFZLZHRTUmFuMVN1OGotXzZrb2xDOHR0eVlDR0FERDdUR2E5Y2FqTFRQVHhzZllfZXFYQU1EVFZ5bGJka0tMV1VQVkNpQ0otMDJXT2FIZFpMR25UNA?oc=5"
     },
     {
-      "title": "美股四連跌 受累債息飆升及油價急升(曾惠琪報道)",
-      "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94X3lWOXBqZFV6bG95QmJ2SFQ2UnVwQW5qYy1SdlpXbFZ1WGtKc3BTeENlay1HMkZuMl8tOG9nMDVieFh4bjktTlNLOElpUU1TTmJqNkNEMmxEbjFscUNVakVWTmloa0FldnR1RmJ3?oc=5"
+      "title": "彌合週末交易缺口：長橋與Bruce Markets推動美股交易邁入全天候時代",
+      "source": "香港財經時報HKBT",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMzUtUDBBUUVoYkZkMVV3Zk1fUVlOQ18yclpPdDM5bkxqcGFvMGdpWmliVGFzQVp5QkRwclVEZS1JS1NVQmlGQU1sQ0l1cHktQndlaUFST2F1RDhyckxLdFNoZ0R0dGE0YkZlVmpuMHFvemkzUTlZNzk2WTk0ZS1IQnU2WGkwMWdQeERjWHVrTmJBcXJQNzFyYkFydnN1SjVUU1hrV0Y1amZTMVpNX21EYzRWTWxsbWlDdm9GZlFjZ3Zrb29PT2t5LU94dEgwOEZidktBaE9feTJ0QW54R0trYTlpSmJxS2x5b09BOTB2X2RZTUF6WnlRSjloUU50U2k4dkhEaXoxV0IxOHhFS1RoVURiMFQ5WkVFTWUtelk3UzNpWlpvVUl1bW8zSmRsUm1sRThUcXRKTklYTk1BMWpMdTlnTmNKS2IyNkNWdldLTkZCN2t4?oc=5"
     },
     {
-      "title": "全球經濟指標",
-      "source": "鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5"
+      "title": "美債收益率創27年年末新高 美股封關全線跌",
+      "source": "大紀元",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9STzhhckxRc1BQYXBHMXE2LWgxVVJYNS1KSjNCNm5NS283SEVYY3p6VzdDLWVMWmM4ZmNMY2x1ZEVOSE15a1R5bTVRdXVNVmlUcUlsX0RSTnVBaFhBcjNj0gFkQVVfeXFMUEJzc00wT0w0clM4OTdLXzV1NlNNeXpQSlQ1WVltRzU3RzVoTUNhR1dSNC1Jb05DMzBlZjdSNmFNSkRDUHRWTC1HUVdvOWpOVzNXQ2xEajFick5PS2twYndORE44Mg?oc=5"
     }
   ],
   "events": {
