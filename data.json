@@ -1,80 +1,80 @@
 {
-  "updated_at": "2027-01-01 16:15:25",
+  "updated_at": "2027-01-01 21:24:23",
   "gas": {
     "current_label": "1月1日 (現行油價)",
-    "current_price": "144.9",
+    "current_price": "151.9",
     "predict_label": "1月2日 (明日預測)",
     "predict_price": "151.9",
-    "trend": "↑ 明日預測升 7.0 ¢",
-    "trend_class": "gas-up"
+    "trend": "→ 油價平穩",
+    "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "美國為何禁止銷售中國汽車？",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTG9tTmQzYmVuSVVxT1BhWXFJaExQUmVoOE5NVUxiY0NmR3ZYc1djekVISF9vUkhXc2ZQYS0wei1XS2dwTURGQk9uREZEYlluM3ZpVTgzWHMweXhuQnZua2wyZElMZ1XSAWxBVV95cUxNQkwyU2FzSC0yVkZKeFhESnpPNjZ2VVZTV09reDJna0p2N1lGY3N6RXVPekZObFdmb19OOG9FLTh3WEt0R0Nick1xaWJqRExvUHdhYV9JMDd2eUhhQmc1LWZFQmZCZER4dFg3aHA?oc=5"
-    },
-    {
-      "title": "歐盟停止進口俄羅斯液化天然氣 禁令正式生效",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaS1SZFkzTHZTVDNzSHQwalAxWkpLVWVLRFp5OHBtYnRVQVdvcWhNalFaWm1wSmV5TG1ybEVPcDFHZDNmX25ub0FiSWtuWUpMbjRWbTNISE9PdUNKSGZSZ3A1YmpPRll6Um9MSUtsdWdFX0R4aVpDdkEzbTRPTW9yVEFQQmJMX3I3ZkZFazhNM0ItN0lIMHlFaFc4UWVSQVF6dGJIMGRCLTE0VHQ5eGRfZ2xfQlRlQjk2UFlNRmxTUE55VWQzVm1nRzZ5WEl0aEIzSGRETTlGLTdDTVdwdUM5d01scEdqMkJiLWY3V09ncDhUbFg4QzlxUjhsNFpCa0NyT2xPaUZDcktqdDR3NDhvRVM0NzUwdUpIY05objhrU0xNSUNHd0tzaFFzSlVYU2xlbXZUWWxrNF9MbG5TcnpOUExGSkVBZWxfWUxDQ0R3bXh5SFU?oc=5"
-    },
-    {
-      "title": "立陶宛接任歐盟輪值主席國",
-      "source": "metrohk.com.hk",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdVJSazUwX3hLV2lHMjNzb0ZGYzQ3TGU5SVJ0di0ydUR2WTQweU5VcmZjZV96R1prZTd2c1VocjFVRF85bVVJVHRXaTlhU2Nremh6REdaY1F2TmViTnI5ZmVkVmR2MVNFeDNpZWpEYzNhMjQ3YXVkeGp4OF9fR0JVOHZHcVV2RWtNNk5nQnVPUVZsUl9JelkybC1SM3pyZlc4bHV2c1VFcW95ZGVzUXZ2U1MxOXVkdEhQRnR2SmJySXZjLS16VFhXT0RBWmw0SG1kQWY2SDRWVmU1bWR6UGJ0R0txRXl2dURDSHRuU0FR?oc=5"
-    },
-    {
-      "title": "加沙巴童廢墟過新年 - 20270102 - 國際",
+      "title": "美國防長：最新情報顯示伊朗再推進核計劃 圖謀美國城市用化武 (09:40) - 20270102 - 即時國際",
       "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLUhUSkxsMVF3RW9iYWFQcXZlXzZKUXRVaWlxOHVWam01MjY0d1J2OUl5cHdhbWFSTk11b3U1NEg5aUo5RG9ZYTZkX2tkZjVMelB3aEhtS3lqdlc4YXQyX3BySmZFOVNMYTZhYlJGRk9uZmhCT2J1elNVT2R3NWZTdExxT2d6SmRhQlBuRjFUYUdLMjdwV2VzZUpHWXBJTDg3UTN5OHVySkN0YmwwNmNuZU9SVU1ESWxSMW9XU25ZMHFvX2JOb0JjM3dNdEZIc09QRzhRaXVTZWhHZHpCMjNJWUdNMDE2Q2xiUC1UdzE2cHNQZkdjRGxjS1BhNA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVZibkxBRVE1ZEFKajdGU0VOR2k5VmNtZ1htZ1c4dkZJemhZX3QySlVqMXRjNTdDT2dfdFBfVTE2WXU0Yi0tR0hTZlNtbklJX1U1Q0Q5Y1p3YTZlU21DT3M4NFF3ODllOHBfSWlDdFRsaHYzc0dtdllIVFNRN3lES1VuQ2JERExGZXpQOFU5NjZNblRNS0VxbHRCb19JcVhYNUpRQk04R2dpa2xHaXB5NjVXRQ?oc=5"
     },
     {
-      "title": "全球多地新年慶祝活動發生意外：美國多地槍擊致人死傷，法國篝火爆炸致23人受傷",
+      "title": "最新！特朗普確認美國對伊朗發動新一輪軍事打擊",
+      "source": "中國評論新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFOThGcDM1SE5SUzAta21TWFJSRkptN2ZUS1I4djNGQ0swbzR2VGpIMERqUEZkd3lkZ0RFVDFKRDI1czJKSnJFNDZlYWIwWjlqcDBrZjJYdHBhUlBDa2FIR3ZR?oc=5"
+    },
+    {
+      "title": "美國對伊朗使用「炸彈之母」美軍十年來首次動用美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVp2Z3BvcnJfbU5CNGJPT0ZTYUtZaWNUUWxMMkliZUx6TnlWWE5QbGU3cGF0ZjAtWWRrdVNOQzJTVmJRcHBFWUxTWWhCaFlDdkRYN01CbkFlenFXaHBCYjJCdlZvb2lCNmZ3Z25DRHp4U0RUZGVRb0c0VVpxVERWeUVQa0MxdDFR?oc=5"
+    },
+    {
+      "title": "美國再度大規模轟炸伊朗 美媒：特朗普已批准多輪空襲",
+      "source": "am730",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPZlYxVlpQT1FORjlmV3dMbVZuZnVkako3WUJSLWNVaGZDY2RMc0FwSDRLLWF5N1R6R1pybHJuSGoycGM5Y0dlM0FYSmNTMWl0NGlscTlidFppdzlRcHRHWC1KN2NGTndFejYwQVVCeFNUU1NqbUtXWXpDUURFcmhyYVZDYlZWRXp4TWZRWmY0cXVBaGV0d2d5ckgzN0hnbWszVkphc1NiaWRTM2o1NTk0azlsbEdVVlFDM2IzX0xIcERDbWlacFFQUk9oSGhwMnlhdFlhSFcxMkhpSFRFT1ZfUXpXcUQ3dTBBbEFqOHAzSURBdEVHbzd6emZ3MVpNTDh1bFNXbV9mRWgzbktUR01INnduQkM0YmNzczFqSnM4d3k1Qy1fOHRhLVlMU0hkRDBTWkh5OEhuMTlMUXJyZnZqcGs2eHJZT000LXE2OVpJb0tLNkNoUGR2eDlIR3NRZDlBckVyLV9uUTU0YWl3bDNiWHI1eVlvS0l6?oc=5"
+    },
+    {
+      "title": "八分鐘國際新聞重點｜傳以色列試圖暗殺穆傑塔巴／美歐受風暴吹襲",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOeHpYVm9Kc2s5N2xCbmYwYXd6NGQyZzFldzBSUmNFdFlaY0pTNlB4TUMtcjNoMTdGTlVkVVNWSTZEa2JOTkE4Z1V3ZFRacmZVNWR0bWc3aGY3Ykpkc25jczJEcW91UmZTLWwxSERuNGVDZGNVRWhVbDFQQ083Smp5eGRqTFJpRk9tLTlMZTY2YTl0WG1OVlBRZERCQmZTcEY3dkZGS2dnZUdPR1F3QVh2YU9nWnVkMEJVeXZzQVRPOFBDbHA0akE5SE1NVTNFWjRvdi10OXFQVGNCUmx5R0N0cWhnNHgxejRNMmZJTERUNEpJTzBpYkl0MmNuZ094M0lGVG5kRTlYOVRTUzNUQUtDX1B0eUJWcEpSVU1aeHplY0xNWHhZZXZveTZOWGJvQjJmZ0pnMTh6VE5qR3duX2RCaDFOTVpBZWNvZkVlSU0wWTFOSnZPZ3ByNjJVdjZTTnRZbERSazFqbGJhZUlJVkpMckdCTExwSXRRMFg2dThaUXVOU0xiOUg2WEUxa3NfeTJsM2sycGVHbw?oc=5"
+    },
+    {
+      "title": "法國世界報 - 中國電動飛機取得的突破，震動了全球航空業",
       "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPMTJUWmZEZFZ6bC1NNkhia29mU3N6b0ZlSTE5VkZSSHlrQ3NKeDFVU2hoTjNDemZDQi1rZ0stdXhwVVNuSnJXY3c0Zm13MU9Ld0FQWUFydFVDNHdnQmpDYVdNaFZ4c0NsOTY0OGRVV0V0WUJOVEN0RUQ1VWR0VGgzTjFzdVc2MndPVUFZcGFmanFXbms3MnByTlhIa3c0UkFMd3ZQZ0M4M3ZxX2VWSG9UVFQwOUpXQndlWWJ1X2hLR1RiTUttV0lwWndYUzdTU2hVOWtBdVF0RWNuRG1tZ2RMbk1QSjNxVTVQYnNwSm9uWlhKbTBrZWVEeEhxeTJ3cmlTSjU4dS1FcEdPN1FZcTdBV1ZnUU5XeVZ0ajVHTVpPaWZiQmdsSG1QdEVsUGVDTUxlY1V1NTlVWFhWbG1zODFkY0hXMjUwMVpzSXluMDRBUHFNYXh4b3cyVzJGSWIzNy0yNjBpY3kyLVlDMXhNWlp0UnJvMElSNXE5UHE5Q2I3Wk1UcWJnMmFtUHlJY01SbVNfbTdONzBSUWc0ZENQMnNWY3h2ci00VkZ1LVFlM1NkZEhHZ0w5czdVX1JlUmN5YW5UUGpmSm1uUDljN2xjUEM5T2F1bW9LTmZmR3hCdVVGNGtnekl5ZjVScHg3UFF0YkRpY09wLUJRb1Z6WERxZndYWWNCUmpNbE0?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxPVHdOTkM0SGE2VGV5UzZZeTVMRG1NZWlzdzhrb3d2X2c0M2FTejJEWVk3MnBCWmlqelpMQU1yV0hVc2Z2YllaNFpvZFZLOXlFSzg1RUw2dUlPNGUybGxTbm5NdXJIN2lMeDZpcUMzeVoxMHVuUHJmc1ozd2s2UlRTQnV1UEhqREFvYk1PaXU5eUZ3N0RyNXZOaldFLWJxRWo3aXVxbFN1Smd0MTNSNElkcFptQUpZdGxQd19jQjl2VmYzVDN3ajZ6enNnYUc2TVJqdDlmMFBucER6bWlQODcwbjQtenBEMllneEg2UXVNdWNhSWZoWXlvS3lnVnFqbG9oT2V1VkRVbTNlc3daRHBNaG1EQ1ZyX3p4SXJyX1h3MUl5WGxOUlN2NU5iVkhBVl9OVFdJN2tzdXhTS1BZT3NVNjFfSTlOS0JoMGlGZkpOa2pRTGwtTE9nS1RBcWFjQ0M1RFp4V1I3VUNQV01kS1RBUm9CNVdkOUFER3NRTEF3dmp1b1pOcWxzU3NKS1IwNXlKS0tCYnZZOHZ4bWM2blF2VjdQYzg?oc=5"
     },
     {
-      "title": "全球主權基金去年投資中國飆3倍",
-      "source": "信報網站",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNd2RmWnAwZlVDcWJFV3Y5eEJfYjVmQzA5ckpOZktkQlFBajlOcjFmcXhyb1FnUXpQUlZkaWJEaUZLYlAtdk5oSEtjOE9lUHhmdVh0b2VYNWx6MlY3V2Q4WEF3NkVLT2hiZnowcDdNMmJNaVRtRFZ4dW1yR0o5dlBZTmNXZmNRQ3JDZ3ltY1h6OE9QeFlUVnBXVDZ0bi1EeW5ZeXhJcTBId3dPTzZqRHV2TmI0UzZiZW5lMXJSdHFOUldxZmNGY0NtNXZieE4ybzhKU0JaeGxva0dQcEJ6UDg5WlVLbzhlNjRaVlBiYzVUODItSzVhQy00UFdHYXlrZ2xOZVBqaVNUUF82bi16Zl84Mg?oc=5"
-    },
-    {
-      "title": "美國專欄 - 迎接2027年，美國將面臨外交與內政多重挑戰",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNT1RDV0ozS1R0SGYtSDRlVXR3RkRjQmZGNFNJdVJKazRwUXdmODdlY2JRTHRQOE53WWNrVDdrWTd1Y2g5LVpETWtiMEszd2tId0t2Mm9pQUxlTVpqQXp0NW9VZmZIRmU0dTkxODY0ci0yZGlGTkotM0liZHpIVDJFUWRiZzVMVGVXVUZDcHhPMHlwU1dnd0tWMjFTb2ZCYUc3Y0VjYWs4UFg0SFRlRTZkTHNna3lxS0ktbTF0dURWeEExTGlmZnk2UV9EUHJQWjRQSXhDU3RZbzRiNEV6enhUWmt1enJBWTgwODFvVjlpVVFfVXRWcTE5RkUwcDFiX09hckpwYTJyVGw0Q0dvNWFrWnU4b2MtRmRobVBONS1HV0tNcEZIMkludlFXaEdFdTRSTXRFUE56NFlVWGVwX0huZFBpQUwydUpzYlY2TEI5Q0Z6eVFPbWNSNTNsM1UzMGZaazdZYnJzOHhRVkdaTWNmQW5CS0ZlNUhUWGRaYlM3LWt3NEtUOXc?oc=5"
+      "title": "美以伊戰爭｜美國以色列向伊朗發動新一輪攻擊 德黑蘭等地傳出爆炸聲",
+      "source": "Now 新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pYmttb2lZbVpOT2ZKOXVMdWo1dVp4Q1V5cTl3U3pydzN6cnZqdEgtSG1VcXVWMHZXRERvd0pXck1LVklyRE5hRi10ZENFV1dBZjN2V1MyZHNZZWUwN3ZqVHRNQ2RaOUZVZTdkaQ?oc=5"
     }
   ],
   "news_stock": [
+    {
+      "title": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQV0lmN2JYejc2WUJMeXZNSHB3aUpfakVJTFRyQ3lpanRzOE9ZV20zRGZwWFVieFVucnNiMGpYdEJuYlFYNFFzLVZ1TWpRdXRPTjVWbmxSdXdwZ2h0SzZmdzF6QUd4Qkp0NEJPMGFXQ19zWjNZSFQxYjBBVDc0M3JRbFNrU1poZmVTTDNmZ0tkMnJfbmF5SF9faFU1MFpSOVNnWTdYRGVPS3ZqeUMyOVoxTDRERzhLVFk4NlpacDZEb2lnMEhSN0dHcG4wS2pud21tTWFYU29pT2JOcjBzS2lKdlFaRE9tTFhKMWN5RjFOcnhRa0IweGdIb1JJcUtlRUN1VUVsZ0NKa0d2RE1SRWxDTGlWQXpfRko0ek5HNzRHUE5iVWY3RzRMakVwcFdYLTBPZm82blptRW1LWjFQVnczYW1McUY3cTZVWEZId0xqQ19LNnNWdmE1amYzWGFBRnpRM3h0aWxXUQ?oc=5"
+    },
+    {
+      "title": "美國紐約州AI安全法正式生效 開發者需公開模型安全架構並定期評估",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmFiaDV0MlBMOFVoVFNpbHZuTVlOOVRWcTdRNTk4b0p2ejdsM0ZHYXBXc3BVeDZXcC1fWFdIY19DU2R0TG5XS3lYTi1QLW1PZEN5a3ZCeVJnNl96dTRzZmJqbThJWFJZU2pKLTlTeEVzdU55NlNYYV9QY2gyZmtNU3ViVW9ZY21CcXc?oc=5"
+    },
     {
       "title": "美股三大指數除夕跌近1% 11年最差 - 20270102 - 經濟",
       "source": "明報新聞網",
       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNTjRLTXBqLTRJRVRWeWREaXVpanFfUFhCWlhZa0phRXdiUFlfRWU3T0xRUktWMTIzUlFVUjlXS0xjZ0ZxdmRYc0dPZ1NMX1hSQnluakY3Y3pES2VUbjd6WnlpV2ZyZG9XQmZmV1RsbEM0SDh4dC1uWmdrb0ItRDR4WEdvNVpCa2tlZkpRM01GSFBVZGRqNzg5b0J4elJweDM1S3ktNjFubDFkcGNxSC0zQzhhR1p5V0NzTEtOeFN4TmFEY2FzbWF1a253YXZYeldZTldWTnlLR3ZQQ01zNWZJb2w4a0FWN0J5R0FrbUR1amJPaDBVSjBNeGNrV2lIVC15dFNHcEpjSEp2T252M2k4RHdtYTE2d1FCT0x4aEtyRmtzSV9TTTZURlpkMjd2bHVj?oc=5"
     },
     {
+      "title": "2027 美股還能漲嗎？華爾街點名六大投資風險：AI 泡沫、融資壓力、資安攻擊與美中衝突",
+      "source": "vocus",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1Tk9qWTg1WGE3WG00OHpsY0lMallCeTI0WFBFNDc2NHAtQjVVZFZvMXRxWnM5SXFPZnlJYlJNcXo0MXpiM1Mzb0d4ZjA2U0VRWDNsV2ZNc3BaUEZkTUHSAWNBVV95cUxNVzdCSHVJSnQ2d1FDU3RTM2hSSjhBSzJOdFQydFN0dVJkTnBDbnF0ekhkTXdUMS1abWxFUlI0QVZ3MnpwVEdBWTVmcmd3WUtDZjgxTlU1VzRnZjM3OGdKY2FVdDg?oc=5"
+    },
+    {
+      "title": "美債殖利率衝上 5.21%！彭博策略師 Mike McGlone 警告：比特幣正把美國推向中國式通縮",
+      "source": "動區動趨",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWFxbWRleFNGTDVHb015Z2lEYlQ0T1NkWXYyN2NpdkFpM0dlclIyQmtURWlHTnNwZHgwQTZxVThiMVdaVHowSUJKMll0cnp6cHlLQWxZVC1nX2RYZzZmUE04SFB6dkItZ3lfRkozYXl3eEVPRFMzd0p1OTRYTFlhUjZqRFloMGRNU1Z3SFpPUzJFUQ?oc=5"
+    },
+    {
       "title": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球",
       "source": "UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKb3p0ajZodV8xY0RRRlV6bTZhS2NSLUhqUWxXTEdUSkl5RnNJR2xsaXRubVk3UHFZMU5Id2lYT09XdkVIdUpvSU40ZU1lR09q?oc=5"
-    },
-    {
-      "title": "10年債息破5厘壓頂 美股開年迎三大硬仗|香港經濟日報",
-      "source": "香港經濟日報HKET",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQbE85WTVxRkc5SVh6S3ppZG9va2I5SEZ0Nzl1T2taOGFhOWxhbGktRkJ1bjJXdWxMZUJzcWFVbGdJRTFLSjNDU2ltMktpaGoxNFE0ejZtLWI0dDhQUGdYR2Y4Mm5FNTFJbERlLU05MFliSXJHb1NSMWpZR2ZnX2E0bC1VY0VUS1gyZ05KMzdkVG5NVEZIMkgwQzZWT0hoVjJRUE00dFFYTnZZTVZwWHRtZFN2bDlLTGV2bHZ4Z0NPbkcxWTEwVmpWYnF1WWhDVjhGWnI5MkRuSnFNMWZ6cHNuRHgzckFtMDd4eThucDVpQllYQ2xwUWJGLW9CNEppekstLWlNei1LTGlsclVjVlZieXUycEQ5LW1GbTZCZklhVVAxMXhvMnBR?oc=5"
-    },
-    {
-      "title": "美股去年升幅遠遜2025 納指七雄表現兩極",
-      "source": "星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSmhwdWI3T1FRck02WDZIQlYzdXd4dGNQTTJzMEZUWGhQcm4zak9zMVh0SHc0amFNb3BING5LOTlBeTAzVkFxSTR0THcxS1ZlcjUyakMzLXpTdjBWWm5jd3RUdHpPbkVUb3pyc3VZRk9rSDBXdnVGV2RpNUxaaWtZUW5TOGlWRGxZTW5tRm9Fd2dOVU5pME9Jc1Y0YWNESzZXSFpBZDRnQlk4WGlvWXprUFZIczRfY0h5OUs1VWVJeTg4Wm9KREhUMkRhdkwzZE84SEpRQ09UdUZXNF9Jdk0ta3hjZkxDNVNObzE4amZzc2I3RllGRXVSN0c2anp5dThzS095N095clN1SHNXcVJ4djRkbGtWc0g5SGxzbi1YSE1JS1hy?oc=5"
-    },
-    {
-      "title": "債券市場發出警告：2027開局，10年期美債收益率站上5.2%",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HZFZNWlJRczBTSjBvbDltVGdEa0pBUkNFazQ3N2tqaDZhUXEta2FyS1ZBWDB1WEVPYkdyTC1QNWJsOVpkRXBMTHVpU0xKS0k0WWs3WktoSUkzR2Vu?oc=5"
-    },
-    {
-      "title": "外媒看好歐股2027年回報超越華爾街 AI投資增速恐放緩",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYmxnU1JzdnE2dzlSVWxja0ZfQ084dU5LODJaRm9wUTZUQVlrMENIZ3RrUElQODZKRzdPRDdnRWh4VXpCQVBfZFEyQVg5b3BHbDZjNEFwUmlxTUEtdmkwQTZLcWtZblNCWm1DR053ZF9yWTkwMzFOTFczSFd6ZWxQSnE0SVMzcEtpM3lTSXNFWFFQRThPMm12MURpUlVLaFpYemJpVE1pUW16bk4weTdKSlhNbjNOeEkxdklHX25PSlZpRFRvbHhRWEt3c1ExNWVvVUNMVkRhenAwTFJrTTFpOTloYWlWOV82aHRoZENTSGdlcXVrVHk1ak1PRGdoVE02VHEwdTBXZHltVzduZWRhMmRpVnFfZjhqYjBSTU1QejBhcF9mM2ZmNFlNX0pOcExVcm96a18wRUFEeFg0aGdHU3pvX2xQUXZKYmtKSjZTc2hYSFo1T3Y0V20zMm1iT1hy?oc=5"
     }
   ],
   "events": {
