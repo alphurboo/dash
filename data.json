@@ -1,80 +1,80 @@
 {
-  "updated_at": "2027-01-01 21:24:23",
+  "updated_at": "2027-01-02 07:15:23",
   "gas": {
-    "current_label": "1月1日 (現行油價)",
+    "current_label": "1月2日 (現行油價)",
     "current_price": "151.9",
-    "predict_label": "1月2日 (明日預測)",
-    "predict_price": "151.9",
-    "trend": "→ 油價平穩",
+    "predict_label": "1月3日 (明日預測)",
+    "predict_price": "--",
+    "trend": "⏳ 明日預測待公佈",
     "trend_class": "gas-neutral"
   },
   "news_world": [
     {
-      "title": "美國防長：最新情報顯示伊朗再推進核計劃 圖謀美國城市用化武 (09:40) - 20270102 - 即時國際",
+      "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNFp3QnRWeVh3MVlhbV9LRl96X1poenJpa0xmZDcwVmRvNWxnZ0V0REhkem5xTmNRYk1GbC1vWlZUQWhoTEpXTkdVOWlJVE5oaTE3UG5CR3liaUU2aGZaLTZ1X0hHcE3SAWxBVV95cUxOVTVULUlKVmJROVNfc184X29MbHY5aEMteHRURnUzM3Z6aDJ4dVBSSUlFa2VpbWZQcGlPM0hVZTJ2dnd0b1dONzhmN0VyQVQtSHpHWE9pdXdnbzlsMUtHcEMtTVBKZzBFa1QtZG4?oc=5"
+    },
+    {
+      "title": "美駐沙特及伊拉克使館遭無人機襲擊 駐中東多國人員就地避險 (16:55) - 20270102 - 國際",
       "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVZibkxBRVE1ZEFKajdGU0VOR2k5VmNtZ1htZ1c4dkZJemhZX3QySlVqMXRjNTdDT2dfdFBfVTE2WXU0Yi0tR0hTZlNtbklJX1U1Q0Q5Y1p3YTZlU21DT3M4NFF3ODllOHBfSWlDdFRsaHYzc0dtdllIVFNRN3lES1VuQ2JERExGZXpQOFU5NjZNblRNS0VxbHRCb19JcVhYNUpRQk04R2dpa2xHaXB5NjVXRQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPVmY2QXAwM2VTUm5wcVhQMFJ2Ymx1aTNNSE54U0Jfb01zM19UNHkzYklObXhhVkV3U09RXzlvb19pRG8wT2pfMnBsLWhFLWdmOE56em9GUFcxRjhyejVpU09ITk5famNMSGFkU3FGRHViSU1YUkg4RFZqQmdaX2k5UVB0cWxPTWl4bmhqWC1qN25iQ3dUQmN3NXhFb0lTTVJLZGdYU1A1WjVpN2MzSFdGTnAwOGNrNDhuU01KYzBSblVjQWp5OExzYTRKVm1ZZ0RMYjQ4X0FPaG5NUVJXZFFtLW93Y0hCZi1jSVlHdzVRYmhpNW9PdldWUWdEVXJ2VkxtTVVYQnlGaE1pbl8tSWc3TDRjTFhtaEMzVU9vTzRHX0xHT1kyTG1FV1lfLWxSZzc1SVEzdXlrTVZYMWR5WjBBS0Yxa3NqOUpsNHNSekIwRVBBNmRTNVpXOE5EVU9mWDFTa0NQVW1ScDZmWTJHcDdxclVVRkVzbE81dzlLLTJGVjlyekt0SUdlNVVCLVZRRWF3NjhTTnFwNF9HMXRrN0lFWDRiMjU1TXFSZTk4Q0hhTkFuNE10UTRVWGVwU25qVmxBc1VTSVplbnJzRGJwTW43ejd6UXI?oc=5"
     },
     {
-      "title": "最新！特朗普確認美國對伊朗發動新一輪軍事打擊",
-      "source": "中國評論新聞",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFOThGcDM1SE5SUzAta21TWFJSRkptN2ZUS1I4djNGQ0swbzR2VGpIMERqUEZkd3lkZ0RFVDFKRDI1czJKSnJFNDZlYWIwWjlqcDBrZjJYdHBhUlBDa2FIR3ZR?oc=5"
-    },
-    {
-      "title": "美國對伊朗使用「炸彈之母」美軍十年來首次動用美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVp2Z3BvcnJfbU5CNGJPT0ZTYUtZaWNUUWxMMkliZUx6TnlWWE5QbGU3cGF0ZjAtWWRrdVNOQzJTVmJRcHBFWUxTWWhCaFlDdkRYN01CbkFlenFXaHBCYjJCdlZvb2lCNmZ3Z25DRHp4U0RUZGVRb0c0VVpxVERWeUVQa0MxdDFR?oc=5"
-    },
-    {
-      "title": "美國再度大規模轟炸伊朗 美媒：特朗普已批准多輪空襲",
-      "source": "am730",
-      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPZlYxVlpQT1FORjlmV3dMbVZuZnVkako3WUJSLWNVaGZDY2RMc0FwSDRLLWF5N1R6R1pybHJuSGoycGM5Y0dlM0FYSmNTMWl0NGlscTlidFppdzlRcHRHWC1KN2NGTndFejYwQVVCeFNUU1NqbUtXWXpDUURFcmhyYVZDYlZWRXp4TWZRWmY0cXVBaGV0d2d5ckgzN0hnbWszVkphc1NiaWRTM2o1NTk0azlsbEdVVlFDM2IzX0xIcERDbWlacFFQUk9oSGhwMnlhdFlhSFcxMkhpSFRFT1ZfUXpXcUQ3dTBBbEFqOHAzSURBdEVHbzd6emZ3MVpNTDh1bFNXbV9mRWgzbktUR01INnduQkM0YmNzczFqSnM4d3k1Qy1fOHRhLVlMU0hkRDBTWkh5OEhuMTlMUXJyZnZqcGs2eHJZT000LXE2OVpJb0tLNkNoUGR2eDlIR3NRZDlBckVyLV9uUTU0YWl3bDNiWHI1eVlvS0l6?oc=5"
-    },
-    {
-      "title": "八分鐘國際新聞重點｜傳以色列試圖暗殺穆傑塔巴／美歐受風暴吹襲",
+      "title": "美以再襲伊朗｜北京指罔顧國際社會促和努力 俄批非法侵略行為",
       "source": "TVB",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOeHpYVm9Kc2s5N2xCbmYwYXd6NGQyZzFldzBSUmNFdFlaY0pTNlB4TUMtcjNoMTdGTlVkVVNWSTZEa2JOTkE4Z1V3ZFRacmZVNWR0bWc3aGY3Ykpkc25jczJEcW91UmZTLWwxSERuNGVDZGNVRWhVbDFQQ083Smp5eGRqTFJpRk9tLTlMZTY2YTl0WG1OVlBRZERCQmZTcEY3dkZGS2dnZUdPR1F3QVh2YU9nWnVkMEJVeXZzQVRPOFBDbHA0akE5SE1NVTNFWjRvdi10OXFQVGNCUmx5R0N0cWhnNHgxejRNMmZJTERUNEpJTzBpYkl0MmNuZ094M0lGVG5kRTlYOVRTUzNUQUtDX1B0eUJWcEpSVU1aeHplY0xNWHhZZXZveTZOWGJvQjJmZ0pnMTh6VE5qR3duX2RCaDFOTVpBZWNvZkVlSU0wWTFOSnZPZ3ByNjJVdjZTTnRZbERSazFqbGJhZUlJVkpMckdCTExwSXRRMFg2dThaUXVOU0xiOUg2WEUxa3NfeTJsM2sycGVHbw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQZWtFLWlKak1wNTByeFlhekhCTEgwenNfWEpMMW1VMlk4T3JBaFk3V3JqeDZSSDRQeGd5YTFOWjRiNlZtZkVFRFZwQTZJem1pbDByY3dUUlphTjVybWNfaXFUT3J3MG0wNjlLSmpYTUQxXzBwTUktV0VqNzIyZ05ZWk45ZEtrZk85NEVCR29NYU9uZVlhZWJ2YzVzemV3QnJSTmJNWUZscmxDZFZubm9HZXZXWXYtRGxxX21RX3hfd2YyRDE0RFpOQ0NOa3BRSTNFVmFLMHdLSDRMV3Y1bDJpd2Zfd1pNRzduNE82OXdfU1Q3NlZSLWd5SktFM3Z1RUxUcWgyZWFHdjZxbk0zNHZ0RFZzWUpqSTRfOFVDckVMMk1EdnNiS3czRzRuYnNhanFGWjZHNXlnU1FHSWw0ODY3TWJsb1NKeTVPWkM4eVI5dU1vREI2dlZCX2NfU1RmU2RBMmJFZ194YkJBalltSGZjVUltNTdBaXBzODczQWZtUkJyM3M0Y0VUbER0MA?oc=5"
     },
     {
-      "title": "法國世界報 - 中國電動飛機取得的突破，震動了全球航空業",
-      "source": "RFI",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxPVHdOTkM0SGE2VGV5UzZZeTVMRG1NZWlzdzhrb3d2X2c0M2FTejJEWVk3MnBCWmlqelpMQU1yV0hVc2Z2YllaNFpvZFZLOXlFSzg1RUw2dUlPNGUybGxTbm5NdXJIN2lMeDZpcUMzeVoxMHVuUHJmc1ozd2s2UlRTQnV1UEhqREFvYk1PaXU5eUZ3N0RyNXZOaldFLWJxRWo3aXVxbFN1Smd0MTNSNElkcFptQUpZdGxQd19jQjl2VmYzVDN3ajZ6enNnYUc2TVJqdDlmMFBucER6bWlQODcwbjQtenBEMllneEg2UXVNdWNhSWZoWXlvS3lnVnFqbG9oT2V1VkRVbTNlc3daRHBNaG1EQ1ZyX3p4SXJyX1h3MUl5WGxOUlN2NU5iVkhBVl9OVFdJN2tzdXhTS1BZT3NVNjFfSTlOS0JoMGlGZkpOa2pRTGwtTE9nS1RBcWFjQ0M1RFp4V1I3VUNQV01kS1RBUm9CNVdkOUFER3NRTEF3dmp1b1pOcWxzU3NKS1IwNXlKS0tCYnZZOHZ4bWM2blF2VjdQYzg?oc=5"
-    },
-    {
-      "title": "美以伊戰爭｜美國以色列向伊朗發動新一輪攻擊 德黑蘭等地傳出爆炸聲",
+      "title": "美以伊戰爭｜伊朗反擊波及中東多國 中方譴責美以攻擊促立即停止行動（陳秋彤報道）",
       "source": "Now 新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pYmttb2lZbVpOT2ZKOXVMdWo1dVp4Q1V5cTl3U3pydzN6cnZqdEgtSG1VcXVWMHZXRERvd0pXck1LVklyRE5hRi10ZENFV1dBZjN2V1MyZHNZZWUwN3ZqVHRNQ2RaOUZVZTdkaQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RVFXR0k3ZE8tdXU5bEt6RTFERVM0aXF0Sml3T1VmMTlfeDFSOExFVnpfVkFfSXhHVVBkNnVlRW5YNUhPdXFlQldIem5xTHNIMnBJUHFQZ1VPb0daQkJfaWwwOVNCUXJxbVN0ZjBtZw?oc=5"
+    },
+    {
+      "title": "川普再打伊朗：最高領袖生死不明，德黑蘭誓言「毀滅性」反擊",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQXEzYlVNc1ZaWkNNQ3paaEdtSlNkQ3NuS2FfUVppRlljZXprUEFDMXV5UG41dExCOEt2TlJvQ3l1VW5wX1k1ZE92eV9OMXRFRHJndGdlWXU3X0ZnUGRhSmxZeFFqQjNSUHRqU3pwd04zeGwteWF6MmN6b21IVG9GcVJvQk9RQkV6SE5ZRG5HWUlkbF9aUTY4VTllOXNPNENDdXg3RkJOMjBBVk5LaVBvcEtNM2YzemxrOENORXFZY24zQjBnUUl5VU1wcE1XaFk5Q25XemhDYVZfV1VPYkFNYnE3RDQ4WXNfendUSkZBcUNrN0dEczUzaUpFWU1uZHNMSUFKaVEyMjF1b3FEZDIwZkVydy1qNGE2Q1IwVtIBnAJBVV95cUxQT19KdUMzNnpaSXN2R3NTNU5XcWM0RzhoUlJUQTdRWnFxN2FqbVJ0YzZLN0FJcDNva3l5bVBRV2phZy10UVhMeXhtUzFRcE5vNGxLR0JsUHdLWUU2V1ZMRVpsclVWYUlTUXhfWG4xTnF2d29nYm1FcGVNUDctbzg3QlU1elpNLS1SRG9sUFBvOW9MMzJTRlg5TzdGalV2TnhFU2xPSzR1dTJJRnhvd21sb3AtZVR1cjUzQlZsQktDTEpzNnlpQTZSaWQzcXJYd1oyNzg3Rm1QZlFSN2h3MWg3RnAyZkZmdDNqZ2I2QVRhdmhiTHN6RWw1X0FMbkVRUlEwM0ppMmpPbUlmbl9JNDlrUUtBdnlVY2wxbTVvVQ?oc=5"
+    },
+    {
+      "title": "美國和以色列再次轟炸伊朗 動用“炸彈之母”",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQcXRESWU2RkZlN2lYdUVlMTFMQzhaS0tMWXJST1VfWHBQQjJEeHpJT2RkNjNCTGtuTjhIMHdWbUpZRkhiOHFINEVOdmR2NTRjTktScFdTUkJ2bFQ3dm5zNEJtN29uOV9icGNfaGpDcFNPaWtuTEZObHNoUlcwLVZpcmp0LUJuZnZzR2pvZzc0X3BtNm45dTZBMWxKdDNpdm95QkItOXFVSWJDMjRaU2xWUUFWdTEyc0NwdVhKUk9vbVoxMzFPS0ZsSkZlN1YzRjBGY2tWSmk5ME9sN0Y1TXFGT1o0SHZpTFhDX2s0SExzbDY0dkNVcWxPNVpsaDA4eFpJUXRBMFdZenNNVWdadjJudzV3aW5xZDJtR1VRRlVYWXFhSnItVERmVFVaMGxfSVRUU2lVY3JBalNGdw?oc=5"
+    },
+    {
+      "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVRzl3QXJyQVlrdzRoVkloSWpHeE1ERkR3WWg3ZURvQ1F6NlJ0QmRKc0pZNWQxZXdZdktVZXpvNFpTMmlCa20xT25TZElqR0VnZXhuQnFRc2tJUmlPRmoza2phS25ZUHPSAWxBVV95cUxQZzRPSHRfQ0dLZ0lhQTFQRGJkS19leHNGd010SkNCQVJwQmIybVZDN3BHWWNEdjNGWmU0aWRoMG0xbllhVy1mRjVpQ18tSGR5RjFlWXp5ZkRRdXFhRUxHd3VwY3FKVV9WSEJhOTI?oc=5"
     }
   ],
   "news_stock": [
     {
-      "title": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQV0lmN2JYejc2WUJMeXZNSHB3aUpfakVJTFRyQ3lpanRzOE9ZV20zRGZwWFVieFVucnNiMGpYdEJuYlFYNFFzLVZ1TWpRdXRPTjVWbmxSdXdwZ2h0SzZmdzF6QUd4Qkp0NEJPMGFXQ19zWjNZSFQxYjBBVDc0M3JRbFNrU1poZmVTTDNmZ0tkMnJfbmF5SF9faFU1MFpSOVNnWTdYRGVPS3ZqeUMyOVoxTDRERzhLVFk4NlpacDZEb2lnMEhSN0dHcG4wS2pud21tTWFYU29pT2JOcjBzS2lKdlFaRE9tTFhKMWN5RjFOcnhRa0IweGdIb1JJcUtlRUN1VUVsZ0NKa0d2RE1SRWxDTGlWQXpfRko0ek5HNzRHUE5iVWY3RzRMakVwcFdYLTBPZm82blptRW1LWjFQVnczYW1McUY3cTZVWEZId0xqQ19LNnNWdmE1amYzWGFBRnpRM3h0aWxXUQ?oc=5"
-    },
-    {
-      "title": "美國紐約州AI安全法正式生效 開發者需公開模型安全架構並定期評估",
+      "title": "Anthropic收緊Claude年齡核驗美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmFiaDV0MlBMOFVoVFNpbHZuTVlOOVRWcTdRNTk4b0p2ejdsM0ZHYXBXc3BVeDZXcC1fWFdIY19DU2R0TG5XS3lYTi1QLW1PZEN5a3ZCeVJnNl96dTRzZmJqbThJWFJZU2pKLTlTeEVzdU55NlNYYV9QY2gyZmtNU3ViVW9ZY21CcXc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTEtVHJ6WTI5cjd5ZWE5S2tNa0pueFl5d2h2ZkYzbmlMeVRUQXpYWUdhVjJVa0FyenpIa05EUHV0ZGR2N2xUU1VUX0lqZUdYb2liR3d4clZnSEJwZlpaNFRmX1g4Z0F5NlRWQkxUcjQ4SjJhVWlLSkFMemRQYUQ2Q0RBNEw3aXFrbFE?oc=5"
     },
     {
-      "title": "美股三大指數除夕跌近1% 11年最差 - 20270102 - 經濟",
-      "source": "明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNTjRLTXBqLTRJRVRWeWREaXVpanFfUFhCWlhZa0phRXdiUFlfRWU3T0xRUktWMTIzUlFVUjlXS0xjZ0ZxdmRYc0dPZ1NMX1hSQnluakY3Y3pES2VUbjd6WnlpV2ZyZG9XQmZmV1RsbEM0SDh4dC1uWmdrb0ItRDR4WEdvNVpCa2tlZkpRM01GSFBVZGRqNzg5b0J4elJweDM1S3ktNjFubDFkcGNxSC0zQzhhR1p5V0NzTEtOeFN4TmFEY2FzbWF1a253YXZYeldZTldWTnlLR3ZQQ01zNWZJb2w4a0FWN0J5R0FrbUR1amJPaDBVSjBNeGNrV2lIVC15dFNHcEpjSEp2T252M2k4RHdtYTE2d1FCT0x4aEtyRmtzSV9TTTZURlpkMjd2bHVj?oc=5"
+      "title": "Fed研究：美股上漲未引發消費狂潮 民眾傾向充當財務安全墊",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxONFJHNlpJbGFneWRFalo1bmlBU3o2RGxGdFNzMnhiY2ZLa2tGTlRBRWFoZVJuUmlfYXNCLVJkellFWlFuNEYwVFJfRy12QWtualRsSDhMM3hhWVBOMHR6eFRtaFROOXlHVGFBMkNzTmN5YlQtdlNJTGUtVmlmWExPOXY5RExyU2taWGY1aFJzOHlyNzloZHVQaVZEeTBxVFNTd2FMYmFWbWZCREJPcS1fTWozRnY4YnVFRGR0cUMzTkJGQzBvc19UVWd2ZEJUZGFZaDkxWWQwYUVXcFNPX3djbnlfSlhabXdWdFlUTmFtM2ZRelBwci10MDhacktTZkdRQ0x2V0REaURtZkt2WFI5NUxGNWk0cWtKcHJLNmJlb0F0Umtiek9sTjh4VVpPOGtnLVZmUm1SeTItUVVlcEJLYnRIRTRjMFQ2b290YkxyRzBQOXI4WjJ3bWJQQkJtcm40eE1ZMTdXeGtvbk9kODJQeE1ibEN6NzlkVnVfaEZCamZmZw?oc=5"
     },
     {
-      "title": "2027 美股還能漲嗎？華爾街點名六大投資風險：AI 泡沫、融資壓力、資安攻擊與美中衝突",
-      "source": "vocus",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1Tk9qWTg1WGE3WG00OHpsY0lMallCeTI0WFBFNDc2NHAtQjVVZFZvMXRxWnM5SXFPZnlJYlJNcXo0MXpiM1Mzb0d4ZjA2U0VRWDNsV2ZNc3BaUEZkTUHSAWNBVV95cUxNVzdCSHVJSnQ2d1FDU3RTM2hSSjhBSzJOdFQydFN0dVJkTnBDbnF0ekhkTXdUMS1abWxFUlI0QVZ3MnpwVEdBWTVmcmd3WUtDZjgxTlU1VzRnZjM3OGdKY2FVdDg?oc=5"
+      "title": "美股一周展望／美伊戰火重燃 開年先看油價 再看就業報告",
+      "source": "世界新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XemN2aVdteUVVVDhXcXpKU3l0NGpXUC1SUmM0RFlaQi01MUZibXk2dElwcnRBMHZqTlhHc1FmeE1mM1JaNVZSUmhtS0l0V08tVnlGYUh2aEdQeldpcEJfbjhB0gFnQVVfeXFMUFhGZHI3aHBJWE9IMnJEYjFCdUwyZkR2LXlBYjlja2wwbFNxWm42VjJxQTVmdmUxWVdOQVhFSEtlN0VnSGhkQjRITjZOZ1ZWbUU2Q1JHODBTY1BTVVlVMTMzcVotby1Raw?oc=5"
     },
     {
-      "title": "美債殖利率衝上 5.21%！彭博策略師 Mike McGlone 警告：比特幣正把美國推向中國式通縮",
-      "source": "動區動趨",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWFxbWRleFNGTDVHb015Z2lEYlQ0T1NkWXYyN2NpdkFpM0dlclIyQmtURWlHTnNwZHgwQTZxVThiMVdaVHowSUJKMll0cnp6cHlLQWxZVC1nX2RYZzZmUE04SFB6dkItZ3lfRkozYXl3eEVPRFMzd0p1OTRYTFlhUjZqRFloMGRNU1Z3SFpPUzJFUQ?oc=5"
+      "title": "川普愛挑美股休市時放大招？從關稅戰到伊朗戰爭有跡可循",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LNjhCLUxVUE9la1o3RzA5ZEpWZGhkSHJRMFpxUUhPSzItU2hWY283LXNUVFk0SEFvSEUtN2IwVUNOZmw5aTZIeU43Nm5zY0xrTW1RVFJycFIwWC1H0gFiQVVfeXFMTmZseHlpTUFOeC1rRGZlWlI3ZndTRkFFQUZpYzcydHNsTXBKU1N5eE5rdGQ2NHVrbkNqTTRNNnpqM2lrWVJtSjFhdnhldjJoRkJEMk4wZVd1NGlSVTZtcEpla2c?oc=5"
     },
     {
-      "title": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKb3p0ajZodV8xY0RRRlV6bTZhS2NSLUhqUWxXTEdUSkl5RnNJR2xsaXRubVk3UHFZMU5Id2lYT09XdkVIdUpvSU40ZU1lR09q?oc=5"
+      "title": "韭日報｜2027-01-01：華爾街看好續漲，AI 資本支出與利率成關鍵",
+      "source": "vocus.cc",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWMGE2NG42bTBVek8wcWowN3RvdXYtRGZRLVhyeU9QVmp2QXdoTUtyc3dhV1R2eVd4V1EweEc4SlY4UTk4RTQ3alFFZEtacUtwTUhQNXNON19NOEs3RGfSAWNBVV95cUxPQnJ2MWdORVVCc0RkaGcyUGdicG1sZE5MMXVrbkI0RlBNQ094OEFINmdRcWpkQzNDMDg5NHkxb3hON0pveGNNUHZnTC1hZ0xzdFFCejNXYnd0ZmthNlZuckhIdzA?oc=5"
+    },
+    {
+      "title": "2027伊朗危機恐重演 「它」再搶先跳水? 專家示警美股恐遭油價與升息夾殺 | Newtalk",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mcFAtdUN4MlNxYmo2SzRlMmpIa0pFYl9DcThOSjJidFdFR1U1dzFQX0NrdjFHeGhjX19JRjgxNEVnOXJTMnc1Y3U1V29BQjZfcW93ZlZR?oc=5"
     }
   ],
   "events": {
